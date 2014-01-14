@@ -1,4 +1,4 @@
-# Capability Briefing Notes - Tue Jan 14 14:44:47 CST 2014
+### Capability Briefing Notes - Tue Jan 14 14:44:47 CST 2014
 
 * Slide 1 - Good opening slide. Two left bullets are capabilities. The
 right bullet is a feature. 
