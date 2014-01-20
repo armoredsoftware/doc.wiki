@@ -8,7 +8,7 @@
 
 #### Agenda
 
-* [To do list](wiki/todo.md) review - All
+* [To do list](wiki/todo) review - All
 * Cloud setup - Leon 
 * Capability briefing - Perry
 * Architecture modeling - Andy
