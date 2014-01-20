@@ -5,6 +5,7 @@
 * Distribute capability briefing - *done*
 * Set up a non-admin wiki for project notes - *done*
 * Set up meeting with sponsor
+* Publicity
 
 #### Andy
 
