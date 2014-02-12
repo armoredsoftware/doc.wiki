@@ -32,10 +32,7 @@ All 10 cluster desktop computers have console management through a Dell PowerEdg
 
 ### Power Distribution
 
-All desktop computers, network switches, and console KVM switch are powered through the Power Distribution Unit switch. Each outlet of the PDU can be individually turned on and off through a web interface. The web address of the PDU is ???.
-
-
-
+All desktop computers, network switches, and console KVM switch are powered through the Power Distribution Unit switch. Each outlet of the PDU can be individually turned on and off through a web interface. The web address of the PDU is TBS.
 
 ## Software
 
@@ -48,6 +45,10 @@ All compute nodes run the CentOS_6.5 operating system. The CentOS_6.5 OS is used
 2) Fedora 18-20 use Python 2.7 but xenserver_core that we are using (version Jan 2014) depends on Python 2.6.
 
 ### Initial Environment Configuration
+TBS
 #### Router/Control Computer
+TBS
 #### Network Computer (OpenStack)
+TBS
 #### Compute Note
+TBS
