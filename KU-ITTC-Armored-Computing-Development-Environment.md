@@ -38,3 +38,7 @@ All desktop computers, network switches, and console KVM switch are powered thro
 
 
 ## Software
+### Initial Environment Configuration
+#### Router/Control Computer
+#### Network Computer (OpenStack)
+#### Compute Note
