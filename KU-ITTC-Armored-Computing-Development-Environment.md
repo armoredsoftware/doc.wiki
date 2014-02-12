@@ -49,6 +49,26 @@ All compute nodes run the CentOS_6.5 operating system. The CentOS_6.5 OS is used
 #### Xen
 Xen is used as the hypervisor on the compute nodes.
 
+### Using the Development Environment
+
+#### Router
+
+Access the 'router' from your desktop computer (within ITTC) with the following using your regular username and password:
+
+    > ssh tuna.ittc.ku.edu
+
+Since host 'tuna' is a normal ITTC computer you have access to your home directory just like your desktop Linux host.
+
+#### Compute Nodes
+
+You access compute nodes by sshing to them using the 'armored' account and 'armored' password.
+
+    > ssh -l armored compute<num>
+
+where you replace <num> with a number from 1 to 8.
+
+On compute nodes you do NOT have access to your home directory. 
+
 ### Initial Environment Configuration
 
 
