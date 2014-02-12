@@ -111,7 +111,10 @@ Look back though the output to make sure that there were no errors.
 Setup the PXE boot service that allows the compute nodes to be kickstarted with our xen software. 
 
 1. use the same directory as for the dnsmasq setup above.
-2. > sudo ./pxe.h
+
+2. Perform the following shell commands:
+
+    > sudo ./pxe.h
 
 Look back through the output to make sure there were no errors.
 
