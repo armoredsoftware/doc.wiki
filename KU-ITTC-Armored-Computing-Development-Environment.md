@@ -71,6 +71,23 @@ Kickstart the router computer to an ITTC Fedora 20 install. See the ITTC sysadmi
 
 The installation will take a very long time (more than 45 minutes).
 
+##### Router Networking and PXE Boot
+
+The 'router' computer provides Network Address Translation and DNS for development environment so the nodes may easily reach the external network (ITTC). The 'router' uses the dnsmasq service for NAT and DNS. dnsmasq is also used to privide DHCP to aid in PXE booting. To setup the NAT, DNS and DHCP do the following:
+Get a clone of the Armored Computing 'code' repository if you do not have it already.
+
+1. cd to a directory where you want to place the clone
+2. > git clone https://github.com/armoredsoftware/code.git
+3. > cd code/INSTALL/smallDesktopCloud/router
+4. > sudo ./network.sh
+
+Look back though the output to make sure that there were no errors.
+
+Setup the PXE boot service that allows the compute nodes to be kickstarted with our xen software. 
+
+1. use the same directory as for the dnsmasq setup above.
+2. > sudo ./pxe.h
+
 ##### Openstack
 TBS
 
