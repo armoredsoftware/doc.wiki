@@ -3,12 +3,38 @@ The KU Armored Software development environment has a software component and a h
 * Software - Operating System, development scripts and repositories, Xen, Openstack
 
 ## Hardware
-The hardware is a cluster of desktop computers in a private network with one of the desktop computers configured as router between the private network and the ITTC network. This allows ITTC researchers to access the development cluster via SSH from their own desktop computers. Also, the cluster can access the outside world.
 
-The cluster desktop router hostname at ITTC is tuna.ittc.ku.edu.
+The hardware in the Armored Computing Development Environment is composed of desktop computers, two 1Gbit independent communication networks, KVM switch with web interface to provide remote console for the desktop computers and a web controlled power distribution switch.
 
-There are 9 other desktop computers in the development cluster. One computer is reserved for use as a dedicated OpenStack Networking host.The remaining 8 desktop computers are dedicated compute hosts.
+The Development Environment hardware is located in the old Cold Room in room 219 of Nichols Hall.
 
-All 10 cluster desktop computers have console management through a Dell PowerEdge 2161DS-2 KVM switch with the  web address of https://armoredconsole.ittc.ku.edu.
+### Computers
+
+There are a total of 10 desktop computers comprising the Armored Computing Development Environment.
+
+1 Desktop computer is a dedicated router/control host. If routes network traffic between the external world (ITTC network) and the managed network of the Development Environment. When using OpenStack this host is also the host for the control service of OpenStack excluding the Networking service. The host name of the 'router' computer is tuna.ittc.ku.edu.
+
+1 Desktop computer is dedicated for use as the OpenStack Neworking service.
+
+8 Desktop computers are dedicated compute hosts. These computers are used for 'User' virtual machines.
+
+Each desktop is a Dell T3500 with 16GB of memory and two 1Gb Ethernet network interfaces. The 'router' computer is an exception with 3 1Gb Ethernet network interfaces.
+
+### Network
+
+There are 2 internal Ethernet network and one external Ethernet network in the development environment. The external network is the ITTC network. It connects only to the 'router' host of the development environment.
+
+There are two independent internal Ethernet networks. All desktop computers of the development environment are connected to both internal networks. Both networks are 1Gb and have a 16 port unmanned switch (Cisco SG100-16). One network is used for management traffic and traffic that is to/from the ITTC network (through the 'router' host). The other network is dedicated to data transfer between the compute notes.
+
+### Console
+
+All 10 cluster desktop computers have console management through a Dell PowerEdge 2161DS-2 KVM switch with the  web address of https://armoredconsole.ittc.ku.edu. The console of each desktop can used remotely through the web interface.
+
+### Power Distribution
+
+All desktop computers, network switches, and console KVM switch are powered through the Power Distribution Unit switch. Each outlet of the PDU can be individually turned on and off through a web interface. The web address of the PDU is ???.
+
+
+
 
 ## Software
