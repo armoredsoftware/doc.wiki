@@ -36,7 +36,7 @@ All desktop computers, network switches, and console KVM switch are powered thro
 
 ## Software
 
-### Operating Systems
+#### Operating Systems
 
 The 'router' and 'network' desktops run the Fedora 20 operating system.
 
@@ -46,7 +46,16 @@ All compute nodes run the CentOS_6.5 operating system. The CentOS_6.5 OS is used
 
 2. Fedora 18-20 use Python 2.7 but xenserver_core that we are using (version Jan 2014) depends on Python 2.6.
 
+#### Xen
+Xen is used as the hypervisor on the compute nodes.
+
 ### Initial Environment Configuration
+
+
+
+#### Router/Control Computer
+##### Operating System
+The 'router' software can be setup before before the remainder of the development environment hardware and software. The 'router' must have the 2 extra Ethernet NICs installed before software setup.
 
 Kickstart the router computer to an ITTC Fedora 20 install. See the ITTC sysadmins if you do not know how to do this. Here is a quick and dirty HOWTO:
 
@@ -62,9 +71,21 @@ Kickstart the router computer to an ITTC Fedora 20 install. See the ITTC sysadmi
 
 The installation will take a very long time (more than 45 minutes).
 
-#### Router/Control Computer
+##### Openstack
 TBS
-#### Network Computer (OpenStack)
+
+#### Network Computer
+
+##### Operating System
+
 TBS
+
+##### OpenStack
+
+TBS
+
 #### Compute Note
+
+The 'router' host must be setup before setting up any compute nodes.
+
 TBS
