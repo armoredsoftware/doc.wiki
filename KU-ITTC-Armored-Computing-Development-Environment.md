@@ -41,11 +41,19 @@ All desktop computers, network switches, and console KVM switch are powered thro
 The 'router' and 'network' desktops run the Fedora 20 operating system.
 
 All compute nodes run the CentOS_6.5 operating system. The CentOS_6.5 OS is used because
-1) ITTC is a Redhat based facility
-2) Fedora 18-20 use Python 2.7 but xenserver_core that we are using (version Jan 2014) depends on Python 2.6.
+1. ITTC is a Redhat based facility
+2. Fedora 18-20 use Python 2.7 but xenserver_core that we are using (version Jan 2014) depends on Python 2.6.
 
 ### Initial Environment Configuration
-TBS
+
+Kickstart the router computer to an ITTC Fedora 20 install. See the ITTC sysadmins if you do not know how to do this. Here is a quick and dirty HOWTO:
+1. Configure the BIOS of the 'router' computer to do a Network Boot as the first device to boot from. Press F12 during BIOS boot to get into the BIOS setup menu.
+2. When the 'ITTC Network Boot Menu' screen appears during boot up select 'System Tools (restricted)'.
+3. Enter the password (get it from the sysadmins).
+4. Select 'Automatic destructive install'.
+5. Select the Fedora 19 installation x86_64.
+The installation will take a very long time (more than 45 minutes).
+
 #### Router/Control Computer
 TBS
 #### Network Computer (OpenStack)
