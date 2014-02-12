@@ -97,9 +97,14 @@ The 'router' computer provides Network Address Translation and DNS for developme
 Get a clone of the Armored Computing 'code' repository if you do not have it already.
 
 1. cd to a directory where you want to place the clone
-2. > git clone https://github.com/armoredsoftware/code.git
-3. > cd code/INSTALL/smallDesktopCloud/router
-4. > sudo ./network.sh
+
+2. Execute the following shell commands:
+
+    > git clone https://github.com/armoredsoftware/code.git
+
+    > cd code/INSTALL/smallDesktopCloud/router
+
+    > sudo ./network.sh
 
 Look back though the output to make sure that there were no errors.
 
