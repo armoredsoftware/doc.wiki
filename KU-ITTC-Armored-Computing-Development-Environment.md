@@ -46,7 +46,6 @@ The 'router' and 'network' desktops run the Fedora 20 operating system.
 All compute nodes run the CentOS_6.5 operating system. The CentOS_6.5 OS is used because:
 
 1. ITTC is a Redhat based facility
-
 2. Fedora 18-20 use Python 2.7 but xenserver_core that we are using (version Jan 2014) depends on Python 2.6.
 
 #### Xen
@@ -64,11 +63,11 @@ Since host 'tuna' is a normal ITTC computer you have access to your home directo
 
 #### Compute Nodes
 
-You access compute nodes by sshing to them using the 'armored' account and 'armored' password.
+You access compute nodes by sshing to them from the 'router' host or another compute node using the 'armored' account and 'armored' password.
 
 `> ssh -l armored compute<num>`
 
-where you replace <num> with a number from 1 to 8.
+where you replace `<num>` with a number from 1 to 8.
 
 On compute nodes you do NOT have access to your home directory. 
 
@@ -83,13 +82,9 @@ The 'router' software can be setup before before the remainder of the developmen
 Kickstart the router computer to an ITTC Fedora 20 install. See the ITTC sysadmins if you do not know how to do this. Here is a quick and dirty HOWTO:
 
 1. Configure the BIOS of the 'router' computer to do a Network Boot as the first device to boot from. Press F12 during BIOS boot to get into the BIOS setup menu.
-
 2. When the 'ITTC Network Boot Menu' screen appears during boot up select 'System Tools (restricted)'.
-
 3. Enter the password (get it from the sysadmins).
-
 4. Select 'Automatic destructive install'.
-
 5. Select the Fedora 19 installation x86_64.
 
 The installation will take a very long time (more than 45 minutes).
@@ -100,9 +95,7 @@ The 'router' computer provides Network Address Translation and DNS for developme
 Get a clone of the Armored Computing 'code' repository if you do not have it already.
 
 1. cd to a directory where you want to place the clone
-
 2. Execute the following shell commands:
-
 ```
 > git clone https://github.com/armoredsoftware/code.git
 > cd code/INSTALL/smallDesktopCloud/router
@@ -114,10 +107,10 @@ Look back though the output to make sure that there were no errors.
 Setup the PXE boot service that allows the compute nodes to be kickstarted with our xen software. 
 
 1. use the same directory as for the dnsmasq setup above.
-
 2. Perform the following shell commands:
-
-`> sudo ./pxe.h`
+```
+> sudo ./pxe.h
+```
 
 Look back through the output to make sure there were no errors.
 
