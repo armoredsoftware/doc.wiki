@@ -2,7 +2,7 @@ The KU Armored Software development environment has a software component and a h
 * Hareware - Computers, networks, console, power distribution
 * Software - Operating System, development scripts and repositories, Xen, Openstack
 
-[Software](https://github.com/armoredsoftware/doc.wiki.git#Software)
+[Software](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#Software)
 
 ## Hardware
 
