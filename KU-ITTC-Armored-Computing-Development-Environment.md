@@ -55,7 +55,7 @@ Xen is used as the hypervisor on the compute nodes.
 
 Access the 'router' from your desktop computer (within ITTC) with the following using your regular username and password:
 
-    > ssh tuna.ittc.ku.edu
+`> ssh tuna.ittc.ku.edu`
 
 Since host 'tuna' is a normal ITTC computer you have access to your home directory just like your desktop Linux host.
 
@@ -63,7 +63,7 @@ Since host 'tuna' is a normal ITTC computer you have access to your home directo
 
 You access compute nodes by sshing to them using the 'armored' account and 'armored' password.
 
-    > ssh -l armored compute<num>
+`> ssh -l armored compute<num>`
 
 where you replace <num> with a number from 1 to 8.
 
