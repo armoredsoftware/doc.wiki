@@ -2,6 +2,8 @@ The KU Armored Software development environment has a software component and a h
 * Hareware - Computers, networks, console, power distribution
 * Software - Operating System, development scripts and repositories, Xen, Openstack
 
+[Software](https://github.com/armoredsoftware/doc.wiki.git#Software)
+
 ## Hardware
 
 The hardware in the Armored Computing Development Environment is composed of desktop computers, two 1Gbit independent communication networks, KVM switch with web interface to provide remote console for the desktop computers and a web controlled power distribution switch.
