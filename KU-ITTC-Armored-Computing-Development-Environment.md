@@ -113,7 +113,8 @@ Setup the PXE boot service that allows the compute nodes to be kickstarted with 
 1. use the same directory as for the dnsmasq setup above.
 
 2. Perform the following shell commands:
-`> sudo ./pxe.h`
+`
+> sudo ./pxe.h`
 
 Look back through the output to make sure there were no errors.
 
