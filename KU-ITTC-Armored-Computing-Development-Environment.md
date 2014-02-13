@@ -100,7 +100,7 @@ Get a clone of the Armored Computing 'code' repository if you do not have it alr
 
 2. Execute the following shell commands:
 
-'> git clone https://github.com/armoredsoftware/code.git
+`> git clone https://github.com/armoredsoftware/code.git
 > cd code/INSTALL/smallDesktopCloud/router
 > sudo ./network.sh`
 
