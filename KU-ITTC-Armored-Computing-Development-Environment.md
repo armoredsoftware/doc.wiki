@@ -1,15 +1,16 @@
 The KU Armored Software development environment has a software component and a hardware component:
 * [Hareware](#Hardware)
- * Computers
- * Networks
- * [Console](#Console)
- * [Power Distribution](#PowerDist)
-* [Software](#Software) - Operating System, development scripts and repositories, Xen, Openstack
- * Operating System
- * Zen
- * [Using the Development Environment](#UseOfDevEnv)
-  * Router
-  * Compute Nodes
+  * Computers
+  * Networks
+  * [Console](#Console)
+  * [Power Distribution](#PowerDist)
+* [Software](#Software)
+  * Operating System
+  * Zen
+  * [Using the Development Environment](#UseOfDevEnv)
+    * [Router](#RouterUse)
+    * [Compute Nodes](#ComputeNodeUse)
+  * [Initial Environment Setup](#InitEnvconfig)
 
 
 ## <a id="Hardware">Hardware</a>
@@ -61,7 +62,7 @@ Xen is used as the hypervisor on the compute nodes.
 
 ### <a id="UseOfDevEnv">Using the Development Environment</a>
 
-#### Router
+#### <a id="RouterUse">Router</a>
 
 Access the 'router' from your desktop computer (within ITTC) with the following using your regular username and password:
 
@@ -69,7 +70,7 @@ Access the 'router' from your desktop computer (within ITTC) with the following 
 
 Since host 'tuna' is a normal ITTC computer you have access to your home directory just like your desktop Linux host.
 
-#### Compute Nodes
+#### <a id="ComputeNodeUse">Compute Nodes</a>
 
 You access compute nodes by sshing to them from the 'router' host or another compute node using the 'armored' account and 'armored' password.
 
@@ -79,7 +80,7 @@ where you replace `<num>` with a number from 1 to 8.
 
 On compute nodes you do NOT have access to your home directory. 
 
-### Initial Environment Configuration
+### <a id="InitEnvconfig">Initial Environment Configuration</a>
 
 
 
