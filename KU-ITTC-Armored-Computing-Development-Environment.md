@@ -78,7 +78,29 @@ You access compute nodes by sshing to them from the 'router' host or another com
 
 where you replace `<num>` with a number from 1 to 8.
 
-On compute nodes you do NOT have access to your home directory. 
+On compute nodes you do NOT have access to your home directory.
+
+##### Create full CentOS 6.5 Guest Virtual Machine
+
+You can create a CentOS 6.5 Guest virtual Machine by doing the following:
+
+```
+> cd ~/code/INSTALL/smallDesktopCloud/compute/xen
+> sudo ./
+```
+This script creates a virtual disk file and then performs a guest virtual machine CentOS 6.5
+kickstart (using the router host as the kickstart host), loading CentOS6.5 onto the virtual disk file.
+
+The virtual disk file is located at /xenImages/CentOS_65_server_PVH.img. The configuration to use 
+for the image is /xenImages/centos65x86_64_run.cfg
+
+To run the VM use the following command:
+```
+> cd /xenImages
+> sudo xl create centos65x86_64_run.cfg -c
+```
+A console will be connected to the guest VM (by using the -c option) so that you log into the guest
+console. Use username=root and password=armored.
 
 ### <a id="InitEnvconfig">Initial Environment Configuration</a>
 
