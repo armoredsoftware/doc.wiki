@@ -86,7 +86,7 @@ You can create a CentOS 6.5 Guest virtual Machine by doing the following:
 
 ```
 > cd ~/code/INSTALL/smallDesktopCloud/compute/xen
-> sudo ./
+> sudo ./buildlargecentos65pvm.sh 
 ```
 This script creates a virtual disk file and then performs a guest virtual machine CentOS 6.5
 kickstart (using the router host as the kickstart host), loading CentOS6.5 onto the virtual disk file.
@@ -101,6 +101,8 @@ To run the VM use the following command:
 ```
 A console will be connected to the guest VM (by using the -c option) so that you log into the guest
 console. Use username=root and password=armored.
+
+The keyboard key ~] will escape from the VM console.
 
 ### <a id="InitEnvconfig">Initial Environment Configuration</a>
 
