@@ -1,8 +1,15 @@
 The KU Armored Software development environment has a software component and a hardware component:
-* [Hareware] - Computers, networks, console, power distribution
+* [Hareware](#Hardware)
+ * Computers
+ * Networks
  * [Console](#Console)
  * [Power Distribution](#PowerDist)
 * [Software](#Software) - Operating System, development scripts and repositories, Xen, Openstack
+ * Operating System
+ * Zen
+ * [Using the Development Environment](#UseOfDevEnv)
+  * Router
+  * Compute Nodes
 
 
 ## <a id="Hardware">Hardware</a>
