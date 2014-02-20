@@ -1,6 +1,30 @@
 # Hardware Configuration
 
-For information on the cabling of the hardware see [KU ITTC Armored Computing Development Environment/Hardware](KU-ITTC-Armored-Computing-Development-Environment#wiki-hardware)
+For information on the cabling of the hardware see [KU ITTC Armored Computing Development Environment/Hardware](KU-ITTC-Armored-Computing-Development-Environment#wiki-hardware).
+
+## Cluster Desktop BIOS Setup
+
+The BIOS of each desktop in the cluster must be configure for ease of use in the environment.
+
+1. The settings for the behaviour of the desktop haver AC power has been applied must be set to power up the desktop so that the remove power switch can be utilized.
+  1. This should be done at the hardware console to ensure success
+  1. At the hardware console select the "Print Screen" key.
+  1. A box will appear on the screen giving the user a list of SIPs to select. Use the mouse to select the SIP that is connected to the desktop you want to do BIOS setup on.
+  1. Cycle power on the desktop to get it to start booting up into the BIOS.
+  1. At the BIOS flash screen hit the F12 key.
+  1. At the "Boot Device Menu" screen arrow down to "* System Setup".
+  1. In the System Setup screen select "Settings->General->Boot Sequence".
+    1. Select "Onboard Network Controller" if it is not already selected.
+    1. On the upper right hand corner select "Onboard Network Controller" and the click the up arrow button
+until "Onboard Network Controller" is the top most item in the list.
+    1. Click the "Apply" button.
+1. Repeat for all of the desktops.
+
+With the "Power up after AC on" set we can use the web web console to finish configuring the BIOS from your own desktop computer.
+
+1. At your own desktop, open a web browser window to [http://armoredconsole.ittc.ku.edu].
+
+
 
 # Software Initial Environment Configuration
 
