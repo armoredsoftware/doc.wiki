@@ -1,6 +1,6 @@
 # Hardware Configuration
 
-For information on the cabling of the hardware see 
+For information on the cabling of the hardware see [KU ITTC Armored Computing Development Environment/Hardware](KU-ITTC-Armored-Computing-Development-Environment#wiki-hardware)
 
 # Software Initial Environment Configuration
 
