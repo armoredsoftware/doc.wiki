@@ -109,6 +109,6 @@ TBS
 
 ## Compute Note
 
-The 'router' host must be setup before setting up any compute nodes.
+The 'router' host must be setup before setting up any compute nodes. The compute node BIOS must be setup for Network Boot in order to utilize the PXE servier on the 'router' host. 
 
 TBS
