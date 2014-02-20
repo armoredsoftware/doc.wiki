@@ -1,10 +1,10 @@
 The KU Armored Software development environment has a software component and a hardware component:
-* [Hareware](#Hardware)
+* [Hareware](#wiki-hardware)
   * Computers
   * Networks
-  * [Console](#Console)
+  * [Console](#wiki-console)
   * [Power Distribution](#wiki-power-distribution)
-* [Software](#Software)
+* [Software](#wiki-software)
   * Operating System
   * Zen
   * [Using the Development Environment](#UseOfDevEnv)
@@ -13,7 +13,7 @@ The KU Armored Software development environment has a software component and a h
   * [Initial Environment Setup](#InitEnvconfig)
 
 
-## <a id="Hardware">Hardware</a>
+## Hardware
 
 The hardware in the Armored Computing Development Environment is composed of desktop computers, two 1Gbit independent communication networks, KVM switch with web interface to provide remote console for the desktop computers and a web controlled power distribution switch.
 
@@ -37,7 +37,7 @@ There are 2 internal Ethernet network and one external Ethernet network in the d
 
 There are two independent internal Ethernet networks. All desktop computers of the development environment are connected to both internal networks. Both networks are 1Gb and have a 16 port unmanned switch (Cisco SG100-16). One network is used for management traffic and traffic that is to/from the ITTC network (through the 'router' host). The other network is dedicated to data transfer between the compute notes.
 
-### <a id="Console">Console</a>
+### Console
 
 All 10 cluster desktop computers have console management through a Dell PowerEdge 2161DS-2 KVM switch with the  web address of https://armoredconsole.ittc.ku.edu. The console of each desktop can used remotely through the web interface.
 
@@ -46,7 +46,7 @@ All 10 cluster desktop computers have console management through a Dell PowerEdg
 All desktop computers, network switches, and console KVM switch are powered through the Power Distribution Unit switch. Each outlet of the PDU can be individually turned on and off through a web interface. The web address of the PDU is TBS.
 
 
-## <a id="Software">Software</a>
+## Software
 
 #### Operating Systems
 
