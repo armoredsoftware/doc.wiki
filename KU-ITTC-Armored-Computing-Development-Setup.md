@@ -6,25 +6,29 @@ For information on the cabling of the hardware see [KU ITTC Armored Computing De
 
 The BIOS of each desktop in the cluster must be configure for ease of use in the environment.
 
-1. The settings for the behaviour of the desktop haver AC power has been applied must be set to power up the desktop so that the remove power switch can be utilized.
+1. The settings for the behaviour of the desktop after AC power has been applied must be set to power up the desktop so that the remove power switch can be utilized.
   1. This should be done at the hardware console to ensure success
   1. At the hardware console select the "Print Screen" key.
   1. A box will appear on the screen giving the user a list of SIPs to select. Use the mouse to select the SIP that is connected to the desktop you want to do BIOS setup on.
   1. Cycle power on the desktop to get it to start booting up into the BIOS.
   1. At the BIOS flash screen hit the F12 key.
   1. At the "Boot Device Menu" screen arrow down to "* System Setup".
+  1. In the System Setup screen select "Settings->Power Management->AC Recovery".
+    1. Select radio button "Power On".
+    1. Click the "Apply" button.
+
+1. Repeat for all of the desktops.
+
+With the "Power up after AC on" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer.
+
+1. At your own desktop, open a web browser window to [aramoredconsole](https://armoredconsole.ittc.ku.edu). 1. Log into the web console. The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to have access to the 'admin' repository to see the username/password wiki page.
+1. At your own desktop, open a web browser window to [armoredpdu](http://armoredpdu.ittc.ku.edu/). The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-pdu-username-and-password). You must have access to the 'admin' repository to see the username/password wiki page.
+1. 
   1. In the System Setup screen select "Settings->General->Boot Sequence".
     1. Select "Onboard Network Controller" if it is not already selected.
     1. On the upper right hand corner select "Onboard Network Controller" and the click the up arrow button
 until "Onboard Network Controller" is the top most item in the list.
     1. Click the "Apply" button.
-1. Repeat for all of the desktops.
-
-With the "Power up after AC on" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer.
-
-1. At your own desktop, open a web browser window to [aramoredconsole](https://armoredconsole.ittc.ku.edu). 1. Log into the web console. The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to have access o the 'admin' repository to see the username/password wiki page.
-1. You need to 
-
 
 # Software Initial Environment Configuration
 
