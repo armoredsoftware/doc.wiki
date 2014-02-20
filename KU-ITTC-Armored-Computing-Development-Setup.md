@@ -1,10 +1,11 @@
 # Hardware Configuration
 
 For information on the cabling of the hardware see [KU ITTC Armored Computing Development Environment/Hardware](KU-ITTC-Armored-Computing-Development-Environment#wiki-hardware).
+The location of the cluster hardware is [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password).
 
 ## Cluster Desktop BIOS Setup
 
-The BIOS of each desktop in the cluster must be configure for ease of use in the environment.
+The BIOS of each desktop in the cluster must be configured for ease of use in the environment.
 
 1. The settings for the behaviour of the desktop after AC power has been applied must be set to power up the desktop so that the remove power switch can be utilized.
   1. This should be done at the hardware console to ensure success
