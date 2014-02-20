@@ -22,7 +22,7 @@ until "Onboard Network Controller" is the top most item in the list.
 
 With the "Power up after AC on" set we can use the web web console to finish configuring the BIOS from your own desktop computer.
 
-1. At your own desktop, open a web browser window to [http://armoredconsole.ittc.ku.edu].
+1. At your own desktop, open a web browser window to [aramoredconsole](https://armoredconsole.ittc.ku.edu). The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to have access o the 'admin' repository to see the username/password wiki page.
 
 
 
