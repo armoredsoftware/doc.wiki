@@ -1,5 +1,8 @@
-# Initial Environment Configuration
+# Hardware Configuration
 
+For information on the cabling of the hardware see 
+
+# Software Initial Environment Configuration
 
 ## Router/Control Computer
 ### Operating System
