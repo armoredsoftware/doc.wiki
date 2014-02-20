@@ -3,7 +3,7 @@ The KU Armored Software development environment has a software component and a h
   * Computers
   * Networks
   * [Console](#Console)
-  * [Power Distribution](#PowerDist)
+  * [Power Distribution](#power_distribution)
 * [Software](#Software)
   * Operating System
   * Zen
@@ -41,7 +41,7 @@ There are two independent internal Ethernet networks. All desktop computers of t
 
 All 10 cluster desktop computers have console management through a Dell PowerEdge 2161DS-2 KVM switch with the  web address of https://armoredconsole.ittc.ku.edu. The console of each desktop can used remotely through the web interface.
 
-### <a id="PowerDist">Power Distribution</a>
+### Power Distribution
 
 All desktop computers, network switches, and console KVM switch are powered through the Power Distribution Unit switch. Each outlet of the PDU can be individually turned on and off through a web interface. The web address of the PDU is TBS.
 
