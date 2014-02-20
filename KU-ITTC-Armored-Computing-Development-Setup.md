@@ -109,6 +109,8 @@ TBS
 
 ## Compute Note
 
-The 'router' host must be setup before setting up any compute nodes. The compute node BIOS must be setup for Network Boot in order to utilize the PXE servier on the 'router' host. 
+The 'router' host must be setup before setting up any compute nodes. The compute node BIOS must be setup for Network Boot in order to utilize the PXE servier on the 'router' host. The information to setup the BIOS can be found [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Setup#wiki-cluster-desktop-bios-setup).
+
+Since we are going to kickstart a new OS onto the computer there is no need for a graceful shutdown of the computer. 
 
 TBS
