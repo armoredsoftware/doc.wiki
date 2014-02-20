@@ -21,18 +21,36 @@ The BIOS of each desktop in the cluster must be configure for ease of use in the
 
 With the "AC Recovery->PowerOn" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer.
 
-1. At your own desktop, open a web browser window to [aramoredconsole](https://armoredconsole.ittc.ku.edu). 1. Log into the web console. The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to have access to the 'admin' repository to see the username/password wiki page.
 1. At your own desktop, open a web browser window to [armoredpdu](http://armoredpdu.ittc.ku.edu/). The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-pdu-username-and-password). You must have access to the 'admin' repository to see the username/password wiki page.
   1. Select the "Device" tab.
   1. Select the "Loads" display.
     1. From this display you can turn the power on and off for the various devices plugged into the PDU by pressing a green button in the "State" column. This will popup a dialog for turning the device on or off.
     1. NOTE: Turning the device OFF is a like pulling the power plug. This is NOT a unix 'shutdown' command. 
-1. 
-  1. In the System Setup screen select "Settings->General->Boot Sequence".
-    1. Select "Onboard Network Controller" if it is not already selected.
-    1. On the upper right hand corner select "Onboard Network Controller" and the click the up arrow button
-until "Onboard Network Controller" is the top most item in the list.
+  1. If the computer you are to work on is not "On" then turn it on.
+  1. Ensure that the following are also ON:
+    * KVM01
+    * External Network Ethernet Switch
+1. At your own desktop, open a web browser window to [aramoredconsole](https://armoredconsole.ittc.ku.edu).
+1. Log into the web console. The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to have access to the 'admin' repository to see the username/password wiki page.
+  1. Select the computer from the "Server" column to see its console. You may have to go through a couple of steps to get the JavaApp running (this will be the console in a separate window). 
+1. Either reboot the computer from the console or cycle power on the computer using the PDU.
+1. At the console window (you will probably see a "No Signal" message) start hitting the "F12" key as fast as can an keep doing it until you see the console signal appear).
+  1. On these Del T3500 the BIOS slash screen is just about finished at the same time that the console appears so you generally have less than 1 sec to get the console to see the "F12" key press.
+  1. Set the BIOS to use Net Boot first: (This is so that we can use PXE boot to do the kickstart).
+    1. In the System Setup screen select "Settings->General->Boot Sequence".
+      1. Select "Onboard Network Controller" if it is not already selected.
+      1. On the upper right hand corner select "Onboard Network Controller" and the click the up arrow button until "Onboard Network Controller" is the top most item in the list.
     1. Click the "Apply" button.
+  1. Set the BIOS to use the TPM (we will want the TPM when we are working on the vTPM).
+    1. In the System setup screen select "Settings->Security->TPM Security".
+      1. Select "TPM Security".
+      1. Select "Activate"
+    1. Click the "Apply" button.
+  1. Set the BIOS to enable Virtualization.
+    1. In the System setup screen select "Settings->Virtualization_Support->Virtualization".
+      1. Select "Enable Intel Virtualization Technology".
+    1. Click the "Apply" button.
+  1. Click the "Exit button.
 
 # Software Initial Environment Configuration
 
