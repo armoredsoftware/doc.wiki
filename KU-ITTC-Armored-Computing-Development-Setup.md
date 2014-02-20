@@ -16,13 +16,16 @@ The BIOS of each desktop in the cluster must be configure for ease of use in the
   1. In the System Setup screen select "Settings->Power Management->AC Recovery".
     1. Select radio button "Power On".
     1. Click the "Apply" button.
-
+  1. Click the "Exit" button.
 1. Repeat for all of the desktops.
 
-With the "Power up after AC on" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer.
+With the "AC Recovery->PowerOn" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer.
 
 1. At your own desktop, open a web browser window to [aramoredconsole](https://armoredconsole.ittc.ku.edu). 1. Log into the web console. The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to have access to the 'admin' repository to see the username/password wiki page.
 1. At your own desktop, open a web browser window to [armoredpdu](http://armoredpdu.ittc.ku.edu/). The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-pdu-username-and-password). You must have access to the 'admin' repository to see the username/password wiki page.
+  1. Select the "Device" tab.
+  1. Select the "Loads" display.
+    1. From this display you can turn the power on and off for the various devices plugged into the PDU by pressing a green button in the "State" column. This will popup a dialog for turning the device on or off. 
 1. 
   1. In the System Setup screen select "Settings->General->Boot Sequence".
     1. Select "Onboard Network Controller" if it is not already selected.
