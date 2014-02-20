@@ -3,7 +3,7 @@ The KU Armored Software development environment has a software component and a h
   * Computers
   * Networks
   * [Console](#Console)
-  * [Power Distribution](#power_distribution)
+  * [Power Distribution](#wiki-power-distribution)
 * [Software](#Software)
   * Operating System
   * Zen
