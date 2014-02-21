@@ -32,9 +32,7 @@ With the "AC Recovery->PowerOn" set we can use the web console, and if needed th
   1. Ensure that the following are also ON:
     * KVM01
     * External Network Ethernet Switch
-1. At your own desktop, open a web browser window to [aramoredconsole](https://armoredconsole.ittc.ku.edu).
-1. Log into the web console. The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to have access to the 'admin' repository to see the username/password wiki page.
-  1. Select the computer from the "Server" column to see its console. You may have to go through a couple of steps to get the JavaApp running (this will be the console in a separate window). 
+1. Bring up a console to the computer. See [](https://github.com/armoredsoftware/doc/wiki/_preview#wiki-console) for information concerning web consoles.
 1. Either reboot the computer from the console or cycle power on the computer using the PDU.
 1. At the console window (you will probably see a "No Signal" message) start hitting the "F12" key as fast as can an keep doing it until you see the console signal appear).
   1. On these Del T3500 the BIOS slash screen is just about finished at the same time that the console appears so you generally have less than 1 sec to get the console to see the "F12" key press.
@@ -112,6 +110,12 @@ TBS
 
 The 'router' host must be setup before setting up any compute nodes. The compute node BIOS must be setup for Network Boot in order to utilize the PXE servier on the 'router' host. The information to setup the BIOS can be found [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Setup#wiki-cluster-desktop-bios-setup).
 
-Since we are going to kickstart a new OS onto the computer there is no need for a graceful shutdown of the computer. 
+Since we are going to kickstart a new OS onto the computer there is no need for a graceful shutdown of the computer.
+
+Load a fresh CentOS6.5 OS onto a compute node:
+1. Open up a console on the compute node:
+  1. See [here](https://github.com/armoredsoftware/doc/wiki/_preview#wiki-console) for information concerning web console of cluster computers.
+1. Cycle power on the computer using the PDU web interface.
+  1. See [here]() for information on how.
 
 TBS
