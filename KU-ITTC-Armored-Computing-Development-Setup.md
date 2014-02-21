@@ -2,7 +2,7 @@
 
 For information on the cabling of the hardware see [KU ITTC Armored Computing Development Environment/Hardware](KU-ITTC-Armored-Computing-Development-Environment#wiki-hardware).
 
-The psychical location of the cluster hardware is [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password).
+The psychical location of the cluster hardware is described [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-cluster-hardware-location).
 
 ## Cluster Desktop BIOS Setup
 
