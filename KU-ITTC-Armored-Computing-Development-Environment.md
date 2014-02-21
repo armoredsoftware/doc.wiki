@@ -12,6 +12,7 @@ The KU Armored Software development environment has a software component and a h
     * [Compute Nodes](#ComputeNodeUse)
   * [Initial Environment Setup](KU-ITTC-Armored-Computing-Development-Setup)
 
+![Armored Software Development Hardware diagram.](pictures/CloudHardware.png)
 
 ## Hardware
 
