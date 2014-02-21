@@ -10,7 +10,7 @@ The KU Armored Software development environment has a software component and a h
   * [Using the Development Environment](#UseOfDevEnv)
     * [Router](#RouterUse)
     * [Compute Nodes](#ComputeNodeUse)
-  * [Initial Environment Setup](KU-ITTC-Armored-Computing-Development-Setup)
+* [Initial Environment Setup](KU-ITTC-Armored-Computing-Development-Setup) is on a separate page.
 
 
 
