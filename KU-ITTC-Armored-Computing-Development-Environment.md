@@ -13,7 +13,7 @@ The KU Armored Software development environment has a software component and a h
   * [Initial Environment Setup](KU-ITTC-Armored-Computing-Development-Setup)
 
 ![Armored Software Development Hardware diagram.](pictures/CloudHardware.png)
-
+bfd5201a15fdfb28f098fe5d202905593bee3925
 ## Hardware
 
 The hardware in the Armored Computing Development Environment is composed of desktop computers, two 1Gbit independent communication networks, KVM switch with web interface to provide remote console for the desktop computers and a web controlled power distribution switch.
