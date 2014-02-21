@@ -44,10 +44,27 @@ There are two independent internal Ethernet networks. All desktop computers of t
 
 All 10 cluster desktop computers have console management through a Dell PowerEdge 2161DS-2 KVM switch with the  web address of https://armoredconsole.ittc.ku.edu. The console of each desktop can used remotely through the web interface.
 
+To use the console do the following:
+
+1. Open a web browser at https://armoredconsole.ittc.ku.edu.
+1. Log in using the username and password found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to be an authorized user to see the username/password wiki page.
+1. In the "Connections" tab click on the name of the console that you want to use.
+  1. If the name is gray insteand of blue then there is no signal from the computer console. This is probably because it is powered down.
+1. A Java Applet will run in a new window showing you the chosen console.
+
 ### Power Distribution
 
 All desktop computers, network switches, and console KVM switch are powered through the Power Distribution Unit switch. Each outlet of the PDU can be individually turned on and off through a web interface. The web address of the PDU is http://armoredpdu.ittc.ku.edu .
 
+To cycle the power (or just to turn on ) of a device powered through the PDU, do the following:
+
+1. Open a web browser at https://armoredpdu.ittc.ku.edu.
+1. Log in using the username and password found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-pdu-username-and-password). You will need to be an authorized user to see the username/password wiki page.
+1. Click the "Device" tab.
+1. Click the "Loads" tool bar item.
+1. Clock in the "Status" column on the row of the device you want to power cycle or change power state.
+  * To cycle power click the "Cycle" button of the status popup.
+  * To Power Up/Down click the "On" or "Off" button of the status popup.
 
 ## Software
 
