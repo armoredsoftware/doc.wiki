@@ -12,11 +12,13 @@ The KU Armored Software development environment has a software component and a h
     * [Compute Nodes](#ComputeNodeUse)
   * [Initial Environment Setup](KU-ITTC-Armored-Computing-Development-Setup)
 
-![Armored Software Development Hardware diagram.](https://raw2.github.com/armoredsoftware/doc/master/pictures/CloudHardware.png)
+
 
 ## Hardware
 
 The hardware in the Armored Computing Development Environment is composed of desktop computers, two 1Gbit independent communication networks, KVM switch with web interface to provide remote console for the desktop computers and a web controlled power distribution switch.
+
+![Armored Software Development Hardware diagram.](https://raw2.github.com/armoredsoftware/doc/master/pictures/CloudHardware.png)
 
 The Development Environment hardware is located in the old Cold Room in room 219 of Nichols Hall.
 
