@@ -23,10 +23,7 @@ The BIOS of each desktop in the cluster must be configured for ease of use in th
 
 With the "AC Recovery->PowerOn" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer.
 
-1. At your own desktop, open a web browser window to [armoredpdu](http://armoredpdu.ittc.ku.edu/). The username and password are found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-pdu-username-and-password). You must have access to the 'admin' repository to see the username/password wiki page.
-  1. Select the "Device" tab.
-  1. Select the "Loads" display.
-    1. From this display you can turn the power on and off for the various devices plugged into the PDU by pressing a green button in the "State" column. This will popup a dialog for turning the device on or off.
+1. Use the web interface of the PDU to ensure the computer is turned on. See [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#wiki-power-distribution) for more information.
     1. NOTE: Turning the device OFF is a like pulling the power plug. This is NOT a unix 'shutdown' command. 
   1. If the computer you are to work on is not "On" then turn it on.
   1. Ensure that the following are also ON:
