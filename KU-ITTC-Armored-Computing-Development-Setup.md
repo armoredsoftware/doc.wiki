@@ -113,6 +113,7 @@ Load a fresh CentOS6.5 OS onto a compute node:
 1. Open up a console on the compute node:
   1. See [here](https://github.com/armoredsoftware/doc/wiki/_preview#wiki-console) for information concerning web console of cluster computers.
 1. Cycle power on the computer using the PDU web interface.
-  1. See [here]() for information on how.
+  1. See [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#wiki-power-distribution) for information on how.
+1. In the web console, when the bootup squence 
 
 TBS
