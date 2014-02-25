@@ -111,10 +111,24 @@ Since we are going to kickstart a new OS onto the computer there is no need for 
 
 Load a fresh CentOS6.5 OS onto a compute node:
 
-1. Open up a console on the compute node:
+1. Open up a console on the compute node to kickstart:
   1. See [here](#wiki-console) for information concerning web console of cluster computers.
 1. Cycle power on the computer using the PDU web interface.
-  1. See [here](#wiki-power-distribution) for information on how.
-1. In the web console, when the bootup squence 
+  1. See [here](#wiki-power-distribution) for information on how to cycle power on cluster devices.
+1. Bring the compute node web console to the top of the desktop.
+1. In the web console, when the bootup sequence reaches a screen title "Armored Boot Menu" hit the keyboard down arrow key until you reach the menu item "Cent0S 6.5x86_64 Compute Dom0 (NODEID=0, Tab to change)".
+1. Press the Tab key on the key board.
+  1. The kickstart file must be given the compute node ID/Number in order to correctly set the compute node's IP address. This will be 10.100.0.<ID>. 
+1. You will presented with the a kernel command line that ends with "NODEID=0". Replace the "0" with your node id then press your keyboard <RETURN> key.
+  1. In our cluster we only have ID's 1 through 8.
+1. You will see the kickstart messages and screens on the console.
+  1. This kickstart process will take about 15 minutes.
+  2. When the process is finished the computer will reboot.
+1. When the computer reboots, let it proceed without interruption.
+  1. In other words, you will see the "Armored Boot Menu" again to let it time out. It takes 10 seconds for the menu to time out.
+1. When the boot is finished you will see the login prompt:
+```
+compute<num> login:
+```
 
 TBS
