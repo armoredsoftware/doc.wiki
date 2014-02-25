@@ -110,10 +110,11 @@ The 'router' host must be setup before setting up any compute nodes. The compute
 Since we are going to kickstart a new OS onto the computer there is no need for a graceful shutdown of the computer.
 
 Load a fresh CentOS6.5 OS onto a compute node:
+
 1. Open up a console on the compute node:
-  1. See [here](https://github.com/armoredsoftware/doc/wiki/_preview#wiki-console) for information concerning web console of cluster computers.
+  1. See [here](#wiki-console) for information concerning web console of cluster computers.
 1. Cycle power on the computer using the PDU web interface.
-  1. See [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#wiki-power-distribution) for information on how.
+  1. See [here](#wiki-power-distribution) for information on how.
 1. In the web console, when the bootup squence 
 
 TBS
