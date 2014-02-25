@@ -113,6 +113,8 @@ TBS
 
 The 'router' host must be setup before setting up any compute nodes. The compute node BIOS must be setup for Network Boot in order to utilize the PXE servier on the 'router' host. The information to setup the BIOS can be found [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Setup#wiki-cluster-desktop-bios-setup).
 
+### Kickstart CentOS 6.5
+
 Since we are going to kickstart a new OS onto the computer there is no need for a graceful shutdown of the computer.
 
 Load a fresh CentOS6.5 OS onto a compute node:
@@ -143,4 +145,34 @@ A NODEID=0 is not allowed. Change the NODEID from the PXE menu using <TAB> key.
 compute<num> login:
 ```
 
-TBS
+### Xen Setup
+
+1. Use a Terminal window from your desktop computer to SSH into the router 'tuna.ittc.ku.ed' using your own
+username and password.
+1. ssh from 'tuna' into the compute node your are setting up:
+```
+ssh armored@compute<num>
+```
+where \<num> is the compute node number. Use the password 'armored'.
+1. At the 'armored' home directory there is a script to make a clone of the 'code' Armored Software repository. Do the following to execute the script.
+```
+./git-armored-code.sh
+```
+1. cd from the 'armored' home directory to the compute/networking directory and execute the networking script that is for use with an Armored kickstarted compute node.
+```
+cd ~/code/INSTALL/smallDesktopCloud/networking
+sudo ./network-kickstart.sh
+```
+1. Install the XenServer Core software. Note that this was not done in the kickstart since the XenServer Core is very Alpha and prone to problems. Errors with installation are easier to deal with from the command line than from within kickstart. Do the following:
+```
+cd cd ~/code/INSTALL/smallDesktopCloud/xen
+sudo ./xencoreinstall.sh
+sudo reboot
+```
+
+1. Configure the xen hypervisor, xen networking, and some other xen stuff. 
+```
+cd cd ~/code/INSTALL/smallDesktopCloud/xen
+sudo ./xencorepostinstall.sh
+sudo reboot
+```
