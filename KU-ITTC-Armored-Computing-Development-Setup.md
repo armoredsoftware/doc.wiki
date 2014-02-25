@@ -1,5 +1,5 @@
 * [Hardware Configuration](#wiki-hardware-configuration)
-  * [Cluster Desktop BIOS Setup]()
+  * [Cluster Desktop BIOS Setup](#wiki-cluster-desktop-bios-setup)
 * [Software Initial Environment Configuration](#wiki-software-initial-environment-configuration)
   * [Router/Control Computer](#wiki-routercontrol-computer)
   * [Compute Node]()
