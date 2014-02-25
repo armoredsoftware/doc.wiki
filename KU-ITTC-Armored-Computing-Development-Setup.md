@@ -1,6 +1,7 @@
 * [Hardware Configuration](#wiki-hardware-configuration)
+  * [Cluster Desktop BIOS Setup]()
 * [Software Initial Environment Configuration](#wiki-software-initial-environment-configuration)
-  * [Router/Control Computer]()
+  * [Router/Control Computer](#wiki-routercontrol-computer)
   * [Compute Node]()
 
 # Hardware Configuration
