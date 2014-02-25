@@ -21,7 +21,7 @@ The BIOS of each desktop in the cluster must be configured for ease of use in th
   1. Click the "Exit" button.
 1. Repeat for all of the desktops.
 
-With the "AC Recovery->PowerOn" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer.
+With the "AC Recovery->PowerOn" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer. BUT the web console is slow to configure the USB devices (keyboard and mouse) on power up so in some instances it is not possible to get the "F12" key stroke through to the BIOS bootup before it has finished so the boot proceeds onward. If you encounter this issue the you will have to use the physical console for all of the BIOS setup.
 
 1. Use the web interface of the PDU to ensure the computer is turned on. See [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#wiki-power-distribution) for more information.
     1. NOTE: Turning the device OFF is a like pulling the power plug. This is NOT a unix 'shutdown' command. 
