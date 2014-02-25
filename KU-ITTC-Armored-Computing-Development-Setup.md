@@ -1,4 +1,7 @@
+* [Hardware Configuration](#wiki-hardware-configuration)
 * [Software Initial Environment Configuration](#wiki-software-initial-environment-configuration)
+  * [Router/Control Computer]()
+  * [Compute Node]()
 
 # Hardware Configuration
 
@@ -105,7 +108,7 @@ TBS
 
 TBS
 
-## Compute Note
+## Compute Node
 
 The 'router' host must be setup before setting up any compute nodes. The compute node BIOS must be setup for Network Boot in order to utilize the PXE servier on the 'router' host. The information to setup the BIOS can be found [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Setup#wiki-cluster-desktop-bios-setup).
 
