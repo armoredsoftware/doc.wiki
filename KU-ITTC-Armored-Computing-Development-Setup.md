@@ -8,7 +8,7 @@
 
 For information on the cabling of the hardware see [KU ITTC Armored Computing Development Environment/Hardware](KU-ITTC-Armored-Computing-Development-Environment#wiki-hardware).
 
-The psychical location of the cluster hardware is described [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-cluster-hardware-location).
+The physical location of the cluster hardware is described [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-cluster-hardware-location).
 
 ## Cluster Desktop BIOS Setup
 
@@ -27,7 +27,7 @@ The BIOS of each desktop in the cluster must be configured for ease of use in th
   1. Click the "Exit" button.
 1. Repeat for all of the desktops.
 
-With the "AC Recovery->PowerOn" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer. BUT the web console is slow to configure the USB devices (keyboard and mouse) on power up so in some instances it is not possible to get the "F12" key stroke through to the BIOS bootup before it has finished so the boot proceeds onward. If you encounter this issue the you will have to use the physical console for all of the BIOS setup.
+With the "AC Recovery->PowerOn" set we can use the web console, and if needed the web PDU, to finish configuring the cluster desktop BIOS's from your own desktop computer. BUT the web console is slow to configure the USB devices (keyboard and mouse) on power up so in some instances it is not possible to get the "F12" key stroke through to the BIOS bootup before it has finished causing the boot process to continue. If you encounter this issue then you will have to use the physical console for all of the BIOS setup.
 
 1. Use the web interface of the PDU to ensure the computer is turned on. See [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#wiki-power-distribution) for more information.
     1. NOTE: Turning the device OFF is a like pulling the power plug. This is NOT a unix 'shutdown' command. 
@@ -37,8 +37,8 @@ With the "AC Recovery->PowerOn" set we can use the web console, and if needed th
     * External Network Ethernet Switch
 1. Bring up a console to the computer. See [](https://github.com/armoredsoftware/doc/wiki/_preview#wiki-console) for information concerning web consoles.
 1. Either reboot the computer from the console or cycle power on the computer using the PDU.
-1. At the console window (you will probably see a "No Signal" message) start hitting the "F12" key as fast as can an keep doing it until you see the console signal appear).
-  1. On these Del T3500 the BIOS slash screen is just about finished at the same time that the console appears so you generally have less than 1 sec to get the console to see the "F12" key press.
+1. At the console window (you will probably see a "No Signal" message) start hitting the "F12" key as fast as you can and keep doing it until you see the console signal appear).
+  1. On these Dell T3500 the BIOS splash screen is just about finished at the same time that the console appears so you generally have less than 1 sec to get the console to see the "F12" key press.
   1. Set the BIOS to use Net Boot first: (This is so that we can use PXE boot to do the kickstart).
     1. In the System Setup screen select "Settings->General->Boot Sequence".
       1. Select "Onboard Network Controller" if it is not already selected.
@@ -59,7 +59,7 @@ With the "AC Recovery->PowerOn" set we can use the web console, and if needed th
 
 ## Router/Control Computer
 ### Operating System
-The 'router' software can be setup before before the remainder of the development environment hardware and software. The 'router' must have the 2 extra Ethernet NICs installed before software setup.
+The 'router' software can be setup before the remainder of the development environment hardware and software. The 'router' must have the 2 extra Ethernet NICs installed before software setup.
 
 Kickstart the router computer to an ITTC Fedora 20 install. See the ITTC sysadmins if you do not know how to do this. Here is a quick and dirty HOWTO:
 
@@ -73,7 +73,7 @@ The installation will take a very long time (more than 45 minutes).
 
 ### Router Networking and PXE Boot
 
-The 'router' computer provides Network Address Translation and DNS for development environment so the nodes may easily reach the external network (ITTC). The 'router' uses the dnsmasq service for NAT and DNS. dnsmasq is also used to privide DHCP to aid in PXE booting. To setup the NAT, DNS and DHCP do the following:
+The 'router' computer provides Network Address Translation and DNS for the development environment so the nodes may easily reach the external network (ITTC). The 'router' uses the dnsmasq service for NAT and DNS. dnsmasq is also used to provide DHCP to aid in PXE booting. To setup the NAT, DNS and DHCP do the following:
 Get a clone of the Armored Computing 'code' repository if you do not have it already.
 
 1. cd to a directory where you want to place the clone
@@ -120,9 +120,9 @@ Since we are going to kickstart a new OS onto the computer there is no need for 
 Load a fresh CentOS6.5 OS onto a compute node:
 
 1. Open up a console on the compute node to kickstart:
-  1. See [here](#wiki-console) for information concerning web console of cluster computers.
+  1. See [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#wiki-console) for information concerning web console of cluster computers.
 1. Cycle power on the computer using the PDU web interface.
-  1. See [here](#wiki-power-distribution) for information on how to cycle power on cluster devices.
+  1. See [here](https://github.com/armoredsoftware/doc/wiki/KU-ITTC-Armored-Computing-Development-Environment#wiki-power-distribution) for information on how to cycle power on cluster devices.
 1. Bring the compute node web console to the top of the desktop.
 1. In the web console, when the bootup sequence reaches a screen title "Armored Boot Menu" hit the keyboard down arrow key until you reach the menu item "Cent0S 6.5x86_64 Compute Dom0 (NODEID=0, Tab to change)".
   1. You only have 10 seconds to press any key on the keyboard to stop the default boot sequence.
@@ -147,7 +147,7 @@ compute<num> login:
 
 ### Xen Setup
 
-1. Use a Terminal window from your desktop computer to SSH into the router 'tuna.ittc.ku.ed' using your own
+1. Use a Terminal window from your desktop computer to SSH into the router 'tuna.ittc.ku.edu' using your own
 username and password.
 1. ssh from 'tuna' into the compute node your are setting up:
 ```
@@ -172,7 +172,7 @@ sudo reboot
 
 1. Configure the xen hypervisor, xen networking, and some other xen stuff. 
 ```
-cd cd ~/code/INSTALL/smallDesktopCloud/xen
+cd ~/code/INSTALL/smallDesktopCloud/xen
 sudo ./xencorepostinstall.sh
 sudo reboot
 ```
