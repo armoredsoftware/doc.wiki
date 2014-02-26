@@ -20,7 +20,7 @@ The hardware in the Armored Computing Development Environment is composed of des
 
 ![Armored Software Development Hardware diagram.](https://raw2.github.com/armoredsoftware/doc/master/pictures/CloudHardware.png)
 
-The physical location of the cluster hardware can be found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-cluster-hardware-location)
+The physical location of the cluster hardware is described [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-cluster-hardware-location)
 
 ### Computers
 
