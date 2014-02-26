@@ -20,7 +20,7 @@ The hardware in the Armored Computing Development Environment is composed of des
 
 ![Armored Software Development Hardware diagram.](https://raw2.github.com/armoredsoftware/doc/master/pictures/CloudHardware.png)
 
-The Development Environment hardware is located in the old Cold Room in room 219 of Nichols Hall.
+The physical location of the cluster hardware can be found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-cluster-hardware-location)
 
 ### Computers
 
