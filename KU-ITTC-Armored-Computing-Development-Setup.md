@@ -91,7 +91,7 @@ Setup the PXE boot service that allows the compute nodes to be kickstarted with 
 1. use the same directory as for the dnsmasq setup above.
 2. Perform the following shell commands:
 ```
-> sudo ./pxe.h
+> sudo ./pxe.sh
 ```
 
 Look back through the output to make sure there were no errors.
@@ -165,7 +165,7 @@ sudo ./network-kickstart.sh
 ```
 1. Install the XenServer Core software. Note that this was not done in the kickstart since the XenServer Core is very Alpha and prone to problems. Errors with installation are easier to deal with from the command line than from within kickstart. Do the following:
 ```
-cd cd ~/code/INSTALL/smallDesktopCloud/xen
+cd ~/code/INSTALL/smallDesktopCloud/xen
 sudo ./xencoreinstall.sh
 sudo reboot
 ```
