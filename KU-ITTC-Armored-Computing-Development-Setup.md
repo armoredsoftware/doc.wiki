@@ -165,14 +165,14 @@ sudo ./network-kickstart.sh
 ```
 1. Install the XenServer Core software. Note that this was not done in the kickstart since the XenServer Core is very Alpha and prone to problems. Errors with installation are easier to deal with from the command line than from within kickstart. Do the following:
 ```
-cd ~/code/INSTALL/smallDesktopCloud/xen
+cd ~/code/INSTALL/smallDesktopCloud/compute/xen
 sudo ./xencoreinstall.sh
 sudo reboot
 ```
 
 1. Configure the xen hypervisor, xen networking, and some other xen stuff. 
 ```
-cd ~/code/INSTALL/smallDesktopCloud/xen
+cd ~/code/INSTALL/smallDesktopCloud/compute/xen
 sudo ./xencorepostinstall.sh
 sudo reboot
 ```
