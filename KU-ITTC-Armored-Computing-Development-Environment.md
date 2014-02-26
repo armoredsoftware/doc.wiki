@@ -1,5 +1,5 @@
 The KU Armored Software development environment has a software component and a hardware component:
-* [Hareware](#wiki-hardware)
+* [Hardware](#wiki-hardware)
   * Computers
   * Networks
   * [Console](#wiki-console)
@@ -26,7 +26,7 @@ The Development Environment hardware is located in the old Cold Room in room 219
 
 There are a total of 10 desktop computers comprising the Armored Computing Development Environment.
 
-1 Desktop computer is a dedicated router/control host. If routes network traffic between the external world (ITTC network) and the managed network of the Development Environment. When using OpenStack this host is also the host for the control service of OpenStack excluding the Networking service. The host name of the 'router' computer is tuna.ittc.ku.edu.
+1 Desktop computer is a dedicated router/control host. It routes network traffic between the external world (ITTC network) and the managed network of the Development Environment. When using OpenStack this host is also the host for the control service of OpenStack excluding the Networking service. The host name of the 'router' computer is tuna.ittc.ku.edu.
 
 1 Desktop computer is dedicated for use as the OpenStack Neworking service.
 
@@ -36,7 +36,7 @@ Each desktop is a Dell T3500 with 16GB of memory and two 1Gb Ethernet network in
 
 ### Network
 
-There are 2 internal Ethernet network and one external Ethernet network in the development environment. The external network is the ITTC network. It connects only to the 'router' host of the development environment.
+There are 2 internal Ethernet networks and one external Ethernet network in the development environment. The external network is the ITTC network. It connects only to the 'router' host of the development environment.
 
 There are two independent internal Ethernet networks. All desktop computers of the development environment are connected to both internal networks. Both networks are 1Gb and have a 16 port unmanned switch (Cisco SG100-16). One network is used for management traffic and traffic that is to/from the ITTC network (through the 'router' host). The other network is dedicated to data transfer between the compute notes.
 
@@ -49,7 +49,7 @@ To use the console do the following:
 1. Open a web browser at https://armoredconsole.ittc.ku.edu.
 1. Log in using the username and password found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-console-username-and-password). You will need to be an authorized user to see the username/password wiki page.
 1. In the "Connections" tab click on the name of the console that you want to use.
-  1. If the name is gray insteand of blue then there is no signal from the computer console. This is probably because it is powered down.
+  1. If the name is gray instead of blue then there is no signal from the computer console. This is probably because it is powered down.
 1. A Java Applet will run in a new window showing you the chosen console.
 
 ### Power Distribution
@@ -62,9 +62,9 @@ To cycle the power (or just to turn on ) of a device powered through the PDU, do
 1. Log in using the username and password found [here](https://github.com/armoredsoftware/admin/wiki/KU-ITTC-Development-Environment-Private-Info#wiki-pdu-username-and-password). You will need to be an authorized user to see the username/password wiki page.
 1. Click the "Device" tab.
 1. Click the "Loads" tool bar item.
-1. Clock in the "Status" column on the row of the device you want to power cycle or change power state.
-  * To cycle power click the "Cycle" button of the status popup.
-  * To Power Up/Down click the "On" or "Off" button of the status popup.
+1. Click in the "Status" column on the row of the device you want to power cycle or change power state.
+  * To cycle power click the "Cycle" button of the status pop-up.
+  * To Power Up/Down click the "On" or "Off" button of the status pop-up.
 
 ## Software
 
