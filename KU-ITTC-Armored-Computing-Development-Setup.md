@@ -160,7 +160,7 @@ where \<num> is the compute node number. Use the password 'armored'.
 ```
 1. cd from the 'armored' home directory to the compute/networking directory and execute the networking script that is for use with an Armored kickstarted compute node.
 ```
-cd ~/code/INSTALL/smallDesktopCloud/networking
+cd ~/code/INSTALL/smallDesktopCloud/compute/networking
 sudo ./network-kickstart.sh
 ```
 1. Install the XenServer Core software. Note that this was not done in the kickstart since the XenServer Core is very Alpha and prone to problems. Errors with installation are easier to deal with from the command line than from within kickstart. Do the following:
