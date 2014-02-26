@@ -6,7 +6,7 @@ The KU Armored Software development environment has a software component and a h
   * [Power Distribution](#wiki-power-distribution)
 * [Software](#wiki-software)
   * Operating System
-  * Zen
+  * Xen
   * [Using the Development Environment](#UseOfDevEnv)
     * [Router](#RouterUse)
     * [Compute Nodes](#ComputeNodeUse)
