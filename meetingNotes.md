@@ -1,3 +1,108 @@
+#### Meeting Notes - Wed May 14 - 10:00am
+
+#### Participants
+
+* Perry, Prasad, Andy, Leon
+
+#### Agenda
+
+* Debrief the kickoff and HCSS
+
+#### Notes
+
+* Will add notes from HCSS, the kickoff and post-kickoff to another
+  entry on the wiki
+  
+#### Actions
+
+* None
+
+---
+
+#### Ed Bishop Kickoff Meeting Notes - 9 May 2014 - 10:30 AM
+
+#### Participants
+
+* University of Kansas:  Dr. Perry Alexander (Presenter) and Dr. Andy Gill
+* Southern Cross Engineering:  Ed Bishop
+* Government:  Tim Thimmesch, Frank Taylor, Alice Pelkey, Jim
+  Rauscher, Orville Stockland, Anita Woodley, Marchon Gregory, Pete
+  Loscocco 
+
+#### Agenda
+
+* Describe the ArmoredSoftware program
+* Gather information from the customer
+
+#### Notes
+
+Dr. Alexander presented the slides provided via soft copy to
+Mr. Thimmesch on May 9, 2014. 
+
+* Pete Loscocco explained that in place of the TRP acronym, we should
+  use SVP (Supervisor Virtual Platform).
+* Orville Stockland suggested that OPEN STACK legacy includes USC,
+  CMU, Aerospace, Hewlett Packard and others.  Also McAfee and Black
+  Duck Software are notable validators 
+* Mr. Stockland asked what the license cost was projected to be for
+  Armored SW and Perry stated it was planed to be open-source.
+* It was suggested that the Armored SW team talk with USC-SI’s
+  Dr. Steve Krago (spelling?) as well as Dr. Joe Banister (spelling?) at
+  Aerospace. 
+* It was also suggested the we connect with Dr. Alex Slay at Hopkins
+  to explore if we may leverage the "Big Sky" model. 
+* It was suggested the we copyright "Armored SW"
+* It was suggested the Perry access
+  [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation)
+  to explore how we may leverage what is available herein.
+* Suggested that we have an unclass teleconference as introduction of
+  Armored SW team with CMU and Aerospace.
+* The question was asked; what Hardware does Armored SW require
+  * Answer nothing special - Intel based processors with TPM
+* There was question as to whether Armored SW would attest FPGA code.
+  * Yes if measurers can be written for the FPGA source it would
+	require no additional infrastructure
+* The comment was made by the Government that Armored SW was good
+  fundamental work. 
+* It was recommended that we review the IBM-IMA (Integrity Measurement
+  Architecture.
+  * IMA is utilized in LINUX. 
+* Anita recommended that Armored SW collaborate with Open Stack Group
+  * It would be a big plus for DoD to get this.
+* Look at Daniel De Graff's involvement
+  * Spoke with Daniel after the kickoff and he is interested
+  * Need to get formal approval to do this
+* Pete suggested that we take the approach to ask "Where is trust required?"
+  * How can that be requested in a generic way?
+  * Trust as a service
+* SGX (Intel) is a potential execution environment
+  * This is a real emerging technology for trusted execution
+	* Encrypted memory only clear in cache
+  * Is this a technology that will enable us to better support our assumptions?
+* vTPM Light and Lightweight infrastructure
+  * it was suggest that we take care to not make it too light that is
+    may limit trustworthiness. 
+* Demo Suggestions:
+  * Protection of Grades
+  * Segregation of HR data
+
+#### Actions
+
+* Orville offered to provide contact information for Open Stack
+  Consortium members
+* Talk with USC-SI’s Dr. Steve Krago (spelling?)
+* Talk with Dr. Joe Banister (spelling?) at Aerospace.
+* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the
+  "Big Sky" model.
+* Copyright "Armored SW"
+* look at [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation)
+* Review the IBM-IMA (Integrity Measurement Architecture) used in Linux
+* Recommended that Armored SW collaborate with OpenStack Group
+* Look at Daniel De Graff's involvement
+* Look at SGX from Intel
+
+---
+
 #### Meeting Notes - 15 April 2014 - 10:25 AM
 
 #### Participants
