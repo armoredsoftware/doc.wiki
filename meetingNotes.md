@@ -1,3 +1,135 @@
+#### Meeting Notes - 15 April 2014 - 10:25 AM
+
+#### Participants
+
+* Andy, Perry, Prasad, Justin, Jason
+
+#### Agenda
+ 
+* HCSS planning
+* weekly review
+
+#### Notes
+
+* Poster Requirements
+	* what are you doing?
+	* what have you done?
+	* what are you going to be able  do?
+	* why are you doing it?
+
+#### Questions
+
+#### My Actions
+
+* Poster outline for Andy and Prasad - *entered*
+* Forward protocol to Andy and Justin the attestation protocol - *entered*
+* Send Prasad HCSS booking info - *entered*
+* List of HCSS people to talk with - *entered*
+* Set meeting with Rockwell - *entered*
+
+#### Others Actions
+
+---
+
+#### Meeting Notes - 8 April 2014 - 10:07 AM
+
+#### Participants
+
+* Andy, Prasad, Justin, Jason, Perry
+
+#### Agenda
+
+* Weekly review
+* Learning trusted computing basics
+
+#### Notes
+
+* Example in repo of VMs communicating
+	* Not *done*, but running
+	* using Cloud Haskell
+	* uses IP addresses
+	* does not use IVC
+* HCSS is accepted - we will be presenting
+* Measurement
+	* Signal handler is done - detecting an external signal
+	* monitor thread is working
+	* Provides simple things now setting stage for bigger things
+
+#### Questions
+
+#### My Actions
+
+* Set up issue tracking in GitHub  - *entered*
+* Plan and organize HCSS - *entered*
+
+#### Others Actions
+
+* Figure out IVC using domain IDs as the comm mechanism - *entered*
+* Look at XSM and see if this can be implemented in Haskell - *entered*
+
+---
+
+#### Meeting Notes - 18 March 2014 - 10:06 AM
+
+#### Participants
+
+* Andy, Prasad, Jason, Perry
+
+#### Agenda
+
+* Weekly meeting
+
+#### Notes
+
+* Andy is exploring cloud Haskell
+	* Messaging infrastructure - Lightweight
+	* typed message
+	* independent of messaging infrastructure
+	* CCI is the middleware - Common Communication Interface - government standard
+* Haskell model built on the cloud Haskell model
+* HotSpot is compiled
+	* Starting to think about modifications and monitoring
+
+#### Questions
+
+#### My Actions
+
+* Document protocols for demo and prototyping - *entered*
+* HCSS submission - *done*
+
+#### Others Actions
+
+----
+
+#### Meeting Notes - 11 March 2014 - 10:00 AM
+
+#### Participants
+
+* Perry, Andy, Prasad, Justin 
+
+#### Agenda
+
+* Discuss notes from telecon with Ed
+* status update 
+
+#### Notes
+
+* Discussed the several demonstration targets talked about with Ed
+	* Moving computations into secure clouds
+	* mutual attestation among agents working on the same data
+	* mutual attestation among agents working at multiple security levels
+* Andy work on end-to-end demonstration in Haskell model
+	* Independent from implementation
+	* simple flow for initial demonstration
+ 
+#### Questions
+
+#### My Actions
+
+#### Others Actions
+
+----
+
 #### ArmoredSoftware Telecon Telecon with Ed - Mon Mar 10 14:15:08 CDT 2014
 
 #### Participants
