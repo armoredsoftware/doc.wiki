@@ -19,15 +19,65 @@
 
 ---
 
+#### Post Kickoff Meeting Notes - 9 May 2014 - 1:30 PM
+
+#### Participants
+
+* Andy Gill, Pete Loscocco, Machon Gregory, Daniel de Graff, Perry Alexander
+
+#### Agenda
+
+* Discuss kickoff meeting
+* Discuss Pete's design description
+* catch up on TRP activities 
+
+#### Notes
+
+* User space measurement is harder than OS measuremenr
+	* every measurer is different
+	* parts of executable May swap out
+	* memory structures can change from version to version
+* Can the compiler inform measurement
+	* We believe so
+	* This was our NSF proposal
+	* really no choice if we want to do it
+* User space measurement of environment is limited
+	* By what the measurer can "see"
+	* looking down is quite different than looking up
+	* measurer still needs a root-of-trust or safe place to work from
+* How "lightweight" can this actually be?
+	* Pete is skeptical of what can be removed
+	* I believe reduced generality of the infrastructure will result in lighter applications
+* Interesting discussions of not having roots of trust
+* further confirmation that software roots of trust are weak
+	* Next generation PIONEER work is just as weak
+* How much trp infrastructure can we use?
+	* SDP is too brittle and old
+	* Galois components are not integrated
+	* HaLVM has promise for us
+	* we'll use what we can and look around 
+* Daniel has pushed quite a bit into OpenStack
+	* we need to coordinate with Daniel
+	* vTPM is integrated
+
+#### Questions
+
+#### My Actions
+
+* Coordinate work with Daniel
+* look for infrastructure that implements domain builder and vTPM then dom0 - *entered*
+
+#### Others Actions
+
+---
+
 #### Ed Bishop Kickoff Meeting Notes - 9 May 2014 - 10:30 AM
 
 #### Participants
 
 * University of Kansas:  Dr. Perry Alexander (Presenter) and Dr. Andy Gill
 * Southern Cross Engineering:  Ed Bishop
-* Government:  Tim Thimmesch, Frank Taylor, Alice Pelkey, Jim
-  Rauscher, Orville Stockland, Anita Woodley, Marchon Gregory, Pete
-  Loscocco 
+* Government:  Tim Thimmesch, Frank Taylor, Alice Pelkey, Jim  Rauscher, Orville Stockland, Anita Woodley, Marchon Gregory, Pete Loscocco 
 
 #### Agenda
 
@@ -39,67 +89,51 @@
 Dr. Alexander presented the slides provided via soft copy to
 Mr. Thimmesch on May 9, 2014. 
 
-* Pete Loscocco explained that in place of the TRP acronym, we should
-  use SVP (Supervisor Virtual Platform).
-* Orville Stockland suggested that OPEN STACK legacy includes USC,
-  CMU, Aerospace, Hewlett Packard and others.  Also McAfee and Black
-  Duck Software are notable validators 
-* Mr. Stockland asked what the license cost was projected to be for
-  Armored SW and Perry stated it was planed to be open-source.
-* It was suggested that the Armored SW team talk with USC-SI’s
-  Dr. Steve Krago (spelling?) as well as Dr. Joe Banister (spelling?) at
-  Aerospace. 
-* It was also suggested the we connect with Dr. Alex Slay at Hopkins
-  to explore if we may leverage the "Big Sky" model. 
+* Pete Loscocco explained that in place of the TRP acronym, we should use SVP (Supervisor Virtual Platform).
+* Orville Stockland suggested that OPEN STACK legacy includes USC, CMU, Aerospace, Hewlett Packard and others.  Also McAfee and Black Duck Software are notable validators 
+* Mr. Stockland asked what the license cost was projected to be for Armored SW and Perry stated it was planed to be open-source.
+* It was suggested that the Armored SW team talk with USC-SI’s Dr. Steve Krago (spelling?) as well as Dr. Joe Banister (spelling?) at Aerospace. 
+* It was also suggested the we connect with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. 
 * It was suggested the we copyright "Armored SW"
-* It was suggested the Perry access
-  [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation)
-  to explore how we may leverage what is available herein.
-* Suggested that we have an unclass teleconference as introduction of
-  Armored SW team with CMU and Aerospace.
+* It was suggested the Perry access  [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation)  to explore how we may leverage what is available herein.
+* Suggested that we have an unclass teleconference as introduction of Armored SW team with CMU and Aerospace.
 * The question was asked; what Hardware does Armored SW require
-  * Answer nothing special - Intel based processors with TPM
+	* Answer nothing special - Intel based processors with TPM
 * There was question as to whether Armored SW would attest FPGA code.
-  * Yes if measurers can be written for the FPGA source it would
-	require no additional infrastructure
-* The comment was made by the Government that Armored SW was good
-  fundamental work. 
-* It was recommended that we review the IBM-IMA (Integrity Measurement
-  Architecture.
-  * IMA is utilized in LINUX. 
+	* Yes if measurers can be written for the FPGA source it would require no additional infrastructure
+* The comment was made by the Government that Armored SW was good fundamental work. 
+* It was recommended that we review the IBM-IMA (Integrity Measurement Architecture.
+	* IMA is utilized in LINUX. 
 * Anita recommended that Armored SW collaborate with Open Stack Group
-  * It would be a big plus for DoD to get this.
+	* It would be a big plus for DoD to get this.
 * Look at Daniel De Graff's involvement
-  * Spoke with Daniel after the kickoff and he is interested
-  * Need to get formal approval to do this
+	* Spoke with Daniel after the kickoff and he is interested
+  	* Need to get formal approval to do this
 * Pete suggested that we take the approach to ask "Where is trust required?"
-  * How can that be requested in a generic way?
-  * Trust as a service
+  	* How can that be requested in a generic way?
+  	* Trust as a service
 * SGX (Intel) is a potential execution environment
-  * This is a real emerging technology for trusted execution
-	* Encrypted memory only clear in cache
-  * Is this a technology that will enable us to better support our assumptions?
+	* This is a real emerging technology for trusted execution
+		* Encrypted memory only clear in cache
+	* Is this a technology that will enable us to better support our assumptions?
 * vTPM Light and Lightweight infrastructure
-  * it was suggest that we take care to not make it too light that is
-    may limit trustworthiness. 
+	* it was suggest that we take care to not make it too light that it may limit trustworthiness. 
 * Demo Suggestions:
-  * Protection of Grades
-  * Segregation of HR data
+	* Protection of Grades
+	* Segregation of HR data
 
 #### Actions
 
-* Orville offered to provide contact information for Open Stack
-  Consortium members
-* Talk with USC-SI’s Dr. Steve Krago (spelling?)
-* Talk with Dr. Joe Banister (spelling?) at Aerospace.
-* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the
-  "Big Sky" model.
-* Copyright "Armored SW"
-* look at [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation)
-* Review the IBM-IMA (Integrity Measurement Architecture) used in Linux
-* Recommended that Armored SW collaborate with OpenStack Group
-* Look at Daniel De Graff's involvement
-* Look at SGX from Intel
+* Orville offered to provide contact information for Open Stack Consortium members - *entered*
+* Talk with USC-SI’s Dr. Steve Krago (spelling?) - *entered*
+* Talk with Dr. Joe Banister (spelling?) at Aerospace - *entered*.
+* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model - *entered*.
+* Copyright "Armored SW" - *entered*
+* look at [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - *entered*
+* Review the IBM-IMA (Integrity Measurement Architecture) used in Linux - *entered*
+* Recommended that Armored SW collaborate with OpenStack Group - *entered*
+* Look at Daniel De Graff's involvement - *entered*
+* Look at SGX from Intel - *entered*
 
 ---
 
