@@ -1,5 +1,7 @@
 # Work Plan Outline
 
+---
+
 ### Architecture ###
 
 Infrastructure for building armor.  What are the bubbles.  What an we
@@ -22,6 +24,8 @@ Infrastructure for communication among components
 #### Migration ####
 
 * Standard mechanisms for migration
+
+---
 
 ### Measurement ###
 
@@ -50,6 +54,8 @@ mechanism level
 
 ##### What will attestation ask of the measurer? #####
 
+---
+
 ### Attestation ###
 
 Delivering assured information describing the target
@@ -72,6 +78,8 @@ Evidence, appraisal, attestation
 
 #### Migration  ####
 
+---
+
 ### Demonstrations ###
 
 When and where
@@ -79,6 +87,8 @@ When and where
 #### Year one definition ####
 
 #### Application problems ####
+
+---
 
 ### Dissemination ###
 
@@ -106,6 +116,8 @@ to define a roadmap
 #### Distribution ####
 
 ##### ArmoredSoftware github #####
+
+---
 
 ### Background ###
 
