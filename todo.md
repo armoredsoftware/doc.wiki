@@ -2,11 +2,11 @@
 
 #### Perry
 
-* [ ] Set up meeting with sponsor - *working*
+* [x] Set up meeting with sponsor - *working*
 * [ ] Write up environment usage guide for students - *working*
-* [ ] Publicity - *working*
+* [x] Publicity - *working*
 * [ ] Get Prasad info on M&A  - *entered*
-* [ ] Contact Ed for concrete examples - *entered* 
+* [x] Contact Ed for concrete examples - *entered* 
 
 #### Andy
 
@@ -21,7 +21,7 @@
 #### Leon
 
 * [ ] Document the development environment - *working*
-* [ ] Build 7 node development cloud - *working*
+* [x] Build 7 node development cloud - *working*
 
 #### Justin
 
