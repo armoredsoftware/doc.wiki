@@ -2,7 +2,7 @@
 
 #### Perry
 
-* Set up meeting with sponsor - *working*
+* [ ] Set up meeting with sponsor - *working*
 * Write up environment usage guide for students - *working*
 * Publicity - *working*
 * Get Prasad info on M&A  - *entered*
