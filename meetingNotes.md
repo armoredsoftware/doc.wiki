@@ -1,3 +1,43 @@
+#### Meetign Notes - Tue May 27 - 10:00am
+
+---
+
+#### Meeting Notes - Tue May 20 - 10:00am
+
+#### Participants
+
+* Perry, Prasad, Andy, Leon, Jason, Justin, Evan
+
+#### Agenda
+
+* Summary reports
+* Go through attack plan
+
+#### Notes
+
+* Justin and Leon have vchan working
+  * C right now
+  * Will move into Haskell
+  * Looking at XSM integration
+* Not using Cloud Haskell
+  * Will roll our own from the cloud Haskell infrastructure
+  * Publish this in IFL this fall
+* HaLVM is being invesigated
+  * Evan said we're close
+  * Evan said we're not close after that - Still working 
+  * Connection to mutant cloud haskell will be awesome
+* Research outline
+  * Lots of discussion about what we're doing and when
+  * Capture on the outline on the wiki along with comments
+  * See [Work Plan](wiki/workPlan) for outcomes from this
+
+#### Actions
+
+* Push the outline onto the wiki - *entered*
+* Set up a publications repo - *entered*
+
+---
+
 #### Meeting Notes - Wed May 14 - 10:00am
 
 #### Participants
