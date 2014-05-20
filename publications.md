@@ -9,5 +9,5 @@
 | TGC'15 | | | | | | |
 
 - [ ] Testing todo lists
-  - [  ] Nested todo
+  - [ ] Nested todo
   
