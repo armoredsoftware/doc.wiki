@@ -2,5 +2,5 @@
 
 | Venue | Web Link | Abstracs Due | Paper Due | Topic | Corresponding | repo |
 | ----- | -------- | ------------ | --------- | ----- | ------------- | ---- |
-| ASE'15 | www.aseconferences.org | TBD | TBD | TBD | @palexand | |
+| ASE'15 | www.ase-conference.org | TBD | TBD | TBD | @palexand | |
 
