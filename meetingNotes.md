@@ -1,4 +1,4 @@
-#### Meetign Notes - Tue May 27 - 10:00am
+#### Meeting Notes - Tue May 27 - 10:00am
 
 ---
 
