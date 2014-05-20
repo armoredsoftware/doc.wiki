@@ -4,9 +4,9 @@
 
 #### Agenda
 
-#### Notes
+* New People
 
-***
+#### Notes
 
 #### Actions
 
