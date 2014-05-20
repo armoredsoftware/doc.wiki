@@ -1,44 +1,44 @@
 # Work Plan Outline
 
-## Architecture ##
+### Architecture ###
 
 Infrastructure for building armor.  What are the bubbles.  What an we
 use from Zen and OpenStack?  What can we use from TRP? 
 
-### Communication ###
+#### Communication ####
 
 Infrastructure for communication among components
 
-#### TCP/IP, XenStore
+##### TCP/IP, XenStore #####
 
 * vchan, cloud haskell base
 
-### Virtual Machines ###
+#### Virtual Machines ####
 
 * Standard VM base for Armor components
 
 * One VM, platform of VMs, mix of the two
 
-### Migration ###
+#### Migration ####
 
 * Standard mechanisms for migration
 
-## Measurement ##
+### Measurement ###
 
 Mechanisms for discovering behavior of running components both
 internal and external to the Amror 
 
-### Hosted applications (Java) ###
+#### Hosted applications (Java) ####
 
-### Traditional applications (C,C++) ###
+#### Traditional applications (C,C++) ####
 
-### Environment ###
+#### Environment ####
 
-#### With trust infrastructure ####
+##### With trust infrastructure #####
 
-#### Without trust infrastructure ####
+##### Without trust infrastructure #####
 
-### Information ###
+#### Information ####
 
 Collection of things defined at the information level rather than the
 mechanism level 
@@ -48,66 +48,66 @@ mechanism level
   are going? 
 * At what point does measurement hand off to attestation? 
 
-#### What will attestation ask of the measurer? ####
+##### What will attestation ask of the measurer? #####
 
-# Attestation ##
+### Attestation ###
 
 Delivering assured information describing the target
 
-### Language for trust ###
+#### Language for trust ####
 
 Evidence, appraisal, attestation
 
-#### Definition  ####
+##### Definition  ######
 
-#### Interpretation  ####
+##### Interpretation  #####
 
-#### Verification  ####
+##### Verification  #####
 
-### vTPM infrastructure ###
+#### vTPM infrastructure ####
 
-#### Roots of trust ####
+##### Roots of trust #####
 
-#### Build, run, tear down  ####
+##### Build, run, tear down  #####
 
 #### Migration  ####
 
-## Demonstrations ##
+### Demonstrations ###
 
 When and where
 
-### Year one definition ###
+#### Year one definition ####
 
-### Application problems ###
+#### Application problems ####
 
-## Dissemination ##
+### Dissemination ###
 
 When and where
 
-### Publications ###
+#### Publications ####
 
 Spreadsheet with conferences and submissions and date and other stuff
 to define a roadmap
 
-#### HCSS’15 ####
+###### HCSS’15 #####
 
-#### ASE’15 ####
+##### ASE’15 ######
 
-#### IFL’14 ####
+##### IFL’14 #####
 
-#### Haskell’XX ####
+##### Haskell’XX #####
 
-#### TGC’15 ####
+##### TGC’15 #####
 
-### Web presence ###
+#### Web presence ####
 
-#### ArmoredSoftware website ####
+##### ArmoredSoftware website #####
 
-### Distribution ###
+#### Distribution ####
 
-#### ArmoredSoftware github ####
+##### ArmoredSoftware github #####
 
-## Background ##
+### Background ###
 
 What do we need to learn about?
 
