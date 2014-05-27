@@ -12,6 +12,13 @@
 
 #### Notes
 
+* Haskell is opening vchan
+  * starting communication in Haskell
+* vchan issues 
+  * isn't designed to compile in MiniOS
+  * HaLVM is MiniOS based
+  * vchan in HalVM must be done
+
 #### Actions
 
 ---
