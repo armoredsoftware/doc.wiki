@@ -4,11 +4,11 @@
 
 #### Agenda
 
-* New People - @ampetz 
-* Introduce demonstrations - @palexand
-* Discuss todo lists and logs - @palexand
-* Assign background readings - @palexand
-* Using github issues for assignments - @palexand
+* New People
+* Introduce demonstrations
+* Discuss todo lists and logs
+* Assign background readings
+* Using github issues for assignments
 
 #### Notes
 
