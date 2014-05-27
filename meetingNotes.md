@@ -4,10 +4,10 @@
 
 #### Agenda
 
-* New People
-* Introduce demonstrations
-* Discuss todo lists and logs
-* Assign background readings
+* New People - @ampetz 
+* Introduce demonstrations - @palexand
+* Discuss todo lists and logs - @palexand
+* Assign background readings - @palexand
 
 #### Notes
 
@@ -35,7 +35,7 @@
 * Not using Cloud Haskell
   * Will roll our own from the cloud Haskell infrastructure
   * Publish this in IFL this fall
-* HaLVM is being invesigated
+* HaLVM is being investigated
   * Evan said we're close
   * Evan said we're not close after that - Still working 
   * Connection to mutant cloud haskell will be awesome
@@ -86,7 +86,7 @@
 
 #### Notes
 
-* User space measurement is harder than OS measuremenr
+* User space measurement is harder than OS measurement
 	* every measurer is different
 	* parts of executable May swap out
 	* memory structures can change from version to version
