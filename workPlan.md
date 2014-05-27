@@ -93,7 +93,7 @@ target’s TPM.
 1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
 	* *d* - desired PCRs
 	* *n* - nonce
-1. Attestation agent creates a quote *sign{q,n}{SRK}*
+1. Attestation agent creates a quote *sign{q,n}{EK}*
 1. Attestation returns the quote
 1. Appraiser checks the returned evidence
 	* checks the signature
@@ -114,12 +114,13 @@ evaluate the target system.
 	* *n* - nonce
 1. Appraiser selects a protocol based on *d*
 1. Attestation agent executes the protocol
+        * Gather evidence, *e*, from application
 	* Creates an evidence package, *<e,n>*
-	* Creates a quote *sign{q,hash{<e,n>}}{SRK}*
+	* Creates a quote *sign{q,hash{<e,n>}}{EK}*
 1. Attestation returns the quote and evidence
 1. Appraiser checks the returned quote and evidence
 	* checks the signature of the quote
-	* checks the evidence package using *hash{e}*
+	* checks the evidence package using *hash{<e,n>}*
 	* checks the nonce
 	* checks evidence
 1. Provide an argument for correctness
