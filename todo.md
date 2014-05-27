@@ -1,27 +1,32 @@
 ## Running To Do List
 
+**Should we move this to GitHub issues or leave it as a wiki page?**
+
 #### Perry
 
-* [x] Set up meeting with sponsor - *working*
-* [ ] Write up environment usage guide for students - *working*
-* [x] Publicity - *working*
-* [ ] Get Prasad info on M&A  - *entered*
-* [x] Contact Ed for concrete examples - *entered* 
+* [x] Set up meeting with sponsor
+* [ ] Write up environment usage guide for students
+* [x] Publicity
+* [ ] Get Prasad info on M&A
+* [x] Contact Ed for concrete examples
 
 #### Andy
 
-* [ ] Develop an initial architecture model - *working*
-* [ ] Develop an initial VM-based architecture - *working*
+* [ ] Develop an initial architecture model
+* [ ] Develop an initial VM-based architecture
+* [ ] Look at XSM integration with Haskell
 
 #### Prasad
 
-* [ ] Literature study of measurement - *working*
-* [ ] Define initial measurements - *entered*
+* [ ] Literature study of measurement
+* [ ] Define initial measurements
 
 #### Leon
 
-* [ ] Document the development environment - *working*
-* [x] Build 7 node development cloud - *working*
+* [x] Document the development environment
+* [x] Build 7 node development cloud
+* [ ] Look at XSM integration
+* [ ] Develop XenStore communication using vchan
 
 #### Justin
 

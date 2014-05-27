@@ -5,6 +5,9 @@
 #### Agenda
 
 * New People
+* Introduce demonstrations
+* Discuss todo lists and logs
+* Assign background readings
 
 #### Notes
 
