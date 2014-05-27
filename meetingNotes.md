@@ -8,6 +8,7 @@
 * Introduce demonstrations - @palexand
 * Discuss todo lists and logs - @palexand
 * Assign background readings - @palexand
+* Using github issues for assignments - @palexand
 
 #### Notes
 
