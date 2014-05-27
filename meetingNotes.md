@@ -21,6 +21,9 @@
 
 #### Actions
 
+* Look at OpenAttestation - @jtdawso 
+* Look at IBM Integrity Measurement Architecture - @ampetz 
+
 ---
 
 #### Meeting Notes - Tue May 20 - 10:00am
