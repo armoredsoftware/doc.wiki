@@ -91,14 +91,15 @@ AIK for signing and assumes the appraiser has a public key for the
 target’s TPM.
 
 1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
-	* *d* - desire PCRs
+	* *d* - desired PCRs
 	* *n* - nonce
-1. Attestation agent creates a quote $\sign{q,n}{SRK}$
+1. Attestation agent creates a quote *sign{q,n}{SRK}*
 1. Attestation returns the quote
 1. Appraiser checks the returned evidence
 	* checks the signature
 	* checks the nonce
 	* checks PCR values
+1. Provide an argument for correctness
 
 #### Demonstration 2:
 
@@ -109,22 +110,37 @@ The quote is used to evaluate the data and the data in turn used to
 evaluate the target system.
 
 1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
-	* d - desire evidence
-	* n - nonce
-1. Appraiser selects a protocol based on d
+	* *d* - desire evidence
+	* *n* - nonce
+1. Appraiser selects a protocol based on *d*
 1. Attestation agent executes the protocol
-	* Creates an evidence package, <e,n>
-	* Creates a quote \\(\sign{q,\hash{e}}{SRK}\\)
+	* Creates an evidence package, *<e,n>*
+	* Creates a quote *sign{q,hash{<e,n>}}{SRK}*
 1. Attestation returns the quote and evidence
 1. Appraiser checks the returned quote and evidence
 	* checks the signature of the quote
-	* checks the evidence package using \\(\hash{e}\\)
+	* checks the evidence package using *hash{e}*
 	* checks the nonce
 	* checks evidence
+1. Provide an argument for correctness
 
 #### Demonstration 3:
 
-Repeat Demonstration 2 using an AIK and a certificate authority.  This is getting much closer to what we want.
+Repeat Demonstration 1 using an AIK and a Certificate Authority.
+Specifically, build an implementation of the Privacy CA-based
+described in our verification papers.
+
+#### Demonstration 4:
+
+Repeat Demonstration 2 using an AIK and a Certificate Authority.  This
+will be the first *real* protocol that we do.
+
+**Goals of the demonstrations:**
+
+* [ ] Demonstrate basic functionality and explore implementations
+* [ ] Develop arguments for correctness as we build implementations
+* [ ] Develop requirements for our EDSL for trust
+* [ ] Identify what we've missed and what we don't need
 
 ---
 
