@@ -84,9 +84,47 @@ Evidence, appraisal, attestation
 
 When and where
 
-#### Year one definition ####
+#### Demonstration 1:
 
-#### Application problems ####
+This is an exceptionally naïve appraisal that uses SRK rather than an
+AIK for signing and assumes the appraiser has a public key for the
+target’s TPM.
+
+1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
+	* *d* - desire PCRs
+	* *n* - nonce
+1. Attestation agent creates a quote $\sign{q,n}{SRK}$
+1. Attestation returns the quote
+1. Appraiser checks the returned evidence
+	* checks the signature
+	* checks the nonce
+	* checks PCR values
+
+#### Demonstration 2:
+
+This continues to be naïve, but uses an attestation protocol and
+returns an evidence package.  The evidence package integrity is
+guaranteed and linked to the quote by the hash returned in the quote.
+The quote is used to evaluate the data and the data in turn used to
+evaluate the target system.
+
+1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
+	* d - desire evidence
+	* n - nonce
+1. Appraiser selects a protocol based on d
+1. Attestation agent executes the protocol
+	* Creates an evidence package, <e,n>
+	* Creates a quote \\(\sign{q,\hash{e}}{SRK}\\)
+1. Attestation returns the quote and evidence
+1. Appraiser checks the returned quote and evidence
+	* checks the signature of the quote
+	* checks the evidence package using \\(\hash{e}\\)
+	* checks the nonce
+	* checks evidence
+
+#### Demonstration 3:
+
+Repeat Demonstration 2 using an AIK and a certificate authority.  This is getting much closer to what we want.
 
 ---
 
@@ -119,8 +157,16 @@ to define a roadmap
 
 ---
 
+
+
+---
+
 ### Background ###
 
 What do we need to learn about?
 
+* [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - Attestation system for OpenStack.  Looks to be integrated in the OpenStack project tightly. Still need to see what is actually there. 
+* [IBM Integrity Measurement Architecture](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) - Linux enhanced with a TPM-based Linux Security Module
+* [Intel Software Guard Extensions](https://software.intel.com/en-us/blogs/2013/09/26/protecting-application-secrets-with-intel-sgx) - Secure execution for software that encrypts memory when not resident in cache. 
+* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one. 
 
