@@ -8,6 +8,4 @@
 | Haskell'15 | | | | | | |
 | TGC'15 | | | | | | |
 
-- [ ] Testing todo lists
-  - [ ] Nested todo
   
