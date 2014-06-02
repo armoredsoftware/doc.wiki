@@ -54,6 +54,7 @@ It turns out the IMA is just one component of a larger architecture they have in
 
 
 * Integrity classes of known software:
+
 1. Malicious(rootkits, Trojan versions of libraries, etc.)
 
 1. Remote Vulnerabilities:  Programs that use network connections and have known vulnerabilities to remote attackers(e.g. Web and mail clients).  These programs could be compromised without detection by the measurements taken at the time of loading.
@@ -69,7 +70,7 @@ Other interesting aspects that stood out to me:
 
 * Integrity measurements help determine 1) the likelihood that a remote client is acting properly on behalf of the intended user and 2) if the client can enforce desired integrity and confidentiality goals.  
 
-In essence, 2) means that the presence of TRUSTED ENFORCEMENT PROGRAMS is more important than the absence of low integrity programs.  **This type of measurement may foster long term establishments of trust(or higher degrees of trust)**
+In essence, 2) means that the presence of TRUSTED ENFORCEMENT PROGRAMS is more important than the absence      of low integrity programs.  **This type of measurement may foster long term establishments of trust(or higher degrees of trust)**
 
 * Policy enforcement architecture:  Personal firewall on remote clients.  VPN server determines integrity and enforcement capability of client, then sends these decisions to the “policy agent” on the client.  The IMA establishes integrity in the kernel and the policy agent, then measures any subsequent input and configuration code into the policy agent to ensure its ongoing integrity.  Thus, the VPN can be sure that the client is capable of enforcing policies using its firewall(or not!).  
 
