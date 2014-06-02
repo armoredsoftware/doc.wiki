@@ -7,7 +7,7 @@ On the homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.p
 
 ### IMA Publications
 
-Highlights of two articles that they reference towards the bottom of their homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) : 
+Towards the the bottom of their homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) they reference two articles that outline the IMA.  Here are the highlights of each:
 
 
 **1) The Role of TPM in Enterprise Security**
@@ -29,7 +29,7 @@ The discussion is fairly straightforward, but some things that stood out to me:
 
 -I didn’t read this one, but it might be a good resource for Measurement, since it goes into more depth on the implementation.  May give insight on how to achieve trust in the individual measurement mechanisms. 
 
-### Publications related to IMA
+### Publications related to remote access architecture
 
 It turns out the IMA is just one component of a larger architecture they have in mind.  Towards the bottom of the homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851), they reference an article that discusses a remote access architecture that incorporates IMA.  Here are the highlights: 
 
