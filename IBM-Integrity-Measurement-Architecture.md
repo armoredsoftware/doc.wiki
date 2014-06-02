@@ -53,20 +53,24 @@ It turns out the IMA is just one component of a larger architecture they have in
 3. Personal firewall on remote clients running Linux to enforce confidentiality policies (information flow).  They use Linux NetFilter to monitor the network interface and enforce security policies relevant to the particular client.
 
 
-Integrity classes of known software:
-1)	Malicious(rootkits, Trojan versions of libraries, etc.)
-2)	Remote Vulnerabilities:  Programs that use network connections and have known vulnerabilities to remote attackers(e.g. Web and mail clients).  These programs could be compromised without detection by the measurements taken at the time of loading.
-3)	Local Vulnerabilities:  limited to local input data (possibly with embedded executable content).  Practical systems usually cannot avoid these.
-4)	Uncontroled:  Programs that change the software stack, but do not perform integrity measurements.  These programs should not be run at present(but could be modified to work with the system later).
-5)	Acceptable:  Programs contain no known vulnerabilities or malicious code and do not enable circumvention the measurement system.
+* Integrity classes of known software:
+1. Malicious(rootkits, Trojan versions of libraries, etc.)
+
+1. Remote Vulnerabilities:  Programs that use network connections and have known vulnerabilities to remote attackers(e.g. Web and mail clients).  These programs could be compromised without detection by the measurements taken at the time of loading.
+
+1. Local Vulnerabilities:  limited to local input data (possibly with embedded executable content).  Practical systems usually cannot avoid these.
+
+1. Uncontroled:  Programs that change the software stack, but do not perform integrity measurements.  These programs should not be run at present(but could be modified to work with the system later).
+
+1. Acceptable:  Programs contain no known vulnerabilities or malicious code and do not enable circumvention the measurement system.
 
 
 Other interesting aspects that stood out to me:
 
-•	Integrity measurements help determine 1) the likelihood that a remote client is acting properly on behalf of the intended user and 2) if the client can enforce desired integrity and confidentiality goals.  
+* Integrity measurements help determine 1) the likelihood that a remote client is acting properly on behalf of the intended user and 2) if the client can enforce desired integrity and confidentiality goals.  
 
 In essence, 2) means that the presence of TRUSTED ENFORCEMENT PROGRAMS is more important than the absence of low integrity programs.  **This type of measurement may foster long term establishments of trust(or higher degrees of trust)**
 
-•	Policy enforcement architecture:  Personal firewall on remote clients.  VPN server determines integrity and enforcement capability of client, then sends these decisions to the “policy agent” on the client.  The IMA establishes integrity in the kernel and the policy agent, then measures any subsequent input and configuration code into the policy agent to ensure its ongoing integrity.  Thus, the VPN can be sure that the client is capable of enforcing policies using its firewall(or not!).  
+* Policy enforcement architecture:  Personal firewall on remote clients.  VPN server determines integrity and enforcement capability of client, then sends these decisions to the “policy agent” on the client.  The IMA establishes integrity in the kernel and the policy agent, then measures any subsequent input and configuration code into the policy agent to ensure its ongoing integrity.  Thus, the VPN can be sure that the client is capable of enforcing policies using its firewall(or not!).  
 
 **This approach is only scalable if the policy enforcement is done locally by the enforcement agent.  Only the general supervision of the client’s computing integrity is done by the remote VPN server**  (Language of trust:  Communicating general attributes and letting local measurement and attestation mechanisms enforce policies-endorsed by the local TPM).
