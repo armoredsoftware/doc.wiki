@@ -44,6 +44,7 @@ It turns out the IMA is just one component of a larger architecture they have in
 
 2. Information Leaking: Control over potentially sensitive corporate data is transferred to the user’s client and to the user.  This data can be shared(knowingly or by mistake), or leaked via Trojan Horses on the client.
 
+
 * Their approach(architecture) consists of three main components:  
 
 1. Integrity measurement system:  They build on their existing IMA to measure integrity of remote client systems (Endorsed by the TPM).
@@ -51,6 +52,7 @@ It turns out the IMA is just one component of a larger architecture they have in
 2. Integrity policy model:  Associates semantics with integrity measurements of remote clients that leverage subject identity and integrity in access control decisions.  They use Tivoli Access Manager (TAM) to represent and distribute integrity policies.  My impression is that it is a centralized server that maintains access control lists.(We may want to research this to gain insights into our language of trust?  Although, TAM seems overly simplistic and inflexible at first glance)
 
 3. Personal firewall on remote clients running Linux to enforce confidentiality policies (information flow).  They use Linux NetFilter to monitor the network interface and enforce security policies relevant to the particular client.
+
 
 
 * Integrity classes of known software:
@@ -64,6 +66,7 @@ It turns out the IMA is just one component of a larger architecture they have in
 1. Uncontroled:  Programs that change the software stack, but do not perform integrity measurements.  These programs should not be run at present(but could be modified to work with the system later).
 
 1. Acceptable:  Programs contain no known vulnerabilities or malicious code and do not enable circumvention the measurement system.
+
 
 
 Other interesting aspects that stood out to me:
