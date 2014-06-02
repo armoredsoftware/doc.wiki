@@ -5,6 +5,9 @@ The folks at IBM research  implemented a Linux Security Module that they call In
 
 On the homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851), they provide XML schemas for typical request/response data, along with sample measurement lists.  No big surprises in the types of data they are concerned with(Nonce, Measurement List(each Measurement contains identifier and SHA1 hash), PCR List , Quote(from TPM), etc.)
 
+
+***
+
 ### IMA Publications
 
 Towards the the bottom of their homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) they reference two articles that outline the IMA.  Here are the highlights of each:
@@ -29,6 +32,9 @@ The discussion is fairly straightforward, but some things that stood out to me:
 
 -I didn’t read this one, but it might be a good resource for Measurement, since it goes into more depth on the implementation.  May give insight on how to achieve trust in the individual measurement mechanisms. 
 
+
+***
+
 ### Publications related to remote access architecture
 
 It turns out the IMA is just one component of a larger architecture they have in mind.  Towards the bottom of the homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851), they reference an article that discusses a remote access architecture that incorporates IMA.  Here are the highlights: 
@@ -52,7 +58,6 @@ It turns out the IMA is just one component of a larger architecture they have in
 2. Integrity policy model:  Associates semantics with integrity measurements of remote clients that leverage subject identity and integrity in access control decisions.  They use Tivoli Access Manager (TAM) to represent and distribute integrity policies.  My impression is that it is a centralized server that maintains access control lists.(We may want to research this to gain insights into our language of trust?  Although, TAM seems overly simplistic and inflexible at first glance)
 
 3. Personal firewall on remote clients running Linux to enforce confidentiality policies (information flow).  They use Linux NetFilter to monitor the network interface and enforce security policies relevant to the particular client.
-
 
 
 * Integrity classes of known software:
