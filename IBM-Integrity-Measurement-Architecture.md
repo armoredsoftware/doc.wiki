@@ -45,9 +45,6 @@ It turns out the IMA is just one component of a larger architecture they have in
 2. Information Leaking: Control over potentially sensitive corporate data is transferred to the user’s client and to the user.  This data can be shared(knowingly or by mistake), or leaked via Trojan Horses on the client.
 
 
-***
-test horizontal rule
-
 * Their approach(architecture) consists of three main components:  
 
 1. Integrity measurement system:  They build on their existing IMA to measure integrity of remote client systems (Endorsed by the TPM).
