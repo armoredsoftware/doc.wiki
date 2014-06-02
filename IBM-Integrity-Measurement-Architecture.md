@@ -13,7 +13,7 @@ On the homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.p
 Towards the the bottom of their homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) they reference two articles that outline the IMA.  Here are the highlights of each:
 
 
-**1) The Role of TPM in Enterprise Security**
+**1) "The Role of TPM in Enterprise Security"**
 
 -High level discussion of how the TPM functions support the IMA.  
 
@@ -28,7 +28,7 @@ Towards the the bottom of their homepage[(here)](http://researcher.watson.ibm.co
 * Future work discussed:  Use secure virtualization to load unknown software into target system, and perform measurements UNKNOWN TO THE CHALLANGER (Appraiser).  Strong isolation limits the potential impact of this unknown software (or its measurements) on separate, secure parts of the system.  This sounds similar to the goals of ArmoredSoftware.      
 
 
-**2) Design and Implementation of a TCG-based Integrity Measurement Architecture**
+**2) "Design and Implementation of a TCG-based Integrity Measurement Architecture"**
 
 -I didn’t read this one, but it might be a good resource for Measurement, since it goes into more depth on the implementation.  May give insight on how to achieve trust in the individual measurement mechanisms. 
 
@@ -40,7 +40,7 @@ Towards the the bottom of their homepage[(here)](http://researcher.watson.ibm.co
 It turns out the IMA is just one component of a larger architecture they have in mind.  Towards the bottom of the homepage[(here)](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851), they reference an article that discusses a remote access architecture that incorporates IMA.  Here are the highlights: 
 
 
-**Attestation-based Policy Enforcement for Remote Access**
+**"Attestation-based Policy Enforcement for Remote Access"**
 
 -Describes “an approach that can be used in the construction of VPN(virtual private network) connections to control access to corporate data access and use by remote clients”.  Although the scope seems limited to tightly controlled use-cases(involving corporate access control), they present some reasonable strategies that might provide insight: 
 
