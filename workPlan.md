@@ -184,7 +184,7 @@ What do we need to learn about?
 
 * [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - Attestation system for OpenStack.  Looks to be integrated in the OpenStack project tightly. Still need to see what is actually there. 
   * Very little documentation besides building and installing. Trust Agent Flowcharts and Sequence Diagrams [Here](https://01.org/sites/default/files/downloads/openattestation/oat2.0-trust-agent.pdf)
-* [IBM Integrity Measurement Architecture](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) - Linux enhanced with a TPM-based Linux Security Module
+* [IBM Integrity Measurement Architecture](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) - Linux enhanced with a TPM-based Linux Security Module.  See [IMA](wiki/IBM-Integrity-Measurement-Architecture)
 * [Intel Software Guard Extensions](https://software.intel.com/en-us/blogs/2013/09/26/protecting-application-secrets-with-intel-sgx) - Secure execution for software that encrypts memory when not resident in cache. 
 * Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one. 
 
