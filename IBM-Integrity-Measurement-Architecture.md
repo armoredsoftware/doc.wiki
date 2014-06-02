@@ -17,7 +17,7 @@ Towards the the bottom of their homepage[(here)](http://researcher.watson.ibm.co
 
 -High level discussion of how the TPM functions support the IMA.  
 
-The discussion is fairly straightforward, but some things that stood out to me:  
+-The discussion is fairly straightforward, but some things that stood out to me:  
 
 * The goal is to provide _representative_ evidence.  Their interpretation of this: kernel modules, executables and shared libraries, configuration files, and other important input files (e.g. bash command files, Java Servlets, java libraries).  They don’t consider measuring dynamic input data (user input, web requests, remote commands) since they would not lead to “representative semantic value”.  They claim that these types of vulnerabilities are better addressed by O.S. access control, (e.g. SELinux) which is itself measured and its trustworthiness available to attesting parties.
 
@@ -44,14 +44,14 @@ It turns out the IMA is just one component of a larger architecture they have in
 
 -Describes “an approach that can be used in the construction of VPN(virtual private network) connections to control access to corporate data access and use by remote clients”.  Although the scope seems limited to tightly controlled use-cases(involving corporate access control), they present some reasonable strategies that might provide insight: 
 
-* Two problematic types of remote attacks:
+-Two problematic types of remote attacks:
 
 1. Firewall-Bypassing:  Using external interfaces of the remote client, attackers gain access to “remote access tunnel” and thus bypass the corporate firewall.  It is very difficult to distinguish between service requests that come from the client’s local user, and those that come from an external attacker that has gained unauthorized access to the client remotely or locally through a Trojan Horse.
 
 2. Information Leaking: Control over potentially sensitive corporate data is transferred to the user’s client and to the user.  This data can be shared(knowingly or by mistake), or leaked via Trojan Horses on the client.
 
 
-* Their approach(architecture) consists of three main components:  
+-Their approach(architecture) consists of three main components:  
 
 1. Integrity measurement system:  They build on their existing IMA to measure integrity of remote client systems (Endorsed by the TPM).
 
@@ -60,7 +60,7 @@ It turns out the IMA is just one component of a larger architecture they have in
 3. Personal firewall on remote clients running Linux to enforce confidentiality policies (information flow).  They use Linux NetFilter to monitor the network interface and enforce security policies relevant to the particular client.
 
 
-* Integrity classes of known software:
+-Integrity classes of known software:
 
 1. Malicious(rootkits, Trojan versions of libraries, etc.)
 
@@ -74,12 +74,8 @@ It turns out the IMA is just one component of a larger architecture they have in
 
 
 
-Other interesting aspects that stood out to me:
+-Other interesting aspects that stood out to me:
 
-* Integrity measurements help determine 1) the likelihood that a remote client is acting properly on behalf of the intended user and 2) if the client can enforce desired integrity and confidentiality goals.  
+* Integrity measurements help determine 1) the likelihood that a remote client is acting properly on behalf of the intended user and 2) if the client can enforce desired integrity and confidentiality goals.  In essence, 2) means that the presence of TRUSTED ENFORCEMENT PROGRAMS is more important than the absence      of low integrity programs.  **This type of measurement may foster long term establishments of trust(or higher degrees of trust)**
 
-In essence, 2) means that the presence of TRUSTED ENFORCEMENT PROGRAMS is more important than the absence      of low integrity programs.  **This type of measurement may foster long term establishments of trust(or higher degrees of trust)**
-
-* Policy enforcement architecture:  Personal firewall on remote clients.  VPN server determines integrity and enforcement capability of client, then sends these decisions to the “policy agent” on the client.  The IMA establishes integrity in the kernel and the policy agent, then measures any subsequent input and configuration code into the policy agent to ensure its ongoing integrity.  Thus, the VPN can be sure that the client is capable of enforcing policies using its firewall(or not!).  
-
-**This approach is only scalable if the policy enforcement is done locally by the enforcement agent.  Only the general supervision of the client’s computing integrity is done by the remote VPN server**  (Language of trust:  Communicating general attributes and letting local measurement and attestation mechanisms enforce policies-endorsed by the local TPM).
+* Policy enforcement architecture:  Personal firewall on remote clients.  VPN server determines integrity and enforcement capability of client, then sends these decisions to the “policy agent” on the client.  The IMA establishes integrity in the kernel and the policy agent, then measures any subsequent input and configuration code into the policy agent to ensure its ongoing integrity.  Thus, the VPN can be sure that the client is capable of enforcing policies using its firewall(or not!).  **This approach is only scalable if the policy enforcement is done locally by the enforcement agent.  Only the general supervision of the client’s computing integrity is done by the remote VPN server**  (Language of trust:  Communicating general attributes and letting local measurement and attestation mechanisms enforce policies-endorsed by the local TPM).
