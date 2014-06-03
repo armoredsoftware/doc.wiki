@@ -6,5 +6,4 @@ This is where we keep track of what we're up to
 * [Work Plan](wiki/workPlan)
 * [To Do List](wiki/todo)
 * [Publications](wiki/publications)
-* [Capability Briefing Notes](wiki/capabilityBriefing)
 * [ITTC Armored Sofware Development Environment](wiki/KU-ITTC-Armored-Computing-Development-Environment)

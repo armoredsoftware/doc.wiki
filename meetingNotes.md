@@ -44,14 +44,25 @@
 
 #### Agenda
 
-* New People - *done*
-* Introduce demonstrations - *done* 
-* Discuss todo lists and logs - *done*
-* Assign background readings - *done*
+* New People
+* Introduce demonstrations
+* Discuss todo lists and logs
+* Assign background readings
+* Using github issues for assignments
 
 #### Notes
 
+* Haskell is opening vchan
+  * starting communication in Haskell
+* vchan issues 
+  * isn't designed to compile in MiniOS
+  * HaLVM is MiniOS based
+  * vchan in HalVM must be done
+
 #### Actions
+
+* Look at OpenAttestation - @jtdawso 
+* Look at IBM Integrity Measurement Architecture - @ampetz 
 
 ---
 
@@ -75,7 +86,7 @@
 * Not using Cloud Haskell
   * Will roll our own from the cloud Haskell infrastructure
   * Publish this in IFL this fall
-* HaLVM is being invesigated
+* HaLVM is being investigated
   * Evan said we're close
   * Evan said we're not close after that - Still working 
   * Connection to mutant cloud haskell will be awesome
@@ -126,7 +137,7 @@
 
 #### Notes
 
-* User space measurement is harder than OS measuremenr
+* User space measurement is harder than OS measurement
 	* every measurer is different
 	* parts of executable May swap out
 	* memory structures can change from version to version

@@ -93,7 +93,7 @@ target’s TPM.
 1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
 	* *d* - desired PCRs
 	* *n* - nonce
-1. Attestation agent creates a quote *sign{q,n}{SRK}*
+1. Attestation agent creates a quote *sign{q,n}{EK}*
 1. Attestation returns the quote
 1. Appraiser checks the returned evidence
 	* checks the signature
@@ -114,12 +114,13 @@ evaluate the target system.
 	* *n* - nonce
 1. Appraiser selects a protocol based on *d*
 1. Attestation agent executes the protocol
+        * Gather evidence, *e*, from application
 	* Creates an evidence package, *<e,n>*
-	* Creates a quote *sign{q,hash{<e,n>}}{SRK}*
+	* Creates a quote *sign{q,hash{<e,n>}}{EK}*
 1. Attestation returns the quote and evidence
 1. Appraiser checks the returned quote and evidence
 	* checks the signature of the quote
-	* checks the evidence package using *hash{e}*
+	* checks the evidence package using *hash{<e,n>}*
 	* checks the nonce
 	* checks evidence
 1. Provide an argument for correctness
@@ -182,7 +183,9 @@ to define a roadmap
 What do we need to learn about?
 
 * [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - Attestation system for OpenStack.  Looks to be integrated in the OpenStack project tightly. Still need to see what is actually there. 
-* [IBM Integrity Measurement Architecture](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) - Linux enhanced with a TPM-based Linux Security Module
+  * Very little documentation besides building and installing. Trust Agent Flowcharts and Sequence Diagrams [Here](https://01.org/sites/default/files/downloads/openattestation/oat2.0-trust-agent.pdf)
+* [IBM Integrity Measurement Architecture](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) - Linux enhanced with a TPM-based Linux Security Module.  
+  * See [IMA](https://github.com/armoredsoftware/doc/wiki/IBM-Integrity-Measurement-Architecture) for summary of IMA and related publications.
 * [Intel Software Guard Extensions](https://software.intel.com/en-us/blogs/2013/09/26/protecting-application-secrets-with-intel-sgx) - Secure execution for software that encrypts memory when not resident in cache. 
 * Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one. 
-
+* [Haskell Protocol Example](http://www.onikudaki.net/blog/archives/38) - High-level look at parsing protocols in a "real world" Haskell application.
