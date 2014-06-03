@@ -4,34 +4,18 @@
 
 #### Perry
 
-* [x] Set up meeting with sponsor
 * [ ] Write up environment usage guide for students
-* [x] Publicity
-* [ ] Get Prasad info on M&A
-* [x] Contact Ed for concrete examples
-
-#### Andy
-
-* [ ] Develop an initial architecture model
-* [ ] Develop an initial VM-based architecture
-* [ ] Look at XSM integration with Haskell
+* [ ] Publicity
+* [ ] Debrief meeting with Apogee
 
 #### Prasad
 
-* [ ] Literature study of measurement
-* [ ] Define initial measurements
+#### Bharath
 
-#### Leon
-
-* [x] Document the development environment
-* [x] Build 7 node development cloud
-* [ ] Look at XSM integration
-* [ ] Develop XenStore communication using vchan
-
-#### Justin
-
-#### Jason
+#### Nilisha
 
 #### All
+
+* [ ] Define requirements for environment analysis tool
 
 #### Unassigned

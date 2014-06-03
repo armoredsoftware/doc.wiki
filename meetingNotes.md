@@ -1,13 +1,53 @@
+#### Meeting Notes - Tue Jun  3 09:36:21 CDT 2014
+
+#### Participants
+
+#### Agenda
+
+* New People - *done*
+* Discussion of demonstrations - *done*
+* Task status - *done*
+* Look at GitHub issues tracking system - *done*
+* Assign background readings - *done*
+
+#### Notes
+
+* XenStore has a pragmatic limitation on message size
+* vchan in Haskell is coming along
+  * Issues currently with control characters in communication
+  * Communication is typed - the things that are communicated have
+    Haskell types
+* Found a blog post on protocols in Haskell
+  * Need to check out how it fits with `vchan`
+  * Need to integrate approach with our mechanisms
+* Need standard crypto libraries for Haskell
+  * RSA standard and nonce creation
+  * Build quote creation software
+
+#### Questions
+
+#### Actions
+
+* Getting `vchan` and STM library living together - *entered*
+* Put blog on communication on website - *entered*
+* Find standard crypto library - *entered*
+* Write quote creation software working outward to protocol - *entered*
+* Communication between measurement and infrastructure - *entered*
+* Readings to GitHub - *entered*
+* Tasks and schedule to GitHub - *entered*
+
+---
+
 #### Meeting Notes - Tue May 27 - 10:00am
 
 #### Participants
 
 #### Agenda
 
-* New People
-* Introduce demonstrations
-* Discuss todo lists and logs
-* Assign background readings
+* New People - *done*
+* Introduce demonstrations - *done* 
+* Discuss todo lists and logs - *done*
+* Assign background readings - *done*
 
 #### Notes
 
