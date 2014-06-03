@@ -188,4 +188,4 @@ What do we need to learn about?
   * See [IMA](https://github.com/armoredsoftware/doc/wiki/IBM-Integrity-Measurement-Architecture) for summary of IMA and related publications.
 * [Intel Software Guard Extensions](https://software.intel.com/en-us/blogs/2013/09/26/protecting-application-secrets-with-intel-sgx) - Secure execution for software that encrypts memory when not resident in cache. 
 * Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one. 
-
+* [Haskell Protocol Example](http://www.onikudaki.net/blog/archives/38) - High-level look at parsing protocols in a "real world" Haskell application.
