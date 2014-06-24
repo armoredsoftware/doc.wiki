@@ -1,14 +1,121 @@
+#### Meeting Notes - 1 July 2014 - 10:00 AM
+
+#### Agenda
+
+* Internal presentation of Demo 1
+
+---
+
+#### Meeting Notes - 24 June 2014 - 10:00 AM
+
+#### Participants
+
+* Perry, Andy, Prasad, Evan, Paul, Adam, Jason
+
+#### Agenda
+
+* Architecture discussion - @done
+* Crypto mechanism - @done
+* Demo 1 Progress - @done
+* Demo 2 Progress - @done
+* Literature studies - @done
+* Odds and Ends - @done
+	* Rockwell Collins Debrief - @done
+	* Monitors, keyboards, compute nodes - @done
+
+#### Notes
+
+* Architecture discussion
+	* Communication mechanisms
+	* VM infrastructure
+	* Cloud infrastructure
+* Demo 1
+	* Attestation and appraisal are separate VMs
+	* crypto functionality is working, but not necessarily what we want long term
+		* Galois has crypto for HaLVM
+		* Caution for download 
+	* no typed channel yet, but should get there
+		* can do by agreement
+		* sign with type
+		* nifty Haskell package out of this
+	* Verification infrastructure 
+		* thinking about comm verification
+		* thinking about structure of verification subsystem
+		* proof for serialization
+* Demo 2 
+	* Updates in web and architecture paper
+	* mainly figures
+	
+#### Questions
+
+#### Actions
+
+* Order compute node for cluster
+* Order 2 monitors for student desks
+* Consider purchasing several Raspberry PIs
+* target IFL for paper on typed communication channel
+* Think about HTTP as a measurement target
+* Think about the verification aspects of demo 1
+	* Look at verification of the communications infrastructure
+	* Look at cryptographic protocol verification {>>This should be trivial, but needs to be done<<}
+* Implement Quickcheck across software infrastructure
+
+---
+
+#### Meeting Notes - 10 June 2014 - 10:10 AM
+
+#### Participants
+
+* Jason, Justin, Paul, Adam
+
+#### Agenda
+
+* Communication mechanisms - @done
+* Demo 1 status - @done
+* Repo issues - @done
+* wiki and planning issues - @done
+
+#### Notes
+
+* Still working on issues related to tracking
+	* will try the wiki now
+	* other stuff is not well integrated
+* CentOS is painful, but there may be no advantage to moving 
+	* one compute node at fedora to mimic Galois
+	* Galois is using a custom Xen kernel
+* communication infrastructure
+	* looking at cloud Haskell for communication among Xen installations
+	* looking at `vchan` and HaLVM for IVC
+	* really want one API in the protocol language
+* Protocol executions going
+	* using parallel Haskell before we have comm
+	* working on protocol execution
+* Using static analysis to predict what patterns ahold not appear
+	* a dynamic state that static analysis does not predict is a problem
+	* already do call graph and control flow
+
+#### Questions
+
+#### My Actions
+
+* Dig up notes on repo branching - @done
+* See what crypto libraries Galois uses - @done
+
+#### Others Actions
+
+---
+
 #### Meeting Notes - Tue Jun  3 09:36:21 CDT 2014
 
 #### Participants
 
 #### Agenda
 
-* New People - *done*
-* Discussion of demonstrations - *done*
-* Task status - *done*
-* Look at GitHub issues tracking system - *done*
-* Assign background readings - *done*
+* New People - @done
+* Discussion of demonstrations - @done
+* Task status - @done
+* Look at GitHub issues tracking system - @done
+* Assign background readings - @done
 
 #### Notes
 
@@ -28,13 +135,13 @@
 
 #### Actions
 
-* Getting `vchan` and STM library living together - *entered*
-* Put blog on communication on website - *entered*
-* Find standard crypto library - *entered*
-* Write quote creation software working outward to protocol - *entered*
-* Communication between measurement and infrastructure - *entered*
-* Readings to GitHub - *entered*
-* Tasks and schedule to GitHub - *entered*
+* Getting `vchan` and STM library living together - @entered
+* Put blog on communication on website - @entered
+* Find standard crypto library - @done
+* Write quote creation software working outward to protocol - @done
+* Communication between measurement and infrastructure - @done
+* Readings to GitHub - @done
+* Tasks and schedule to GitHub - @done
 
 ---
 
@@ -61,8 +168,8 @@
 
 #### Actions
 
-* Look at OpenAttestation - @jtdawso 
-* Look at IBM Integrity Measurement Architecture - @ampetz 
+* Look at OpenAttestation - @done 
+* Look at IBM Integrity Measurement Architecture - @done
 
 ---
 
@@ -97,8 +204,8 @@
 
 #### Actions
 
-* Push the outline onto the wiki - *entered*
-* Set up a publications repo - *entered*
+* Push the outline onto the wiki - @done
+* Set up a publications repo - @done
 
 ---
 
@@ -114,8 +221,7 @@
 
 #### Notes
 
-* Will add notes from HCSS, the kickoff and post-kickoff to another
-  entry on the wiki
+* Will add notes from HCSS, the kickoff and post-kickoff to another entry on the wiki
   
 #### Actions
 
@@ -168,8 +274,8 @@
 
 #### My Actions
 
-* Coordinate work with Daniel
-* look for infrastructure that implements domain builder and vTPM then dom0 - *entered*
+* Coordinate work with Daniel - @entered
+* look for infrastructure that implements domain builder and vTPM then `dom0` - @entered
 
 #### Others Actions
 
@@ -228,16 +334,16 @@ Mr. Thimmesch on May 9, 2014.
 
 #### Actions
 
-* Orville offered to provide contact information for Open Stack Consortium members - *entered*
-* Talk with USC-SI’s Dr. Steve Krago (spelling?) - *entered*
-* Talk with Dr. Joe Banister (spelling?) at Aerospace - *entered*.
-* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model - *entered*.
-* Copyright "Armored SW" - *entered*
-* look at [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - *entered*
-* Review the IBM-IMA (Integrity Measurement Architecture) used in Linux - *entered*
-* Recommended that Armored SW collaborate with OpenStack Group - *entered*
-* Look at Daniel De Graff's involvement - *entered*
-* Look at SGX from Intel - *entered*
+* Orville offered to provide contact information for Open Stack Consortium members - @entered
+* Talk with USC-SI’s Dr. Steve Krago (spelling?) - @entered
+* Talk with Dr. Joe Banister (spelling?) at Aerospace - @entered.
+* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model - @entered.
+* Copyright "Armored SW" - @entered
+* look at [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - @entered
+* Review the IBM-IMA (Integrity Measurement Architecture) used in Linux - @entered
+* Recommended that Armored SW collaborate with OpenStack Group - @entered
+* Look at Daniel De Graff's involvement - @entered
+* Look at SGX from Intel - @entered
 
 ---
 
@@ -264,11 +370,11 @@ Mr. Thimmesch on May 9, 2014.
 
 #### My Actions
 
-* Poster outline for Andy and Prasad - *entered*
-* Forward protocol to Andy and Justin the attestation protocol - *entered*
-* Send Prasad HCSS booking info - *entered*
-* List of HCSS people to talk with - *entered*
-* Set meeting with Rockwell - *entered*
+* Poster outline for Andy and Prasad - @done
+* Forward protocol to Andy and Justin the attestation protocol - @done
+* Send Prasad HCSS booking info - @done
+* List of HCSS people to talk with - @done
+* Set meeting with Rockwell - @done
 
 #### Others Actions
 
@@ -302,13 +408,13 @@ Mr. Thimmesch on May 9, 2014.
 
 #### My Actions
 
-* Set up issue tracking in GitHub  - *entered*
-* Plan and organize HCSS - *entered*
+* Set up issue tracking in GitHub  - @done
+* Plan and organize HCSS - @done
 
 #### Others Actions
 
-* Figure out IVC using domain IDs as the comm mechanism - *entered*
-* Look at XSM and see if this can be implemented in Haskell - *entered*
+* Figure out IVC using domain IDs as the comm mechanism - @entered
+* Look at XSM and see if this can be implemented in Haskell - @entered
 
 ---
 
@@ -337,8 +443,8 @@ Mr. Thimmesch on May 9, 2014.
 
 #### My Actions
 
-* Document protocols for demo and prototyping - *entered*
-* HCSS submission - *done*
+* Document protocols for demo and prototyping - @done
+* HCSS submission - @done
 
 #### Others Actions
 
@@ -479,7 +585,7 @@ Mr. Thimmesch on May 9, 2014.
 
 #### My Actions
 
-* Contact Ed for concrete examples - *entered*
+* Contact Ed for concrete examples - @done
 
 #### Others Actions
 
@@ -518,8 +624,8 @@ Mr. Thimmesch on May 9, 2014.
 
 #### Actions
 
-* Schedule initial technical meeting with students - *entered*
-* Principles paper is required for meeting - *entered*
+* Schedule initial technical meeting with students - @done
+* Principles paper is required for meeting - @done
 
 ---
 

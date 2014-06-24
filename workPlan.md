@@ -1,99 +1,92 @@
 # Work Plan Outline
 
----
+## Architecture ##
 
-### Architecture ###
+Infrastructure for building armor.  What are the bubbles.  What an we use from Zen and OpenStack?  What can we use from TRP? 
 
-Infrastructure for building armor.  What are the bubbles.  What an we
-use from Zen and OpenStack?  What can we use from TRP? 
-
-#### Communication ####
+### Communication ###
 
 Infrastructure for communication among components
 
-##### TCP/IP, XenStore #####
+#### TCP/IP, XenStore ####
 
-* vchan, cloud haskell base
+* `vchan`, cloud haskell base
 
-#### Virtual Machines ####
+### Virtual Machines ###
 
 * Standard VM base for Armor components
-
 * One VM, platform of VMs, mix of the two
 
-#### Migration ####
+### Migration ###
 
 * Standard mechanisms for migration
 
 ---
 
-### Measurement ###
+## Measurement ##
 
 Mechanisms for discovering behavior of running components both
 internal and external to the Amror 
 
-#### Hosted applications (Java) ####
+### Hosted applications (Java) ###
 
-#### Traditional applications (C,C++) ####
+### Traditional applications (C,C++) ###
 
-#### Environment ####
+### Environment ###
 
-##### With trust infrastructure #####
+#### With trust infrastructure ####
 
-##### Without trust infrastructure #####
+#### Without trust infrastructure ####
 
-#### Information ####
+### Information ###
 
-Collection of things defined at the information level rather than the
-mechanism level 
+Collection of things defined at the information level rather than the mechanism level 
 
 * How aware of the application will the mreasurer be?
 * How do I get from measuring variables to assessments of how things
   are going? 
 * At what point does measurement hand off to attestation? 
 
-##### What will attestation ask of the measurer? #####
+#### What will attestation ask of the measurer? ####
 
 ---
 
-### Attestation ###
+## Attestation ##
 
 Delivering assured information describing the target
 
-#### Language for trust ####
+### Language for trust ###
 
 Evidence, appraisal, attestation
 
-##### Definition  ######
+#### Definition  #####
 
-##### Interpretation  #####
+#### Interpretation  ####
 
-##### Verification  #####
+#### Verification  ####
 
-#### vTPM infrastructure ####
+### vTPM infrastructure ###
 
-##### Roots of trust #####
+#### Roots of trust ####
 
-##### Build, run, tear down  #####
+#### Build, run, tear down  ####
 
-#### Migration  ####
+### Migration  ###
 
 ---
 
-### Demonstrations ###
+###Demonstrations ##
 
-When and where
+Basic demonstrations getting to a basic system by the end of summer 2014.
 
-#### Demonstration 1:
+### Demonstration 1:
 
-This is an exceptionally naïve appraisal that uses SRK rather than an
-AIK for signing and assumes the appraiser has a public key for the
-target’s TPM.
+This is an exceptionally naïve appraisal that uses a traditional asymmetric key, *k*, rather than an AIK or EK for signing and assumes the appraiser has a public key for the target’s TPM.  
 
 1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
 	* *d* - desired PCRs
 	* *n* - nonce
-1. Attestation agent creates a quote *sign{q,n}{EK}*
+1. Attestation agent creates a quote *sign{q,n}{k}*
 1. Attestation returns the quote
 1. Appraiser checks the returned evidence
 	* checks the signature
@@ -101,40 +94,46 @@ target’s TPM.
 	* checks PCR values
 1. Provide an argument for correctness
 
-#### Demonstration 2:
+#### Assumptions:
+
+* Every VM has an associated assymetric key, *k*, whose public key is known to other VMs.
+* Every VM has a known communication path to every other VM.
+
+### Demonstration 2:
 
 This continues to be naïve, but uses an attestation protocol and
 returns an evidence package.  The evidence package integrity is
-guaranteed and linked to the quote by the hash returned in the quote.
-The quote is used to evaluate the data and the data in turn used to
-evaluate the target system.
+guaranteed and linked to the quote by the hash returned in the quote. The quote is used to evaluate the data and the data in turn used to evaluate the target system.
 
 1. Appraiser sends a request *<d,n>* to an attestation agent for PCRs
 	* *d* - desire evidence
 	* *n* - nonce
 1. Appraiser selects a protocol based on *d*
 1. Attestation agent executes the protocol
-        * Gather evidence, *e*, from application
-	* Creates an evidence package, *<e,n>*
-	* Creates a quote *sign{q,hash{<e,n>}}{EK}*
+	* Gather evidence, *e*, from application
+	* Creates an evidence package, *sign{<e,n>}{k}*
+	* Creates a quote *sign{q,#<e,n>}{k}*
 1. Attestation returns the quote and evidence
 1. Appraiser checks the returned quote and evidence
 	* checks the signature of the quote
-	* checks the evidence package using *hash{<e,n>}*
-	* checks the nonce
-	* checks evidence
+	* checks the evidence package using *#<e,n>*
+	* checks *n*
+	* checks *e*
 1. Provide an argument for correctness
 
-#### Demonstration 3:
+#### Assumptions:
 
-Repeat Demonstration 1 using an AIK and a Certificate Authority.
+Same as Demo 1
+
+### Demonstration 3:
+
+Repeat Demonstration 2 using an AIK and a Certificate Authority.
 Specifically, build an implementation of the Privacy CA-based
 described in our verification papers.
 
-#### Demonstration 4:
+### Demonstration 4:
 
-Repeat Demonstration 2 using an AIK and a Certificate Authority.  This
-will be the first *real* protocol that we do.
+Repeat Demonstration 2 using an AIK and a Certificate Authority.  This will be the first real protocol that we do.
 
 **Goals of the demonstrations:**
 
@@ -145,48 +144,43 @@ will be the first *real* protocol that we do.
 
 ---
 
-### Dissemination ###
+## Dissemination ##
 
 When and where
 
-#### Publications ####
+### Publications ###
 
-Spreadsheet with conferences and submissions and date and other stuff
-to define a roadmap
+Spreadsheet with conferences and submissions and date and other stuff to define a roadmap
 
-##### HCSS’15 #####
+#### HCSS’15 ####
 
-##### ASE’15 ######
+#### ASE’15 #####
 
-##### IFL’14 #####
+#### IFL’14 ####
 
-##### Haskell’XX #####
+#### Haskell’XX ####
 
-##### TGC’15 #####
+#### TGC’15 ####
 
-#### Web presence ####
+### Web presence ###
 
-##### ArmoredSoftware website #####
+#### ArmoredSoftware website ####
 
-#### Distribution ####
+### Distribution ###
 
-##### ArmoredSoftware github #####
-
----
-
-
+#### ArmoredSoftware github ####
 
 ---
 
-### Background ###
+## Background ##
 
 What do we need to learn about?
 
 * [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - Attestation system for OpenStack.  Looks to be integrated in the OpenStack project tightly. Still need to see what is actually there. 
-  * Very little documentation besides building and installing. Trust Agent Flowcharts and Sequence Diagrams [Here](https://01.org/sites/default/files/downloads/openattestation/oat2.0-trust-agent.pdf)
+	  * Very little documentation besides building and installing. Trust Agent Flowcharts and Sequence Diagrams [Here](https://01.org/sites/default/files/downloads/openattestation/oat2.0-trust-agent.pdf)
 * [IBM Integrity Measurement Architecture](http://researcher.watson.ibm.com/researcher/view_group.php?id=2851) - Linux enhanced with a TPM-based Linux Security Module.  
   * See [IMA](https://github.com/armoredsoftware/doc/wiki/IBM-Integrity-Measurement-Architecture) for summary of IMA and related publications.
 * [Intel Software Guard Extensions](https://software.intel.com/en-us/blogs/2013/09/26/protecting-application-secrets-with-intel-sgx) - Secure execution for software that encrypts memory when not resident in cache. 
-* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one. 
+* Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one.
 * [Haskell Protocol Example](http://www.onikudaki.net/blog/archives/38) - High-level look at parsing protocols in a "real world" Haskell application.
 * [The Inductive Approach to Verifying Cryptographic Protocols](http://iospress.metapress.com/content/5wlu8p2am1du051d/) - Larry Paulson's classic work on protocol verification
