@@ -1,8 +1,50 @@
 #### Meeting Notes - 1 July 2014 - 10:00 AM
 
+#### Participants
+
+* Perry, Leon, Prasad, Justin, Jason, Paul, Adam
+
 #### Agenda
 
-* Internal presentation of Demo 1
+* Internal presentation of Demo 1 - @done
+* Discussion of Demo 2 - @done
+* Weekly status updates - @done
+
+#### Notes
+
+* Demo 1 notes
+	* separate VM communication is working fine
+	* single VM `vchan` communication  is crashing still
+	* two terminals on compute 5
+	* two VMs with fixed IDs
+	* start attestation  with fixed domain id for appraiser
+	* start appraiser with fixed domain is for attestation
+	* domain IDs used for communication
+	* demo 1 is in the books
+* issues
+	* static IPs are still a problem
+	* single VM `vchan` is still failing
+	* data is still going over the control network rather than the data network
+	* sharing keys is still a pain, but we know that
+	* key management is largely a mess
+* demo 2
+	* no changes from initial plan for now
+	* major goals
+		* communication with measurer
+		* more interesting measurements
+		* protocol execution
+		* composite evidence
+		* inter-Xen communication (cloud)
+		* first steps toward verification
+* status updates
+
+#### Questions
+
+* None
+
+#### Actions
+
+* None
 
 ---
 
