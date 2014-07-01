@@ -184,3 +184,5 @@ What do we need to learn about?
 * Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one.
 * [Haskell Protocol Example](http://www.onikudaki.net/blog/archives/38) - High-level look at parsing protocols in a "real world" Haskell application.
 * [The Inductive Approach to Verifying Cryptographic Protocols](http://iospress.metapress.com/content/5wlu8p2am1du051d/) - Larry Paulson's classic work on protocol verification
+* [Native Communications Security Package for Haskell]
+(https://github.com/TomMD/commsec)
