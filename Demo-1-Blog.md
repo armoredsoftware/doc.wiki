@@ -4,7 +4,6 @@ categories: blog
 title:  Demo 1 Blog
 ---
 
-
 Pertinent source files and compiled binaries for the concurrent version of Demo 1 can be found [here](https://github.com/armoredsoftware/protocol/tree/concurrentDemo1/demos/vChanConcur).
 
 My version may be a little "thread happy", but the goal is to
