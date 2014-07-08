@@ -186,3 +186,4 @@ What do we need to learn about?
 * [The Inductive Approach to Verifying Cryptographic Protocols](http://iospress.metapress.com/content/5wlu8p2am1du051d/) - Larry Paulson's classic work on protocol verification
 * [Native Communications Security Package for Haskell]
 (https://github.com/TomMD/commsec)
+* [Prudent Engineering Practice for Cryptographic Protocols](http://www.eis.mdx.ac.uk/staffpages/m_cheng/link/abadi95prudent.pdf)
