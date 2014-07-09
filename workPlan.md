@@ -188,3 +188,4 @@ What do we need to learn about?
 * [Computer-Aided Cryptographic Proofs](http://hal.inria.fr/docs/00/76/58/42/PDF/main.pdf) - Work by Gilles Barthe and others on crypto protocol verification.  Recommended by Konrad Slind
 * [Native Communications Security Package for Haskell]
 (https://github.com/TomMD/commsec)
+* [Prudent Engineering Practice for Cryptographic Protocols](http://www.eis.mdx.ac.uk/staffpages/m_cheng/link/abadi95prudent.pdf)
