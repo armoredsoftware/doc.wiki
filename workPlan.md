@@ -184,5 +184,7 @@ What do we need to learn about?
 * Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model. Can't find a website for this one.
 * [Haskell Protocol Example](http://www.onikudaki.net/blog/archives/38) - High-level look at parsing protocols in a "real world" Haskell application.
 * [The Inductive Approach to Verifying Cryptographic Protocols](http://iospress.metapress.com/content/5wlu8p2am1du051d/) - Larry Paulson's classic work on protocol verification
+* [TAPS: A First-Order Verifier for Cryptographic Protocols](http://ieeexplore.ieee.org/stamp/stamp.jsp?tp=&arnumber=856933) - Ernie Cohen's paper on protocol verification that "follows" Paulson's.  Recommended by Konrad Slind.
+* [Computer-Aided Cryptographic Proofs](http://hal.inria.fr/docs/00/76/58/42/PDF/main.pdf) - Work by Gilles Barthe and others on crypto protocol verification.  Recommended by Konrad Slind
 * [Native Communications Security Package for Haskell]
 (https://github.com/TomMD/commsec)

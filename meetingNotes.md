@@ -1,3 +1,39 @@
+#### Meeting Notes - 8 July 2014 - 10:04 AM
+
+#### Participants
+
+* Perry, Prasad, Evan, Paul, Adam, Ed, Jason
+
+#### Agenda
+
+* Weekly status
+* Demo 2
+
+#### Notes
+
+* Literature search for protocol design
+	* no one has done this before
+	* thinking about sequencing
+	* expressions, control, communication, data
+* HotSpot running on CentOS
+	* Not much pain
+* looking at Paulson paper on protocol verification
+	* looking at references
+	* looking protocols from the paper
+	* Niedham-Schroder
+* Communication issues
+	* 
+#### Questions
+
+#### My Actions
+
+* Push up paper Konrad discussed
+* Strand space work from Joshua
+
+#### Others Actions
+
+---
+
 #### Meeting Notes - 1 July 2014 - 10:00 AM
 
 #### Participants
