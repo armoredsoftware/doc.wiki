@@ -1,3 +1,22 @@
+#### Meeting Notes - 15 July 2014 - 10:00 AM
+
+#### Participants
+
+#### Agenda
+
+* Weekly status
+* Demo 2
+* 
+#### Notes
+
+#### Questions
+
+#### My Actions
+
+#### Other's Actions
+
+---
+
 #### Meeting Notes - 8 July 2014 - 10:04 AM
 
 #### Participants
@@ -27,8 +46,8 @@
 
 #### My Actions
 
-* Push up paper Konrad discussed
-* Strand space work from Joshua
+* Push up paper Konrad discussed - @done
+* Strand space work from Joshua - @entered
 
 #### Others Actions
 
@@ -414,13 +433,13 @@ Mr. Thimmesch on May 9, 2014.
 
 * Orville offered to provide contact information for Open Stack Consortium members - @entered
 * Talk with USC-SI’s Dr. Steve Krago (spelling?) - @entered
-* Talk with Dr. Joe Banister (spelling?) at Aerospace - @entered.
+* Talk with Dr. Joe Banister (spelling?) at Aerospace - @entered
 * Talk with Dr. Alex Slay at Hopkins to explore if we may leverage the "Big Sky" model - @entered.
-* Copyright "Armored SW" - @entered
-* look at [Open Attestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - @entered
-* Review the IBM-IMA (Integrity Measurement Architecture) used in Linux - @entered
+* Copyright "Armored SW" - @done
+* look at [OpenAttestation.com](https://wiki.openstack.org/wiki/OpenAttestation) - @entered
+* Review the IBM-IMA (Integrity Measurement Architecture) used in Linux - @done
 * Recommended that Armored SW collaborate with OpenStack Group - @entered
-* Look at Daniel De Graff's involvement - @entered
+* Look at Daniel De Graff's involvement - @done
 * Look at SGX from Intel - @entered
 
 ---
@@ -491,7 +510,7 @@ Mr. Thimmesch on May 9, 2014.
 
 #### Others Actions
 
-* Figure out IVC using domain IDs as the comm mechanism - @entered
+* Figure out IVC using domain IDs as the comm mechanism - @done
 * Look at XSM and see if this can be implemented in Haskell - @entered
 
 ---
