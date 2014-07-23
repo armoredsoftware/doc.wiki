@@ -111,8 +111,8 @@ guaranteed and linked to the quote by the hash returned in the quote. The quote 
 1. Appraiser selects a protocol based on *d*
 1. Attestation agent executes the protocol
 	* Gather evidence, *e*, from application
-	* Creates an evidence package, *sign{<e,n>}{k}*
-	* Creates a quote *sign{q,#<e,n>}{k}*
+	* Creates an evidence package, *sign{\<e,n\>}{k}*
+	* Creates a quote *sign{q,#\<e,n\>}{k}*
 1. Attestation returns the quote and evidence
 1. Appraiser checks the returned quote and evidence
 	* checks the signature of the quote
