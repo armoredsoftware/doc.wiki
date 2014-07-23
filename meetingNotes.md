@@ -2,12 +2,48 @@
 
 #### Participants
 
+* Ed, Paul, Andy, Leon, Perry, Justin, Prasad, Jason
+
 #### Agenda
 
-* Weekly status
-* Demo 2
-* 
+* Weekly status - @done
+* Demo 2 - @done
+
 #### Notes
+
+* XSM boot
+	* racing to see who can get XSM up with debug turned on
+	* debug is the issue at this point
+	* debug needed for HaLVM
+* moving to Fedora from CentOS
+	* only issue is XAPI and thus OpenStack
+	* alternatives to OpenStack
+	* XAPI is critical for OpenStack
+* OpenStack and XAPI
+	* working on contacts
+	* Citrix seems to be the lynchpin
+* Demo 2
+	* close on the protocol side do things 
+	* using IO monad rather than STM
+		* STM shares a variable
+		* we communicate with `vchan`
+	* define measurements between attestation and appraisal
+* communication hierarchy
+	* STM between OS processes in the same Haskell instances
+	* `vchan` between different Xen VMs and between Haskell instances
+	* Cloud Haskell for inter Xen communication
+* comm problems with `vchan` still exist
+	* see what happens when we move to Xen 4.3
+	* could move to 4.4
+* measurement
+	* 32  bit to 64 bit hotspot
+	* infrastructure heartache
+	* data format between measurer and attestation
+* attestation
+	* close to implementation
+	* discussed enveloping of evidence using hashes
+	* discussed the role of keys and hashes 
+* appraisal
 
 #### Questions
 
@@ -15,6 +51,9 @@
 
 #### Other's Actions
 
+* define measurements between attestation and appraisal - @entered
+* provide a mechanism to compromise the measured VM - @entered 
+* find a data format for exchange of measurement data - @entered
 ---
 
 #### Meeting Notes - 8 July 2014 - 10:04 AM
@@ -41,7 +80,8 @@
 	* looking protocols from the paper
 	* Niedham-Schroder
 * Communication issues
-	* 
+
+
 #### Questions
 
 #### My Actions
