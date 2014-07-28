@@ -189,4 +189,5 @@ What do we need to learn about?
 * [Native Communications Security Package for Haskell](https://github.com/TomMD/commsec)
 * [Prudent Engineering Practice for Cryptographic Protocols](http://www.eis.mdx.ac.uk/staffpages/m_cheng/link/abadi95prudent.pdf) - High level discussion about protocols and how they should be defined.
 * [Introduction to the TPM 1.2](ftp://ftp.cs.bham.ac.uk/pub/authors/M.D.Ryan/08-intro-TPM.pdf) - Excellent introduction to the TPM and protocols that use it.
+* [Berlios TPM Emulator](http://www.emse.fr/~lalevee/icm/ecs/a_software-based_trusted_platform_module_emulator.pdf) - Advocates a software-based TPM emulator and describes its usage.  Also reinforces concepts concerning the fundamental structure and functionality of the TPM.
 * [Verifying the TPM 1.2](http://ku-sldg.github.io/verified-tpm12///resources/nfm13.pdf) - Our paper on TPM verification. Includes a description of the CA-based attestation protocol.
