@@ -1,3 +1,43 @@
+#### Meeting Notes - 31 July 2014 - 15:06 PM
+
+#### Participants
+
+#### Agenda
+
+- Weekly status
+
+#### Notes
+
+* Demo 2
+	* stuck with hotspot not running on CentOS with`vchan`
+	* still need Fedora as the problem is with CentOS
+	* waiting for scripts that automatically start VMs 
+* We need to run with Fedora or RedHat
+	* Xen and OpenStack are issues
+	* really a python library issue
+* JSON is communicating between measurer and attestation manager
+	* should do the same thing between appraiser and measurer
+	* different language support for JSON
+* Protocol execution as monadic execution is working fine
+	* looking at tpm integration
+* communication issues
+	* `vchan` for process comm
+	* `vchan` for VM comm
+	* something else for cloud comm
+
+#### Questions
+
+#### My Actions
+
+* Move completely to Fedora - @entered
+* Move from Haskell to JSON from appraiser to attestation
+* Look for other languages talking with JSON 
+* Start thinking about the ArmoredSoftware name server
+
+#### Others Actions
+
+---
+
 #### Meeting Notes - 15 July 2014 - 10:00 AM
 
 #### Participants
