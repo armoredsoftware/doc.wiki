@@ -1,4 +1,25 @@
-#### Meeting Notes - 31 July 2014 - 15:06 PM
+#### Meeting Notes - 12 Aug 2014 - 10:00 AM
+
+#### Participants
+
+#### Agenda
+
+* Weekly Status
+* OpenStack contacts
+* Demo 2
+* Appointments and Enrollment
+
+#### Notes
+
+#### Questions
+
+#### My Actions
+
+#### Other's Actions
+
+---
+
+#### Meeting Notes - 31 Jul 2014 - 15:06 PM
 
 #### Participants
 
