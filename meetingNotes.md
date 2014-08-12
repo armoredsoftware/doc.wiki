@@ -4,13 +4,14 @@
 
 #### Agenda
 
-* Weekly Status
-* OpenStack contacts
+* Weekly Status - @done
+* OpenStack contacts - @done
 * Demo 3
 	* Roots of Trust
 	* Year One Demo
-* Appointments and Enrollment
-* Keeping the wiki up-to-date
+* Appointments and Enrollment - @done
+	* Core hours in Nichols - @done
+* Keeping the wiki up-to-date - @done
 
 #### Notes
 
@@ -26,10 +27,21 @@
 * Please add to and maintain the wiki
 	* Conferences and references are key right now
 	* Add BibTeX to references if possible
+* TPM Haskell interface is compiling #on compute node
+	* shell starts, but is not talking with the TPM
+	* emulator is a work in progress
+* JSON interface between VMs
+	* communicating among all VMs
+	* standard structure for wrapped data {>>note that this is not TPM wrapped<<}
+	* JSON over `vchan` from attester to measurer and from appraiser to attester
+	* string management among languages
+* network protocol execution has a place in this work
 
 #### Questions
 
 #### My Actions
+
+* Send TPM tutorial to Adam and Paul - @entered
 
 #### Other's Actions
 
