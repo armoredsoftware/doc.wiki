@@ -6,10 +6,20 @@
 
 * Weekly Status
 * OpenStack contacts
-* Demo 2
+* Demo 3 and Roots of Trust
 * Appointments and Enrollment
 
 #### Notes
+
+* Appointments are complete for the fall and spring
+* Establishing contacts within the OpenStack community
+	* We have an opportunity to make significant contributions
+	* KU could own OpenStack security and trust if we buckle down
+* Demo 3 is about establishing and using roots of trust
+	* Including the (v)TPM as a root of trust
+	* Establishing trust in the application
+	* Establishing trust in the infrastructure
+	* Late launch of the VM
 
 #### Questions
 
