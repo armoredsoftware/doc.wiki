@@ -8,6 +8,7 @@
 * OpenStack contacts
 * Demo 3 and Roots of Trust
 * Appointments and Enrollment
+* Keeping the wiki up-to-date
 
 #### Notes
 
@@ -20,6 +21,9 @@
 	* Establishing trust in the application
 	* Establishing trust in the infrastructure
 	* Late launch of the VM
+* Please add to and maintain the wiki
+	* Conferences and references are key right now
+	* Add BibTeX to references if possible
 
 #### Questions
 
