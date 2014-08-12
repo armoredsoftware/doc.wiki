@@ -6,7 +6,9 @@
 
 * Weekly Status
 * OpenStack contacts
-* Demo 3 and Roots of Trust
+* Demo 3
+	* Roots of Trust
+	* Year One Demo
 * Appointments and Enrollment
 * Keeping the wiki up-to-date
 
