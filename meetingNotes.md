@@ -1,3 +1,52 @@
+#### Meeting Notes - 19 Aug 2014 - 10:00 AM
+
+#### Participants
+
+* Adam, Justin, Andy, Prasad, Jason 
+
+#### Agenda
+
+* Weekly status - @done
+* OpenStack updates - @done
+* Demo 3 is about adding trust - @done
+* Certificate Authority
+* Core hours on the wiki or Googld calendars - @done
+
+#### Notes
+
+* Roots of trust - things we trust implicitly
+	* Measurement - obtaining information from systems (Processor)
+	* Storage - storing information (TPM)
+	* Reporting - sending information to other agents (TPM)
+* Chaining trust from roots
+	* Directly observing or indirectly observing through a trusted third party
+* Measurement
+	* Jason is working on his thesis
+	* Still not to fedora
+	* looking at attack on java app
+* Infrastructure
+	* `vchan` integrated with cloud Haskell
+	* `expect` app to get info about starting apps
+	* plan for trusted boot
+* Attestation
+	* TPM emulator running
+	* Haskell interface is running
+	* Need additional commands for this demo
+
+#### Questions
+
+#### Other's Actions
+
+#### My Actions
+
+* Schedule meeting for fall semester
+* Set up blackboard for schedule and meetings
+* Justin should be moving to,trusted boot
+* Let Galois know about TPM interface
+* Schedule a trusted computing seminar
+
+---
+
 #### Meeting Notes - 12 Aug 2014 - 10:00 AM
 
 #### Participants
@@ -41,7 +90,7 @@
 
 #### My Actions
 
-* Send TPM tutorial to Adam and Paul - @entered
+* Send TPM tutorial to Adam and Paul - @done
 
 #### Other's Actions
 
@@ -142,7 +191,7 @@
 
 * define measurements between attestation and appraisal - @entered
 * provide a mechanism to compromise the measured VM - @entered 
-* find a data format for exchange of measurement data - @entered
+* define a data format for exchange of measurement data - @done
 ---
 
 #### Meeting Notes - 8 July 2014 - 10:04 AM
