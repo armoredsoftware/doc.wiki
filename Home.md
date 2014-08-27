@@ -7,4 +7,5 @@ This is where we keep track of what we're up to
 * [References](wiki/references) - Papers and References
 * [Publications](wiki/publications) - Planned and executed publications
 * [ITTC Armored Sofware Development Environment](wiki/KU-ITTC-Armored-Computing-Development-Environment) - Description of our development environment
+* [Hours](wiki/hours) - Hours in Nichols
 * [To Do List](wiki/todo) - Todo list (depricated)
