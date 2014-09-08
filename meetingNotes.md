@@ -1,3 +1,27 @@
+## Meeting Notes - 09 September 2014 - 10:00 AM
+
+## Participants
+
+## Agenda
+
+* Trust presentation
+* Status updates
+* Next steps
+	* Trusting the platform
+	* Armor NOC
+* Wrapping up Year 1
+* New business
+
+## Notes
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
 #### Meeting Notes - 19 Aug 2014 - 10:00 AM
 
 #### Participants
