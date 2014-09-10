@@ -58,7 +58,7 @@ This continues to be naïve, but uses an attestation protocol and
 returns an evidence package. 
 
 1. Appraiser sends a request *<d, pcrSelect, n>* to an attestation agent for PCRs
-* d - desire evidence
+   * d - desire evidence
             * pcrSelect - TPM structure(TPM_PCR_SELECT) that specifies the PCR registers to include in the quote
             * n - nonce
 	              
