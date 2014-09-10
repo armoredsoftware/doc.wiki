@@ -58,9 +58,10 @@ This continues to be naïve, but uses an attestation protocol and
 returns an evidence package. 
 
 1. Appraiser sends a request *<d, pcrSelect, n>* to an attestation agent for PCRs
-	* d - desire evidence
-*         pcrSelect - TPM structure(TPM_PCR_SELECT) that specifies the PCR registers to include in the quote
-*         n - nonce
+            * d - desire evidence
+            * pcrSelect - TPM structure(TPM_PCR_SELECT) that specifies the PCR registers to include in the quote
+            * n - nonce
+	              
 1. Attestation selects a protocol based on *d*
 1. Attestation agent executes the protocol
 	* Gather evidence, *e*, from application
@@ -87,5 +88,3 @@ Repeat Demonstration 2 using an AIK and a Certificate Authority.  This will be t
 * [ ] Develop arguments for correctness as we build implementations
 * [ ] Develop requirements for our EDSL for trust
 * [ ] Identify what we've missed and what we don't need
-
-
