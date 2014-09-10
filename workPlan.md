@@ -1,4 +1,3 @@
-
 # Demonstrations #
 
 Basic demonstrations getting to a basic system by the end of summer 2014.
@@ -54,6 +53,31 @@ Same as Demo 1
 Repeat Demonstration 2 using an AIK and a Certificate Authority.
 Specifically, build an implementation of the Privacy CA-based
 described in our verification papers.
+
+
+This continues to be naïve, but uses an attestation protocol and
+returns an evidence package.  The evidence package integrity is
+guaranteed and linked to the quote by the hash returned in the quote. The quote is used to evaluate the data and the data in turn used to evaluate the target system.
+
+1. Appraiser sends a request *<d, pcrSelect, n>* to an attestation agent for PCRs
+	* *d* - desire evidence
+        * *pcrSelect* - TPM structure(TPM_PCR_SELECT) that specifies the PCR registers to include in the quote
+	* *n* - nonce
+1. Attestation selects a protocol based on *d*
+1. Attestation agent executes the protocol
+	* Gather evidence, *e*, from application
+	* Creates an evidence package, *sign{\<e,n\>}{k}*
+	* Creates a quote *sign{pcrComposite, #\<e,n\>}{k}*
+1. Attestation returns the evidence package and quote
+1. Appraiser checks the returned quote and evidence
+        * checks the signature of the evidence package
+	* checks the signature of the quote ( Note: This involves building the TPM structure TPM_QUOTE_INFO which includes #pcrComposite and #\<e,n\>.  Successful verification of the signature of this structure ensures multiple things:  1) the identity of the Attestation agent, 2) the integrity of the evidence package, and 3) the integrity of the pcrComposite. )
+	* checks *n*
+        * checks contents of *pcrComposite* (against "golden" value)
+	* checks contents of *e* (against "golden" values)
+1. Provide an argument for correctness
+
+### Assumptions:
 
 ## Demonstration 4:
 
