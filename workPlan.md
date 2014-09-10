@@ -66,11 +66,11 @@ returns an evidence package.
 1. Attestation agent executes the protocol
 	* Gather evidence, *e*, from application
 	* Creates an evidence package, *sign{\<e,n\>}{k}*
-	* Creates a quote *sign{pcrComposite}{k}*  (Note: #\<e,n\> is included as "external data" input to tpm_quote)
+	* Creates a quote, *sign{pcrComposite}{k}*  (Note: #\<e,n\> is included as "external data" input to tpm_quote)
 1. Attestation returns the evidence package and quote
 1. Appraiser checks the returned quote and evidence
     * checks the signature of the evidence package
-    * checks the signature of the quote ( Note: This involves building the TPM structure TPM_QUOTE_INFO which includes #pcrComposite and #\<e,n\>.  Successful verification of the signature of this structure ensures multiple things:  1) the identity of the Attestation agent, 2) the integrity of the evidence package, and 3) the integrity of the pcrComposite. )
+    * checks the signature of the quote ( Note: This involves building the TPM structure TPM_QUOTE_INFO which includes #pcrComposite and #\<e,n\>.  Successful verification of the signature of this structure ensures multiple things:  1) the identity of the Attestation agent that produced the quote, 2) the integrity of the evidence package, and 3) the integrity of the pcrComposite. )
     * checks *n*
     * checks contents of *pcrComposite* (against "golden" value)
     * checks contents of *e* (against "golden" values)
