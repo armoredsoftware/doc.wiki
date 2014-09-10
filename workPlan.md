@@ -66,7 +66,7 @@ returns an evidence package.
 1. Attestation agent executes the protocol
 	* Gather evidence, *e*, from application
 	* Creates an evidence package, *sign{\<e,n\>}{k}*
-	* Creates a quote *sign{pcrComposite, #\<e,n\>}{k}*
+	* Creates a quote *sign{pcrComposite}{k}*  (Note: #\<e,n\> is included as "external data" input to tpm_quote)
 1. Attestation returns the evidence package and quote
 1. Appraiser checks the returned quote and evidence
         * checks the signature of the evidence package
