@@ -54,14 +54,12 @@ Repeat Demonstration 2 using an AIK and a Certificate Authority.
 Specifically, build an implementation of the Privacy CA-based
 described in our verification papers.
 
-
 This continues to be naïve, but uses an attestation protocol and
-returns an evidence package.  The evidence package integrity is
-guaranteed and linked to the quote by the hash returned in the quote. The quote is used to evaluate the data and the data in turn used to evaluate the target system.
+returns an evidence package. 
 
 1. Appraiser sends a request *<d, pcrSelect, n>* to an attestation agent for PCRs
 	* *d* - desire evidence
-        * *pcrSelect* - TPM structure(TPM_PCR_SELECT) that specifies the PCR registers to include in the quote
+        * pcrSelect - TPM structure(TPM_PCR_SELECT) that specifies the PCR registers to include in the quote
 	* *n* - nonce
 1. Attestation selects a protocol based on *d*
 1. Attestation agent executes the protocol
