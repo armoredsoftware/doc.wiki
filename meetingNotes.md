@@ -2,17 +2,30 @@
 
 ## Participants
 
+* Adam, Justin, Jason, Paul, Andy, Prasad, Ed
+
 ## Agenda
 
-* Trust presentation
-* Status updates
-* Next steps
-	* Trusting the platform
-	* Armor NOC
-* Wrapping up Year 1
-* New business
+* Trust presentation - @done
+* Status updates - @done
+* Next steps - @done
+	* Trusting the platform - @done
+	* Armor NOC - @done
+* Wrapping up Year 1 - @done
+* New business - @done
 
 ## Notes
+
+* Went through remaining slides in the trust presentation
+* TPM integration
+	* Berlios is running
+	* Most commands we need integrated in Haskell
+	* vTPM state storage is an issue - we reinitialize the vTPM on each run
+	* Talking to the HW TPM as well
+* JSON structures are in place
+* Moving to RedHat
+	* Talked with Leon and there are a few installer issues
+	* Leon is going 1/2 time and will work from home
 
 ## Questions
 
