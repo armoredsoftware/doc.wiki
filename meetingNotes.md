@@ -76,11 +76,11 @@
 
 #### My Actions
 
-* Schedule meeting for fall semester
-* Set up blackboard for schedule and meetings
-* Justin should be moving to,trusted boot
-* Let Galois know about TPM interface
-* Schedule a trusted computing seminar
+* Schedule meeting for fall semester - @done
+* Set up blackboard for schedule and meetings - @done
+* Justin should be moving to,trusted boot - @done
+* Let Galois know about TPM interface - @entered
+* Schedule a trusted computing seminar - @done
 
 ---
 
