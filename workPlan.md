@@ -1,4 +1,3 @@
-
 # Demonstrations #
 
 Basic demonstrations getting to a basic system by the end of summer 2014.
@@ -55,6 +54,30 @@ Repeat Demonstration 2 using an AIK and a Certificate Authority.
 Specifically, build an implementation of the Privacy CA-based
 described in our verification papers.
 
+This continues to be naïve, but uses an attestation protocol and
+returns an evidence package. 
+
+1. Appraiser sends a request *<d, pcrSelect, n>* to an attestation agent for PCRs
+      * _d_ - desire evidence
+      * _pcrSelect_ - TPM structure(TPM_PCR_SELECT) that specifies the PCR registers to include in the quote
+      * _n_ - nonce
+	              
+1. Attestation selects a protocol based on *d*
+1. Attestation agent executes the protocol
+	* Gather evidence, *e*, from application
+	* Creates an evidence package, *sign{\<e,n\>}{k}*
+	* Creates a quote, *sign{pcrComposite}{k}*  (Note: #\<e,n\> is included as "external data" input to tpm_quote command)
+1. Attestation returns the evidence package and quote
+1. Appraiser checks the returned quote and evidence
+    * checks the signature of the evidence package
+    * checks the signature of the quote ( Note: This involves building the TPM structure TPM_QUOTE_INFO which includes #pcrComposite and #\<e,n\>.  Successful verification of the signature of this structure ensures multiple things:  1) the identity of the Attestation agent that produced the quote, 2) the integrity of the evidence package, and 3) the integrity of the pcrComposite. )
+    * checks *n*
+    * checks contents of *pcrComposite* (against "golden" value)
+    * checks contents of *e* (against "golden" values)
+1. Provide an argument for correctness
+
+### Assumptions:
+
 ## Demonstration 4:
 
 Repeat Demonstration 2 using an AIK and a Certificate Authority.  This will be the first real protocol that we do.
@@ -65,5 +88,3 @@ Repeat Demonstration 2 using an AIK and a Certificate Authority.  This will be t
 * [ ] Develop arguments for correctness as we build implementations
 * [ ] Develop requirements for our EDSL for trust
 * [ ] Identify what we've missed and what we don't need
-
-
