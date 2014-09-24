@@ -1,3 +1,37 @@
+## Meeting Notes - 23 September 2014 - 10:00 AM
+
+## Participants
+
+* Adam, Justin, Paul, Jason, Prasad, Andy, Perry 
+
+## Agenda 
+
+* Weekly status update - @done 
+* Trip report - @done
+* Trusted boot discussion - @done 
+
+## Notes 
+
+* measurement 
+	* Jason is working on his thesis 
+	* hung up on fedora 7 install
+	* this is becoming critical and need progress after thesis defense
+* attestation 
+	* Adam is reading
+* infrastructure
+	* Justin is working through `TBOOT`
+	* Asked him to start looking at a `TBOOT` inspired solution for booting ArmoredSoftware nodes
+* vTPM
+	* Paul is reading the IBM paper on vTPMs
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
 ## Meeting Notes - 09 September 2014 - 10:00 AM
 
 ## Participants
