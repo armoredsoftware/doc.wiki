@@ -108,23 +108,27 @@ The attestation protocol now behaves almost as before with some changes:
     * checks contents of *pcrComposite* (against "golden" value)
     * checks contents of *e* (against "golden" values)
 1. Provide an argument for correctness
+1. Manual migration (open for discussion)
 
 Note that signing of the quote and evidence hash is now done using the AIK generate by the TPM and certified by the dummy CA.  Note also that we need to get the measurer formally hooked into the attestation process.
 
 ### Experiments
 
 1. Successful end-to-end protocol execution with all checks
-2. Bad evidence detected and identified
-3. Bad signed AIK detected and identified
-4. Bad Attester identified by PCR composite
+2. Bad evidence detected by Appraiser using *E*
+3. Bad AIK certification detected by Appraiser
+4. Bad AIK signature on response from Attestation agent
+4. Bad Attester identified by Appraiser using PCR composite
 
 Are there others we can identify?
 
 ### Assumptions
 
-1. CA's public key is well known to all actors in the protocol
+1. CA's public key and address are well known to all actors in the protocol
 2. CA knows the Attestation Managers public *EK* and identity *a priori*
 3. Golden hash values for PCRs and golden measurements are known by the Appraiser
+
+Are there other assumptions that should be documented?
 
 **Goals of the demonstrations:**
 
