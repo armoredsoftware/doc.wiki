@@ -2,6 +2,8 @@
 
 ## Participants
 
+* Perry, Andy, Prasad, Justin, Paul, Adam, Jason, Leon 
+
 ## Agenda
 
 * Status updates
