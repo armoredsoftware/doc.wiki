@@ -87,7 +87,7 @@ Repeat Demonstration 2 using an AIK and a Certificate Authority.  This will be t
 1. CA produces a certificate by signing the AIK with its private key:  *sign{AIK}{CA}* (call it *caCert*)
 1. CA creates a session key K and encrypts *caCert* with K
 1. CA encrypts {K, AIK} with *EK* from Attestation Manager associated with provided platformID
-1. CA returns *encrypt{*caCert*}{K}* and *encrypt{K, AIK}{EK}* to Attestation Manager
+1. CA returns *encrypt{ *caCert* }{K}* and *encrypt{K, AIK}{EK}* to Attestation Manager
 1. Attestation Manager extracts the session key K from the second part of the previous message(using tpm_activate_identity command) and uses K to decrypt the first message to obtain *caCert*
 
 The attestation protocol now behaves almost as before with some changes:
