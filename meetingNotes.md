@@ -1,3 +1,42 @@
+## Meeting Notes - 28 October 2014 - 10:00 AM
+
+## Participants
+
+## Agenda
+
+* Status updates
+* Design tasks
+
+## Notes
+
+* communications infrastructure
+	* armored CA
+	* name server
+	* communication execution
+	* remote execution / reactive execution 
+* measurement
+	* measurers and evidence 
+	* persistent measurement
+	* measurement & evidence language
+* trust infrastructure
+	* roots of trust
+	* measured boot
+	* vtpm/TPM 
+	* correctnesss 
+* attestation infrastructure
+	* language of trust protocols
+	* protocol execution 
+	* protocol appraisal
+	* correctness 
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
 ## Meeting Notes - 30 September 2014 - 10:00 AM
 
 ## Participants
