@@ -83,10 +83,10 @@ returns an evidence package.
 Repeat Demonstration 2 using an AIK and a Certificate Authority.  This will be the first real protocol that we do.  First, the Attestation Manager must generate and certify an AIK from its associated TPM
 
 1. Attestation Manager generates a new `AIK` using the TPM
-2. AM sends the `AIK`(Signed by AIK-1) to a dummy Certificate Authority (CA)
+2. AM sends its platformID and the `AIK`(Signed by AIK-1) to a dummy Certificate Authority (CA)
 1. CA checks the AIK signature, then signs the AIK with its private key
 1. CA creates a session key K and encrypts *sign{AIK}{CA}* with K
-1. CA encrypts {K, AIK} with *EK* from Attestation Manager
+1. CA encrypts {K, AIK} with *EK* from Attestation Manager associated with provided platformID
 1. CA returns *encrypt{sign{AIK}{CA}}{K}* and *encrypt{K, AIK}{EK}* to Attestation Manager
 1. Attestation Manager extracts the session key K from the second part of the previous message(using tpm_activate_identity command) and uses K to decrypt the first message to obtain *sign{AIK}{CA}*
 
