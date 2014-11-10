@@ -1,3 +1,61 @@
+## Meeting Notes - 11 November 2014 - 10:00 AM
+
+## Participants
+
+## Agenda
+
+* Status reports
+* SPI Calculus reading
+* Planning
+
+## Notes
+
+## Questions
+
+## My Actions
+
+## Other's Actions
+
+---
+
+## Meeting Notes - 4 November 2014 - 10:07 AM
+
+## Participants
+
+* ArmoredSoftware team
+
+## Agenda
+
+* status reports 
+* planning 
+
+## Notes
+
+* Leon still working on long-term fix for version ingredients
+	* making progress
+	* VMs are now starting 
+	* no communication with VMs
+	* fedora 20 and Xen 4.3.3 with xsm 
+* Jason working on a link that will get comm with vchan going
+	* not too long - next week
+	* setting up  detectable bad state 
+* Adam appraiser detecting bad responses
+	* looping to generate all possible outcomes 
+	* vchan is causing problems 
+	* issues with vchan 
+* Paul fixing sandbox issues related to vchan
+	* using http to communicate 
+	* okay as we need this mechanism anyway for inter-Xen communication 
+* Justin reading FRP
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
 ## Meeting Notes - 28 October 2014 - 10:00 AM
 
 ## Participants
