@@ -1,3 +1,49 @@
+## Meeting Notes - 25 November 2014 - 10:00 AM
+
+## Participants
+
+## Agenda
+
+* Planning for sponsor demo
+* Continued SPI discussions
+* Add BAN logic and Strand Space to semantic models
+
+## Notes
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
+## Meeting Notes - 18 November 2014 - 10:05 AM
+
+## Participants
+
+* the whole gang
+
+## Agenda
+
+* Continued SPI calculus discussion
+* Status
+
+## Notes
+
+* The entire protocol is now running with the attestation manager talking to the measurer
+	* Demo 4 is complete
+* Continuing discussions of SPI
+	* Need to explore the asymmetric extensions proposed in the paper
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
 ## Meeting Notes - 11 November 2014 - 10:00 AM
 
 ## Participants
@@ -6,7 +52,7 @@
 
 * Status reports
 * SPI Calculus reading
-* Planning
+* planning
 
 ## Notes
 
