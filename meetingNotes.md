@@ -2,6 +2,8 @@
 
 ## Participants
 
+* Andy, Prasad, Adam, Paul, Justin, Jason 
+
 ## Agenda
 
 * Planning for sponsor demo
@@ -9,6 +11,15 @@
 * Add BAN logic and Strand Space to semantic models
 
 ## Notes
+
+* sponsor demo dates 
+	* next Friday if no travel
+	* January if possible
+	* Perry will go alone if needed
+* BAN logic and strand spaces
+	* strand space papers next
+	* BAN logic after that that 
+* 
 
 ## Questions
 

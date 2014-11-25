@@ -13,6 +13,7 @@ Papers, websites, and various flotsam that we need to keep track of:
 * [Haskell Protocol Example](http://www.onikudaki.net/blog/archives/38) - High-level look at parsing protocols in a "real world" Haskell application.
 * [Trusted Virtual Machine Management for
 Virtualization in Critical Environments](http://sit.sit.fraunhofer.de/smv/publications/download/ics_with_eval.pdf) - Looks like Armored Software in 2013
+
 ## Verification 
 
 * [The Inductive Approach to Verifying Cryptographic Protocols](http://iospress.metapress.com/content/5wlu8p2am1du051d/) - Larry Paulson's classic work on protocol verification
@@ -20,6 +21,8 @@ Virtualization in Critical Environments](http://sit.sit.fraunhofer.de/smv/public
 * [Computer-Aided Cryptographic Proofs](http://hal.inria.fr/docs/00/76/58/42/PDF/main.pdf) - Work by Gilles Barthe and others on crypto protocol verification.  Recommended by Konrad Slind
 * [Native Communications Security Package for Haskell](https://github.com/TomMD/commsec)
 * [Prudent Engineering Practice for Cryptographic Protocols](http://www.eis.mdx.ac.uk/staffpages/m_cheng/link/abadi95prudent.pdf) - High level discussion about protocols and how they should be defined.
+* [Strand Spaces: Proving Security Protocols Correct](http://files.jonathanherzog.com/thayer_strand_journal.pdf) - In depth discussion of strand spaces and using them for verification.   Examples include Needham-Schroeder for comparison to other work.
+* [Strand Spaces: Why is a security protocol correct?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=674832) - Companion to the previous paper discussing semantics of strand spaces.
 
 ## TPM
 
