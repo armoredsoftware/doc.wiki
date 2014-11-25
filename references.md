@@ -23,6 +23,7 @@ Virtualization in Critical Environments](http://sit.sit.fraunhofer.de/smv/public
 * [Prudent Engineering Practice for Cryptographic Protocols](http://www.eis.mdx.ac.uk/staffpages/m_cheng/link/abadi95prudent.pdf) - High level discussion about protocols and how they should be defined.
 * [Strand Spaces: Proving Security Protocols Correct](http://files.jonathanherzog.com/thayer_strand_journal.pdf) - In depth discussion of strand spaces and using them for verification.   Examples include Needham-Schroeder for comparison to other work.
 * [Strand Spaces: Why is a security protocol correct?](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=674832) - Companion to the previous paper discussing semantics of strand spaces.
+* [Implementing Spi Calculus using Nominal Techniques](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=F8D154EE4CE8443085A42A95825470B8?doi=10.1.1.219.3309&rep=rep1&type=pdf) - Paper on implementing spi calculus in Isabelle.
 
 ## TPM
 
