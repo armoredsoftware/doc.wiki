@@ -133,10 +133,10 @@ Are there other assumptions that should be documented?
 
 **Goals of the demonstrations:**
 
-* [ ] Demonstrate basic functionality and explore implementations
-* [ ] Develop arguments for correctness as we build implementations
-* [ ] Develop requirements for our EDSL for trust
-* [ ] Identify what we've missed and what we don't need
+* [x] Demonstrate basic functionality and explore implementations
+* [x] Develop arguments for correctness as we build implementations
+* [x] Develop requirements for our EDSL for trust
+* [x] Identify what we've missed and what we don't need
 
 
 ## Demonstration 4:
@@ -194,7 +194,42 @@ Are there other assumptions that should be documented?
 
 **Goals of the demonstrations:**
 
-* [ ] Demonstrate basic functionality and explore implementations
-* [ ] Develop arguments for correctness as we build implementations
-* [ ] Develop requirements for our EDSL for trust
-* [ ] Identify what we've missed and what we don't need
+* [x] Demonstrate basic functionality and explore implementations
+* [x] Develop arguments for correctness as we build implementations
+* [x] Develop requirements for our EDSL for trust
+* [x] Identify what we've missed and what we don't need
+
+## On Site Demonstration
+
+January 15, Sterling Rd facility
+
+### Goals
+
+### ToDo
+
+#### Slides - Draft by 1/12
+
+* [ ] Intro and big picture - @perry
+* [ ] Refine to implementation - @perry
+* [ ] Protocol execution - @adam @perry
+	* [ ] protocol description
+	* [ ] protocol semantics
+	* [ ] step-by-step execution
+* [ ] Measurement - @jason @prasad
+	* [ ] mechanism
+	* [ ] measured application
+* [ ] Appraisal - @adam @perry
+* [ ] Communication - @justin @andy @paul
+	* [ ] mechanism e.g. vchan
+	* [ ] JSON structures
+* [ ] Stepwise demonstration - @adam @perry
+	* [ ] step-by-step execution (see above)
+
+#### Software - Draft by 1/12
+
+* [ ] Demonstration software - @adam @justin @jason @paul
+
+#### Logistics
+
+* [ ] Contact information to Tim - @perry
+* [ ] Travel plans

@@ -1,3 +1,87 @@
+## Meeting Notes - 06 January 2015 - 9:32 AM
+
+## Participants
+
+## Agenda
+
+* Status updates
+* Demo planning
+* General planning
+
+## Notes
+
+What we intend to do over the next three weeks:
+
+* 1/6 - Demo Planning
+* 1/13 - Demo Dry Run
+* 1/20 - Plan the semester
+
+### Demo Details
+
+* 8:30am EST, January 15
+* Sterling Drive facility
+* Execute demo remotely on KU systems
+
+### Demo Form
+
+* Introduction and Project Goals
+	* Big picture picture
+	* Design refinements
+* Prototype demonstration and discussion
+	* Refine big picture to current demo
+	* Measurement
+	* Protocol execution
+	* Appraisal
+	* Communication
+	* Stepwise demonstration
+* Short term goals and milestones
+	* What will we target this year?
+	* What will our milestones be?
+* Questions and guidance
+	* What problems are interesting to the sponsor?
+	* What would make a nice "splash"?
+	* What should we be watching and integrating with
+
+### Demo Goals
+
+* Make sponsor look good
+* Educate community on program goals
+* Educate sponsor and community on current status
+* Learn more about potential demonstrations
+
+### Demo Logistics
+
+* Who is responsible for materials?
+* Who is going?
+* Travel planning
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
+## Meeting Notes - 2 December 2014 - 10:10 AM
+
+## Participants
+
+* strand space discussion 
+* status 
+
+## Agenda
+
+## Notes
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
 ## Meeting Notes - 25 November 2014 - 10:00 AM
 
 ## Participants
