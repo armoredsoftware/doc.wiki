@@ -13,7 +13,7 @@ Papers, websites, and various flotsam that we need to keep track of:
 * [Haskell Protocol Example](http://www.onikudaki.net/blog/archives/38) - High-level look at parsing protocols in a "real world" Haskell application.
 * [Trusted Virtual Machine Management for
 Virtualization in Critical Environments](http://sit.sit.fraunhofer.de/smv/publications/download/ics_with_eval.pdf) - Looks like Armored Software in 2013
-
+* [HIS (Host Integrity at Startup) Presentation] (https://www.ncsi.com/nsatc11/presentations/wednesday/real_world/white.pdf) - NSA research project that takes measurements at startup to see if a system has been changed or compromised. Presentation shows basic idea as well as some real world deployment considerations.   
 ## Verification 
 
 * [The Inductive Approach to Verifying Cryptographic Protocols](http://iospress.metapress.com/content/5wlu8p2am1du051d/) - Larry Paulson's classic work on protocol verification
