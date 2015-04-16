@@ -1,3 +1,151 @@
+## Meeting Notes - 16 April 2015 - 12:22 PM
+
+## Participants
+
+* Ed, Justin, Adam, Paul, Mark
+
+## Agenda
+
+* monad laws
+
+## Notes
+
+* discussed the state monad laws as a model for protocol monad laws
+* reviewed the remote monad laws
+	* they assume the remote is a slave that only does what it is told
+	* possible a good model for attestation, but not negotiation
+	* verifying the laws might give us evidence of ASP execution order and soundness
+* develop laws for our monads that will lend themselves to efficient verification
+
+The `send` monad laws as stated in the paper are currently:
+	
+	send t $ return a == return a
+	send t M >>= (send t) . k = send (M >>= k)
+
+In my notes I have made the `c` subscript explicit as the paramter `t`.
+
+The first law states that asking `t` to return `a` is equivalent to not sending the request at all. No controversy here.
+
+The second law states that asking `t` to perform `M`, then asking `t` to perform `k` in the context of the result of `M` is equivaent to asking `t` to perform `M` and `k` in sequence. This is subtle.  Performing `M` and returning, then performing `k` with the result of performing `M` as a second request is the same as asking to perform `M` and `k` in sequence without returning.
+
+The implications of the second law are important for optimization.  Instead of sending one command per message, one can send a command sequence in one message. However, this assumes that `t` is a slave that takes no action it is not instructed to take.  Our attesters and appraisers do not always behave this way.
+
+Executing attestation protocols come close to the remote monad's second law.  ASPs are often slaves to attestation protocol execution.  More interestingly, if we can refine the remote monad laws to capture ordering they will prove useful for specifying, if not verifying protocol execution as required for appraisal.  Think about proof carrying code as an example.
+
+Executing negotiation protocols are different as the two actors are peers in the negotiation.  They will do work between interactions.  Thus, the second law will be impossible to verify unless the conditional results of the action can be captured. This will be difficult due to state information in the monad.
+
+* Right now protocol monads are reader monads.  This is good, but we did not discuss why.
+* Discussed the state monad laws and whether they are sufficient to derive *the* state monad.  Decided that they are not.  They are laws that *a* state monad must obey to be treated like a state monad.  This goes against the idea of deriving a monad from its laws.
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
+## Meeting Notes - 30 January 2015 - 10:13 AM
+
+## Participants
+
+* Prasad, Nilisha, Bharath 
+
+## Agenda
+
+* status 
+* plans moving forward 
+
+## Notes
+
+* VMI allows VM introspection from outside 
+	* more useful for ArmoredSoftware than ACHILLES 
+* Volatility 
+	* looks at an image of RAM 
+	* does similar things 
+* Steve's notes 
+	* gathering information that is more application specific going forward 
+	* will look at what we can do in the short term 
+* using database for data coming out of tools
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
+## Meeting Notes - 29 January 2015 - 10:54 AM
+
+## Participants
+
+* Prasad, Perry, Adventium 
+
+## Agenda
+
+* Debrief PI meeting
+
+## Notes
+
+* we did well in the engagement (])
+* discussion of safety and likeness 
+	* not using the terms in a standard way 
+	* seems they are show horning something into this
+* SystemVerilog assertions discussion
+* will give us router firmware if we want it
+	* next engagement is around gumstix 
+	* can do more if we want
+* will low us to consider multiple processors 
+	* don't have to do this 
+	* they will provide things to discover
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
+## Meeting Notes - 20 January 2015 - 9:16 AM
+
+## Participants
+
+## Agenda
+
+* Status
+* Debrief Demo
+* Planning
+
+## Notes
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
+## Meeting Notes - 13 January 2015 - 10:44 AM
+
+## Participants
+
+* Andy, Prasad, Jason, Adam, Paul, Ed
+
+## Agenda
+
+## Notes
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
 ## Meeting Notes - 06 January 2015 - 9:32 AM
 
 ## Participants
