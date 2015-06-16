@@ -47,4 +47,4 @@
 # Function Details
 
 ### hook
-`(hook <Event *e*> <Expression *a*>)`
+`(hook <Event *e*> <Expression *a*>) -> <INT> hook_id)`
