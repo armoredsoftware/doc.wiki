@@ -1,3 +1,5 @@
+# Function Tables
+
 ### Admin / Setup
 | Function   | Arguments    | Return | Description                            |
 |------------|--------------|--------|----------------------------------------|
@@ -41,3 +43,8 @@
 | gdb           | STRING *command* | VOID   | Executes a GDB command.                            |
 | print         | Anything         | VOID   | Prints Anything to the screen.                     |
 | print_context | -                | VOID   | Prints a bunch of info about the measurer's state. |
+
+# Function Details
+
+### hook
+`(hook <Event *e*> <Expression *a*>)`
