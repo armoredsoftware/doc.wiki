@@ -47,4 +47,8 @@
 # Function Details
 
 ### hook
-`(hook <Event *e*> <Expression *a*>) -> <INT> hook_id)`
+`(hook <Event *e*> <Expression *a*>) -> <INT *hook_id*>`
+Creates a hook that associates an expression to evaluate when an event happens.
+
+Examples:
+`(hook (reach "foo" 0) '(print "I'm at foo!"))`
