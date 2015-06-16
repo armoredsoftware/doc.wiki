@@ -1,0 +1,43 @@
+### Admin / Setup
+| Function   | Arguments    | Return | Description                            |
+|------------|--------------|--------|----------------------------------------|
+| detach     | -            | VOID   | Detaches measurer from target.         |
+| quit       | -            | VOID   | Terminates measurer.                   |
+| set_target | STRING *pid* | VOID   | Attaches measurer to a process by pid. |
+
+### Measurement
+| Function          | Arguments                         | Return      | Description                                                                                |
+|-------------------|-----------------------------------|-------------|--------------------------------------------------------------------------------------------|
+| callstack         | -                                 | FEATURE     | Returns a the callstack feature.                                                           |
+| load              | INT *store_id*                    | MEASUREMENT | Loads measurements in a store.                                                             |
+| measure           | FEATURE *f*                       | MEASUREMENT | Measures a specific feature of target.                                                     |
+| measure_callstack | -                                 | MEASUREMENT | Measures callstack of target.                                                              |
+| mem               | STRING *address*, STRING *format* | FEATURE     | Creates a feature for a specific memory address to be interpreted with a specific format. |
+| sendme            | MEASUREMENT *m*                   | VOID        | Sends the caller (attester) a measurement.                                                 |
+| store             | INT *store_id*, MEASUREMENT *m*   | VOID        | Stores a measurement away in a store.                                                      |
+| var               | STRING *var_name*                 | FEATURE     | Creates a feature for a specific target variable, by source code variable name.            |
+
+### Events and Hooks
+| Function   | Arguments                                             | Return | Description                                                                                      |
+|------------|-------------------------------------------------------|--------|--------------------------------------------------------------------------------------------------|
+| delay      | INT *delay*, INT *repeat*                             | EVENT  | Creates a timed event to delay for a specified time.                                             |
+| disable    | INT *hook_id*                                         | VOID   | Disables a hook.                                                                                 |
+| enable     | INT *hook_id*                                         | VOID   | Enables a hook.                                                                                  |
+| hook       | EVENT *e*, Expression *a*                             | INT    | Creates a hook that associates an expression to evaluate when an event happens.                  |
+| kill       | INT *hook_id*                                         | VOID   | Kill a hook.                                                                                     |
+| reach      | STRING *source_file*, INT *source_line*, INT *repeat* | EVENT  | Creates an event upon target reaching a specified code location, by source file and line number. |
+| reach_func | STRING *func_name*, INT *repeat*                      | EVENT  | Creates an event upon target reaching a specified function, by source funciton name.             |
+
+### Generic
+| Function | Arguments               | Return   | Description                                 |
+|----------|-------------------------|----------|---------------------------------------------|
+| eq       | INT, INT                | INT      | Evaluates the equivalence of the arguments. |
+| if       | INT, Anything, Anything | Anything |                                             |
+| seq      | Expression, ...         | VOID     | Evaluates arguments in sequence.            |
+
+### Debug
+| Function      | Arguments        | Return | Description                                        |
+|---------------|------------------|--------|----------------------------------------------------|
+| gdb           | STRING *command* | VOID   | Executes a GDB command.                            |
+| print         | Anything         | VOID   | Prints Anything to the screen.                     |
+| print_context | -                | VOID   | Prints a bunch of info about the measurer's state. |
