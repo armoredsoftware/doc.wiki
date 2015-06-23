@@ -9,7 +9,7 @@
 
 `(sendme (measure (callstack)))`
 
-Response : M{type:0,data=CG{(main (foo (bar (print)) print) (bar (print))))}}
+Response : `M{type:0,data=CG{(main (foo (bar (print)) print) (bar (print))))}}`
 
 ###### 3. Store a measurement of variable A in function main.
 To do this, we must create a hook which requires an event (aka trigger) and an action (a lazy expression). The event will be a reach on "main", `(reach "main" 0)`, and the action will be lazy expression, `'(store 1 (measure (var "A")))`.
@@ -21,7 +21,7 @@ _note: Lazy expressions are denoted as follows: `'<expr>`_
 
 `(sendme (load 1))`
 
-Response : M{type:1,data="37"}
+Response : `M{type:1,data="37"}`
 
 ###### 5. Close the measurer.
 
