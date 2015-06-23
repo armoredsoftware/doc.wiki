@@ -1,7 +1,7 @@
 # Usage Examples
 
 ### Example 1
-##### 1. Attach measurer to process with PID 1590.
+###### 1. Attach measurer to process with PID 1590.
 
 `(set_target 1590)`
 
@@ -9,15 +9,16 @@ Send the attester (me) the callstack right now.
 
 `(sendme (measure (callstack)))`
 
-#### 2. Store a measurement of variable A in function main. To do this, we must create a hook which requires an event (aka trigger) and an action (a lazy expression). The event will be a reach on "main" : `(reach "main" 0)` and the action will be lazy expression `'(store 1 (measure (var "A")))`. `'` denotes a lazy expression.
+###### 2. Store a measurement of variable A in function main.
+To do this, we must create a hook which requires an event (aka trigger) and an action (a lazy expression). The event will be a reach on "main" : `(reach "main" 0)` and the action will be lazy expression `'(store 1 (measure (var "A")))`. `'` denotes a lazy expression.
 
 `(hook (reach "main" 0) '(store 1 (measure (var "A"))))`
 
-#### 3. Send the attester (me) the stored measurement in store 1.
+###### 3. Send the attester (me) the stored measurement in store 1.
 
 `(sendme (load 1))`
 
-#### 4. Close the measurer.
+###### 4. Close the measurer.
 
 `(quit)`
 
