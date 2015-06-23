@@ -8,6 +8,7 @@
 ###### 2. Send the attester (me) the callstack right now.
 
 `(sendme (measure (callstack)))`
+
 Response : M{type:0,data=CG{(main (foo (bar (print)) print) (bar (print))))}}
 
 ###### 3. Store a measurement of variable A in function main.
@@ -19,6 +20,7 @@ _note: Lazy expressions are denoted as follows: `'<expr>`_
 ###### 4. Send the attester (me) the stored measurement in store 1.
 
 `(sendme (load 1))`
+
 Response : M{type:1,data="37"}
 
 ###### 5. Close the measurer.
