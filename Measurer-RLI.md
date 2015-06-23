@@ -5,21 +5,21 @@
 
 `(set_target 1590)`
 
-Send the attester (me) the callstack right now.
+###### 2. Send the attester (me) the callstack right now.
 
 `(sendme (measure (callstack)))`
 
-###### 2. Store a measurement of variable A in function main.
+###### 3. Store a measurement of variable A in function main.
 To do this, we must create a hook which requires an event (aka trigger) and an action (a lazy expression). The event will be a reach on "main", `(reach "main" 0)`, and the action will be lazy expression, `'(store 1 (measure (var "A")))`.
 _note: Lazy expressions are denoted as follows: `'<expr>`_
 
 `(hook (reach "main" 0) '(store 1 (measure (var "A"))))`
 
-###### 3. Send the attester (me) the stored measurement in store 1.
+###### 4. Send the attester (me) the stored measurement in store 1.
 
 `(sendme (load 1))`
 
-###### 4. Close the measurer.
+###### 5. Close the measurer.
 
 `(quit)`
 
