@@ -7,7 +7,7 @@ Attach measurer to process with PID 1590.
 
 Send the attester (me) the callstack right now.
 
-`(sendmen (measure (callstack)))`
+`(sendme (measure (callstack)))`
 
 Store a measurement of variable A in function main. Store it in store 1.
 
