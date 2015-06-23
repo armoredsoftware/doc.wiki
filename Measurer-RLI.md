@@ -11,7 +11,7 @@ Send the attester (me) the callstack right now.
 
 ###### 2. Store a measurement of variable A in function main.
 To do this, we must create a hook which requires an event (aka trigger) and an action (a lazy expression). The event will be a reach on "main", `(reach "main" 0)`, and the action will be lazy expression, `'(store 1 (measure (var "A")))`.
-Lazy expressions are denoted by a `'<expr>`.
+_Note: Lazy expressions are denoted as follows: `'<expr>`._
 
 `(hook (reach "main" 0) '(store 1 (measure (var "A"))))`
 
