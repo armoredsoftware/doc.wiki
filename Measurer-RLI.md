@@ -60,10 +60,14 @@ Attach measurer to process with PID 1590.
 
 `(set_target 1590)`
 
-Store a measurement of variable A in function main.
+Send the attester (me) the callstack right now.
+
+`(sendmen (measure (callstack)))`
+
+Store a measurement of variable A in function main. Store it in store 1.
 
 `(hook (reach "main" 0) '(store 1 (measure (var "A"))))`
 
-Send stored measurement to me (the attester).
+Send the attester (me) the stored measurement in store 1.
 
-`(sendme (load 1)`
+`(sendme (load 1))`
