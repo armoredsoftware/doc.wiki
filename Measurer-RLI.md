@@ -1,3 +1,26 @@
+# Usage Examples
+
+### Example 1
+Attach measurer to process with PID 1590.
+
+`(set_target 1590)`
+
+Send the attester (me) the callstack right now.
+
+`(sendmen (measure (callstack)))`
+
+Store a measurement of variable A in function main. Store it in store 1.
+
+`(hook (reach "main" 0) '(store 1 (measure (var "A"))))`
+
+Send the attester (me) the stored measurement in store 1.
+
+`(sendme (load 1))`
+
+Close the measurer.
+
+`(quit)`
+
 # Function Tables
 
 ### Admin / Setup
@@ -52,22 +75,3 @@ Creates a hook that associates an expression to evaluate when an event happens.
 
 Examples:
 `(hook (reach "foo" 0) '(print "I'm at foo!"))`
-
-# Usage Examples
-
-### Example 1
-Attach measurer to process with PID 1590.
-
-`(set_target 1590)`
-
-Send the attester (me) the callstack right now.
-
-`(sendmen (measure (callstack)))`
-
-Store a measurement of variable A in function main. Store it in store 1.
-
-`(hook (reach "main" 0) '(store 1 (measure (var "A"))))`
-
-Send the attester (me) the stored measurement in store 1.
-
-`(sendme (load 1))`
