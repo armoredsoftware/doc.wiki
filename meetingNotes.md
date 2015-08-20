@@ -1,3 +1,318 @@
+## Agenda - 18 August 2015
+* [x] Demo status
+* [x] Reschedule meetings
+* [x] Basecamp status
+* [ ] Big picture concepts
+
+## Participants
+* Adam, Prasad, Jason, Justin, Paul, Andy
+
+## Notes
+
+1. Where do protocols come from?
+	2. What properties should protocols have?
+	3. How do we know that protocols run properly?
+	4. How do we appraise protocol results?
+	5. Coordination
+6. Why do we trust anything?
+	7. What are our Roots of Trust?
+	8. How do we chain trust?
+	9. meta-evidence
+	10. strong identity
+	11. meta-measurement
+12. What are complex, multi-realm attestations?
+	13. multi-party
+	14. multi-realm
+	15. complex measurements
+
+* demo status
+	* difficulty keeping the attestation manager communicating with the measurer.
+	* trying to keep comm alive between invocations.  Why is this?
+	* state in the measurer must be maintained between sessions, thus we can't kill everything and restart
+	* communication port should stay open as a part of the M&A state
+	* right now we can do one attestation and need to restart
+
+## Questions
+
+## Actions
+
+---
+
+## Agenda - 11 August 2015
+* [x] Demo status
+* [x] General status
+
+## Participants
+* Ed, Paul, Mark, Adam, Prasad, Jason, Me
+
+## Notes
+* demo is broken, but close
+	* general broken-ness 
+* New demo
+	* sounds really good
+	* discovers buffer overflow
+	* can see what's happening rather than background failure
+	* property identified for measurement
+* New demo requirements:
+	* need interaction with new
+* Comm infrastructure is still coming
+	* end of this week in the best case
+
+---
+
+## Agenda - 7 July 2015
+* [x] Status
+* [x] Software engineering issues
+
+## Participants
+* Perry, Ed, Adam, Paul, Jason, Justin
+
+## Notes
+* Working on repos
+	* Cabal files for individual components
+	* Need to build demo 4 to confirm build system
+	* Shooting for finishing reconfig by end of week
+* Thinking about automated testing
+	* Unit tests, not systems tests
+	* No restrictions on tool 
+
+---
+
+## Agenda - 30 June 2015
+* [x] Status update
+* [x] Software engineering issues
+* [x] What "done" means
+
+## Participants
+* Andy, Ed, Adam, Paul, Prasad, Jason, Justin, Perry
+
+## Notes
+* JASON RPC
+	* Send JSON RPC to call eval
+	* Receive JSON structures with evidence
+* Firewall semantically between implementation of measurement and the properties of measurement
+* Software engineering issues
+	* Structuring repos
+	* Branches and tags
+	* Coding standard and structure
+	* Testing
+	* What "done" means 
+
+---
+
+## Agenda - 23 June 2015
+[x] Status update
+[x] Modeling update
+[x] Attestation and appraisal update
+[x] Measurement update
+[x] Status of Measurer integration 
+
+## Participants
+* Justin, Adam, Prasad, Jason, Perry, Andy, Paul
+
+## Notes
+* Working through the coq tutorial and at the Imp section
+	* Pay attention to specification of meaning 
+	* Looking at monad specification
+* Successfully test http channel that is an instance of channel class in Haskell 
+	* First instance of communication channel
+	* Integrate with Justin's work
+* Working on ROP detection
+	* Can find a contrived ROP example
+	* Looking at more complex structures
+* Working on integration of measurement with attestation
+	* Should support JSON RPC is likely, but up in the air
+	* Use one method or many methods
+		* Why use JSON RPC if only one command?
+		* Meta-commands, command sequencing
+	* Andy needs to understand the measurement language
+		* API is on the wiki
+* Working on JSON RPC in Haskell 
+	* JSON RPC in Haskell is an instance of remote
+	* With some caveats
+		
+---
+
+## Agenda - 16 June 2015
+[x] Status update
+[x] Measurer demonstration
+
+## Participants
+* Ed, Adam, Paul, Prasad, Justin, Mark, Jason , Perry
+
+## Notes
+* Jason showed the Measurer actually doing its tricks
+	* Set a hook
+	* Grabbed the hooked value
+* Provides infrastructure and not appraisal code
+	* Still need to understand target values
+
+---
+
+## Agenda - 9 June 2015
+[x] Status update
+[x] Bundling evidence
+
+## Participants
+* Perry, Adam, Prasad, Ed, Mark, Jason, Justin
+
+## Notes
+* Measurer API is coming along.  Obviously nothing new since last Friday when we met.
+	* Interaction between attestation manager and Measurer might be a pure remote monad.
+* RPC is weak remote monad and we want strong remote monad
+	* Strong bundles commands
+	* Weak does not bundle
+* Working on unifying communication mechanisms
+	* Channel is a class with send and receive 
+	* Looks like a monad
+	* Abstraction over channel properties
+	* Last of channel types that can be tried
+* Lots of discussion or the nature of a protocol
+	*  Need to look at ISAKMP and IKE
+	*  Master/slave is too restrictive for negotiation
+	*  Master/slave may very well be sufficient for atteststion
+* Looking at structure of state and reader monads
+
+---
+
+## Agenda - 1 June 2015
+[x] Summer assignments
+[x] DJ shift
+
+## Participants
+* Ed, Paul, Adam, Prasad, Jason, Perry
+
+## Notes
+
+## Agenda - 26 May 2015
+[x] Debrief Summer School
+[x] Go/no-go Cluster teardown
+[x] Go/No-go TGC
+[x] Language and Measurement Meeting Agendas
+[x] Discuss Keck proposal
+[x] Discuss SaTC
+[x] Discuss AFOSR - ArmoredSoftware, Picture on page "BAA 2015"
+
+## Participants
+* Perry, Andy, Adam, Prasad, Jason 
+
+## Notes
+* Long discussion about communications between measure and attestation manager
+* Discussed topics for meetings later in the week
+* No-go on TGC this year.  Really need to focus on this for next year
+* Summer school was a success
+
+---
+
+## Agenda - 19 May 2015
+[x] Summer agenda
+[x] Platform issues
+[x] Remote monadic verification
+
+## Participants 
+* Andy, Prasad, Ed, Justin, Jason
+
+## Notes
+* No one is using the Leon cluster
+* Andy is looking at a session monad 
+	* Remote with arbitrary depth
+	* Session monad over time generates a sequence of session type
+	* Questions beget questions - request to run results in a request to run
+	* Need to get this off the board after the meeting
+* We are not using JSON RPC standard
+	* Andy and Justin are working on a prototype for this
+	* Can get this in place to allow a standard interface for measures
+* Friday meeting defining where we are with measurement
+
+## Actions
+[ ] Tear down old cluster
+[ ] Initiate protocol monad directory and start paper
+[ ] Set agenda for Friday (see above)
+[ ] Set agenda for Thursday (see above)
+[ ] JSON RPC
+[ ] Gatekeeper attestation protocol
+
+---
+
+## Meeting Notes - 12 May 2015
+## Agenda
+* HCSS Debrief
+* Summer planning
+* Papers to target
+
+## Participants
+* Me
+
+## Notes
+* Discussed HCSS 
+* Discussed formalizing the protocol monad 
+	* Defining the receiver
+	* Including session types - valid sequences
+	* Evidence protocol  runs  correctly on the remote agent
+* Getting something ready for download
+
+## Actions
+[ ] Decide on meeting times
+[ ] Find Hilo paper
+
+---
+
+## Meeting Notes - 28 April 2015 - 23:03 PM
+
+## Participants
+
+* Prasad, Adam, Paul, Justin, Jason 
+
+## Agenda
+
+* demo status
+* discuss measurement architecture
+
+## Notes
+
+
+## Questions
+
+## My Actions
+
+## Others Actions
+
+---
+
+## Meeting Notes - 21 April 2015 - 09:31 AM
+
+## Participants
+
+* Paul, Justin, Prasad, Andy, Mark, Jason, Adam
+
+## Agenda
+
+ * Demo status 
+ * protocol monad discussion
+ * measurement discussion
+
+## Notes
+
+* Demo is not quite ready
+	* Thursday demo
+	* looks good from what we see in the lab
+	* will need VPN for HCSS
+* Protocol monad development
+	* structure research around this
+	* publish in ICFP
+	* session types
+* 
+
+## Questions
+
+## My Actions
+
+* [ ] - find session types paper. Uses indexed types that allow the type of the state to change during execution.  Are protocols instances of a session?  A state machine of types.
+
+## Others Actions
+
+---
+
 ## Meeting Notes - 16 April 2015 - 12:22 PM
 
 ## Participants
